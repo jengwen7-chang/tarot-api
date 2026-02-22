@@ -1,0 +1,22 @@
+00_the_fool: The Fool tarot card mystical illustration
+01_the_magician: The Magician tarot card mystical illustration
+02_high_priestess: The High Priestess tarot card mystical illustration
+03_the_empress: The Empress tarot card mystical illustration
+04_the_emperor: The Emperor tarot card mystical illustration
+05_the_hierophant: The Hierophant tarot card mystical illustration
+06_the_lovers: The Lovers tarot card mystical illustration
+07_the_chariot: The Chariot tarot card mystical illustration
+08_strength: Strength tarot card mystical illustration
+09_the_hermit: The Hermit tarot card mystical illustration
+10_wheel_of_fortune: Wheel of Fortune tarot card mystical illustration
+11_justice: Justice tarot card mystical illustration
+12_the_hanged_man: The Hanged Man tarot card mystical illustration
+13_death: Death tarot card mystical illustration
+14_temperance: Temperance tarot card mystical illustration
+15_the_devil: The Devil tarot card mystical illustration
+16_the_tower: The Tower tarot card mystical illustration
+17_the_star: The Star tarot card mystical illustration
+18_the_moon: The Moon tarot card mystical illustration
+19_the_sun: The Sun tarot card mystical illustration
+20_judgement: Judgement tarot card mystical illustration
+21_the_world: The World tarot card mystical illustration
