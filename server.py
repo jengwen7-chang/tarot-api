@@ -21,7 +21,7 @@ TAROT = {
     7: {"name": "戰車", "name_en": "The Chariot", "meaning": "勝利、意志、決心", "reverse": "失敗、缺乏方向"},
     8: {"name": "力量", "name_en": "Strength", "meaning": "勇氣、耐心、內在力量", "reverse": "軟弱、缺乏信心"},
     9: {"name": "隱士", "name_en": "The Hermit", "meaning": "內省、智慧、指引", "reverse": "孤立、過度謹慎"},
-    10: {"name": "命運輪", "name_en": "Wheel of Fortune", "meaning": "命運轉變、機會、幸運", "reverse": "不走運、固執"},
+    10: {"name": "命運之輪", "name_en": "Wheel of Fortune", "meaning": "命運轉變、機會、幸運", "reverse": "不走運、固執"},
     11: {"name": "正義", "name_en": "Justice", "meaning": "公正、真相、法律", "reverse": "不公正、虛假"},
     12: {"name": "倒吊人", "name_en": "The Hanged Man", "meaning": "犧牲、等待、新視角", "reverse": "犧牲無回報、停滯"},
     13: {"name": "死神", "name_en": "Death", "meaning": "結束、轉變、重生", "reverse": "害怕改變、停滯"},
@@ -35,13 +35,31 @@ TAROT = {
     21: {"name": "世界", "name_en": "The World", "meaning": "完成、成就、週期結束", "reverse": "未完成、拖延"},
 }
 
-# 小秘儀 (56張) - 簡化版
+# 小秘儀 (56張)
 MINOR_ARCANA = {
-    "權杖": ["權杖一", "權杖二", "權杖三", "權杖四", "權杖五", "權杖六", "權杖七", "權杖八", "權杖九", "權杖十"],
-    "聖杯": ["聖杯一", "聖杯二", "聖杯三", "聖杯四", "聖杯五", "聖杯六", "聖杯七", "聖杯八", "聖杯九", "聖杯十"],
-    "寶劍": ["寶劍一", "寶劍二", "寶劍三", "寶劍四", "寶劍五", "寶劍六", "寶劍七", "寶劍八", "寶劍九", "寶劍十"],
-    "金幣": ["金幣一", "金幣二", "金幣三", "金幣四", "金幣五", "金幣六", "金幣七", "金幣八", "金幣九", "金幣十"],
+    "權杖": ["權杖一", "權杖二", "權杖三", "權杖四", "權杖五", "權杖六", "權杖七", "權杖八", "權杖九", "權杖十", "權杖侍者", "權杖騎士", "權杖皇后", "權杖國王"],
+    "聖杯": ["聖杯一", "聖杯二", "聖杯三", "聖杯四", "聖杯五", "聖杯六", "聖杯七", "聖杯八", "聖杯九", "聖杯十", "聖杯侍者", "聖杯騎士", "聖杯皇后", "聖杯國王"],
+    "寶劍": ["寶劍一", "寶劍二", "寶劍三", "寶劍四", "寶劍五", "寶劍六", "寶劍七", "寶劍八", "寶劍九", "寶劍十", "寶劍侍者", "寶劍騎士", "寶劍皇后", "寶劍國王"],
+    "金幣": ["金幣一", "金幣二", "金幣三", "金幣四", "金幣五", "金幣六", "金幣七", "金幣八", "金幣九", "金幣十", "金幣侍者", "金幣騎士", "金幣皇后", "金幣國王"],
 }
+
+# 完整 78 張牌庫
+FULL_DECK = []
+for i in range(22):
+    FULL_DECK.append({
+        "name": TAROT[i]["name"],
+        "type": "大秘儀",
+        "meaning": TAROT[i]["meaning"],
+        "reverse": TAROT[i]["reverse"]
+    })
+for suit, cards in MINOR_ARCANA.items():
+    for card_name in cards:
+        FULL_DECK.append({
+            "name": card_name,
+            "type": "小秘儀",
+            "meaning": f"{suit}牌象徵",
+            "reverse": "需注意負面"
+        })
 
 @app.get("/")
 def root():
@@ -51,7 +69,7 @@ def root():
         "endpoints": {
             "/draw": "抽一張牌",
             "/three": "三張牌占卜（過去/現在/未來）",
-            "/ Celtic": "凱爾特十字占卜（10張）",
+            "/celtic": "凱爾特十字占卜（10張）",
             "/major": "僅大秘儀22張"
         }
     }
@@ -59,23 +77,13 @@ def root():
 @app.get("/draw")
 def draw_one(num: int = Query(1, ge=1, le=5)):
     """抽1-5張牌"""
+    drawn_cards = random.sample(FULL_DECK, num)
     cards = []
-    for _ in range(num):
-        is_major = random.random() < 0.3  # 30% 大秘儀
-        if is_major:
-            card_id = random.randint(0, 21)
-            card = TAROT[card_id]
-            card_type = "大秘儀"
-        else:
-            suit = random.choice(list(MINOR_ARCANA.keys()))
-            card_name = random.choice(MINOR_ARCANA[suit])
-            card = {"name": card_name, "meaning": f"{suit}牌象徵", "reverse": "需注意負面"}
-            card_type = "小秘儀"
-        
+    for card in drawn_cards:
         is_reversed = random.random() < 0.3  # 30% 逆位
         cards.append({
             "card": card["name"],
-            "type": card_type,
+            "type": card["type"],
             "position": "逆位" if is_reversed else "正位",
             "meaning": card["reverse"] if is_reversed else card["meaning"]
         })
@@ -86,11 +94,11 @@ def draw_one(num: int = Query(1, ge=1, le=5)):
 def draw_three():
     """三張牌：過去/現在/未來"""
     positions = ["過去", "現在", "未來"]
+    drawn_cards = random.sample(FULL_DECK, 3)
     result = []
     
-    for pos in positions:
-        card_id = random.randint(0, 21)
-        card = TAROT[card_id]
+    for i, pos in enumerate(positions):
+        card = drawn_cards[i]
         is_reversed = random.random() < 0.3
         result.append({
             "position": pos,
@@ -108,11 +116,11 @@ def celtic_cross():
         "現在的問題", "挑戰", "過去", "現在", "未來",
         "潛意識", "態度", "環境", "希望/恐懼", "結果"
     ]
+    drawn_cards = random.sample(FULL_DECK, 10)
     result = []
     
-    for pos in positions:
-        card_id = random.randint(0, 21)
-        card = TAROT[card_id]
+    for i, pos in enumerate(positions):
+        card = drawn_cards[i]
         is_reversed = random.random() < 0.25
         result.append({
             "位置": pos,
@@ -126,9 +134,10 @@ def celtic_cross():
 @app.get("/major")
 def major_only(num: int = Query(3, ge=1, le=10)):
     """僅大秘儀"""
+    # TAROT is a dictionary where keys are 0-21
+    drawn_ids = random.sample(range(22), num)
     cards = []
-    for _ in range(num):
-        card_id = random.randint(0, 21)
+    for card_id in drawn_ids:
         card = TAROT[card_id]
         is_reversed = random.random() < 0.3
         cards.append({
