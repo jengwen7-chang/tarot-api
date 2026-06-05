@@ -6,9 +6,10 @@
 
 | 端點 | 說明 |
 |------|------|
-| `GET /draw` | 隨機抽取一張牌 |
-| `GET /three` | 三張牌占卜（過去/現在/未來） |
-| `GET /celtic` | 凱爾特十字牌陣（10張牌） |
+| `GET /draw?num=1` | 從完整 78 張牌組抽 1-5 張牌 |
+| `GET /three` | 三張牌占卜（過去/現在/未來），使用完整 78 張牌組 |
+| `GET /celtic` | 凱爾特十字牌陣（10張牌），使用完整 78 張牌組 |
+| `GET /major?num=3` | 僅抽大秘儀 1-10 張 |
 
 ## 🚀 啟動
 
@@ -21,14 +22,17 @@ uvicorn server:app --host 0.0.0.0 --port 3010
 ## 📡 API 使用
 
 ```bash
-# 單張牌
-curl http://localhost:3010/draw
+# 單張牌或多張牌
+curl 'http://localhost:3010/draw?num=1'
 
 # 三張牌
 curl http://localhost:3010/three
 
 # 凱爾特十字
 curl http://localhost:3010/celtic
+
+# 僅大秘儀
+curl 'http://localhost:3010/major?num=3'
 ```
 
 ## 🃏 牌義說明
@@ -101,7 +105,7 @@ tarot-api/
 ## 🔧 技術細節
 
 - **框架**：FastAPI
-- **圖片生成**：Pollinations AI (zimage 模型)
+- **牌組資料**：大秘儀 22 張 + 小秘儀 56 張
 - **端口**：3010
 - **圖片尺寸**：512x768 (大秘儀), 256x384 (小秘儀)
 
