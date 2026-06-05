@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """
-塔羅牌 API - 78張牌
+塔羅牌 API v2.0 - 78張牌
+修復：去重抽牌、三張牌和凱爾特加入小秘儀
 """
 
 from fastapi import FastAPI, Query
 import random
 
-app = FastAPI(title="塔羅牌 API", version="1.0")
+app = FastAPI(title="塔羅牌 API", version="2.0")
 
-# 塔羅牌資料
+# 大秘儀 (22張)
 TAROT = {
-    # 大秘儀 (22張)
     0: {"name": "愚人", "name_en": "The Fool", "meaning": "新的開始、自由、冒險", "reverse": "衝動、魯莽、固執"},
     1: {"name": "魔術師", "name_en": "The Magician", "meaning": "創造力、意志力、技能", "reverse": "技藝不精、欺騙"},
     2: {"name": "女祭司", "name_en": "The High Priestess", "meaning": "直覺、智慧、神秘", "reverse": "冷漠、封閉"},
@@ -79,24 +79,37 @@ def build_minor_deck():
 MINOR_ARCANA = build_minor_deck()
 
 
-def draw_random_card(major_only: bool = False):
+def build_full_deck(major_only: bool = False):
+    major_cards = [{"id": card_id, **card, "type": "大秘儀"} for card_id, card in TAROT.items()]
     if major_only:
-        card = TAROT[random.randint(0, 21)]
-        return {**card, "type": "大秘儀"}
+        return major_cards
+    return major_cards + MINOR_ARCANA
 
-    if random.random() < 22 / 78:
-        card = TAROT[random.randint(0, 21)]
-        return {**card, "type": "大秘儀"}
 
-    return random.choice(MINOR_ARCANA)
+def draw_cards(num: int, major_only: bool = False, reverse_chance: float = 0.3):
+    deck = build_full_deck(major_only=major_only)
+    drawn = random.sample(deck, min(num, len(deck)))
+    cards = []
+    for card in drawn:
+        is_reversed = random.random() < reverse_chance
+        cards.append({
+            "card": card["name"],
+            "type": card["type"],
+            "suit": card.get("suit", ""),
+            "element": card.get("element", ""),
+            "position": "逆位" if is_reversed else "正位",
+            "meaning": card["reverse"] if is_reversed else card["meaning"],
+            "name_en": card.get("name_en", ""),
+        })
+    return cards
 
 @app.get("/")
 def root():
     return {
         "name": "塔羅牌 API",
-        "version": "1.0",
+        "version": "2.0",
         "endpoints": {
-            "/draw": "抽一張牌",
+            "/draw": "抽1-5張牌（不重複）",
             "/three": "三張牌占卜（過去/現在/未來）",
             "/celtic": "凱爾特十字占卜（10張）",
             "/major": "僅大秘儀22張"
@@ -106,73 +119,59 @@ def root():
 
 @app.get("/draw")
 def draw_one(num: int = Query(1, ge=1, le=5)):
-    """抽1-5張牌"""
-    cards = []
-    for _ in range(num):
-        card = draw_random_card()
-        is_reversed = random.random() < 0.3  # 30% 逆位
-        cards.append({
-            "card": card["name"],
-            "type": card["type"],
-            "position": "逆位" if is_reversed else "正位",
-            "meaning": card["reverse"] if is_reversed else card["meaning"]
-        })
-    
-    return {"cards": cards}
+    """抽1-5張不重複的牌"""
+    return {"cards": draw_cards(num)}
 
 @app.get("/three")
 def draw_three():
-    """三張牌：過去/現在/未來"""
+    """三張牌：過去/現在/未來（不重複，含小秘儀）"""
     positions = ["過去", "現在", "未來"]
+    cards = draw_cards(3)
     result = []
     
-    for pos in positions:
-        card = draw_random_card()
-        is_reversed = random.random() < 0.3
+    for pos, card in zip(positions, cards):
         result.append({
             "position": pos,
-            "card": card["name"],
+            "card": card["card"],
             "type": card["type"],
-            "position_status": "逆位" if is_reversed else "正位",
-            "meaning": card["reverse"] if is_reversed else card["meaning"]
+            "suit": card["suit"],
+            "position_status": card["position"],
+            "meaning": card["meaning"]
         })
     
     return {"占卜": "三張牌（過去/現在/未來）", "結果": result}
 
 @app.get("/celtic")
 def celtic_cross():
-    """凱爾特十字占卜（10張）"""
+    """凱爾特十字占卜（10張不重複，含小秘儀）"""
     positions = [
         "現在的問題", "挑戰", "過去", "現在", "未來",
         "潛意識", "態度", "環境", "希望/恐懼", "結果"
     ]
+    cards = draw_cards(10, reverse_chance=0.25)
     result = []
     
-    for pos in positions:
-        card = draw_random_card()
-        is_reversed = random.random() < 0.25
+    for pos, card in zip(positions, cards):
         result.append({
             "位置": pos,
-            "牌": card["name"],
+            "牌": card["card"],
             "類型": card["type"],
-            "狀態": "逆位" if is_reversed else "正位",
-            "含義": card["reverse"] if is_reversed else card["meaning"]
+            "花色": card["suit"],
+            "狀態": card["position"],
+            "含義": card["meaning"]
         })
-    
     return {"占卜": "凱爾特十字", "結果": result}
 
 @app.get("/major")
 def major_only(num: int = Query(3, ge=1, le=10)):
-    """僅大秘儀"""
+    """僅大秘儀（不重複）"""
     cards = []
-    for _ in range(num):
-        card = draw_random_card(major_only=True)
-        is_reversed = random.random() < 0.3
+    for card in draw_cards(num, major_only=True):
         cards.append({
-            "牌": card["name"],
+            "牌": card["card"],
             "英文": card["name_en"],
-            "狀態": "逆位" if is_reversed else "正位",
-            "含義": card["reverse"] if is_reversed else card["meaning"]
+            "狀態": card["position"],
+            "含義": card["meaning"]
         })
     return {"占卜": "大秘儀", "結果": cards}
 

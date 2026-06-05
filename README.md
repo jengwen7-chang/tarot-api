@@ -25,6 +25,9 @@ uvicorn server:app --host 0.0.0.0 --port 3010
 # 單張牌或多張牌
 curl 'http://localhost:3010/draw?num=1'
 
+# 多張牌
+curl "http://localhost:3010/draw?num=5"
+
 # 三張牌
 curl http://localhost:3010/three
 
