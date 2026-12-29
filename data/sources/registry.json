@@ -63,6 +63,155 @@
       "url": "https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/the-celtic-cross-tarot-spread-exploring-the-classic-10-card-tarot-spread",
       "accessed_on": "2026-12-29",
       "notes": "The page is by Tina Gong. It directly defines the ten positions and describes narratives, relationships between card groups, pair comparisons, and the outcome as a summary. Its order differs from the repository’s current Present/Future positions."
+    },
+    {
+      "id": "biddy-tarot-card-meanings",
+      "type": "website",
+      "creators": [
+        "Brigit Esselmont"
+      ],
+      "title": "Tarot Card Meanings",
+      "publisher_or_site": "Biddy Tarot",
+      "tradition": "Contemporary Tarot card meanings",
+      "language": "English",
+      "url": "https://biddytarot.com/tarot-card-meanings/",
+      "accessed_on": "2026-12-29",
+      "notes": "The page identifies these as the author's personal Tarot meanings and presents them as guidance rather than a universal authority. The site's terms restrict copying and republication; this citation does not grant content-reuse rights."
+    },
+    {
+      "id": "biddy-three-card-spreads",
+      "type": "website",
+      "creators": [
+        "Brigit Esselmont"
+      ],
+      "title": "25 Easy Three-Card Tarot Spreads",
+      "publisher_or_site": "Biddy Tarot",
+      "tradition": "Contemporary Tarot spread guidance",
+      "language": "English",
+      "url": "https://biddytarot.com/blog/easy-three-card-tarot-spreads/",
+      "accessed_on": "2026-12-29",
+      "notes": "The article directly lists Past / Present / Future and other three-card position labels. It does not define a fixed card-synthesis algorithm."
+    },
+    {
+      "id": "biddy-celtic-cross-guide",
+      "type": "website",
+      "creators": [
+        "Brigit Esselmont"
+      ],
+      "title": "How to Read The Celtic Cross Tarot Spread",
+      "publisher_or_site": "Biddy Tarot",
+      "tradition": "Contemporary Celtic Cross guidance",
+      "language": "English",
+      "url": "https://biddytarot.com/blog/how-to-read-the-celtic-cross-tarot-spread/",
+      "accessed_on": "2026-12-29",
+      "notes": "The article defines selected Celtic Cross positions and describes card-to-card dynamics, comparisons, and telling the reading as a story. It notes that Celtic Cross versions differ; its order is not a universal standard. Copyright terms restrict copying and republication."
+    },
+    {
+      "id": "labyrinthos-tarot-card-meanings-list",
+      "type": "website",
+      "creators": [
+        "Labyrinthos Academy"
+      ],
+      "title": "Tarot Card Meanings List",
+      "publisher_or_site": "Labyrinthos",
+      "tradition": "Contemporary Tarot card meanings",
+      "language": "English",
+      "url": "https://labyrinthos.co/blogs/tarot-card-meanings-list",
+      "accessed_on": "2026-12-29",
+      "notes": "The page directly lists brief upright and reversed meanings for card entries. No open reuse license was verified; the citation records evidence and does not grant reuse rights."
+    },
+    {
+      "id": "nes-tarot-fool-card-meaning",
+      "type": "website",
+      "creators": [
+        "Ethan @SOA Tarot (author)",
+        "Nes (editor)"
+      ],
+      "title": "0 愚者 / The Fool",
+      "publisher_or_site": "Nes' Tarot",
+      "tradition": "Contemporary Tarot reading guidance",
+      "language": "zh-Hant",
+      "url": "https://nes-tarot.com/tarot-meanings-fool/",
+      "accessed_on": "2026-12-29",
+      "notes": "The page directly gives Fool meanings and credits Ethan @SOA Tarot as writer and Nes as editor. NES Tarot's terms restrict copying and republication; this citation does not grant content-reuse rights."
+    },
+    {
+      "id": "nes-tarot-reading-method",
+      "type": "website",
+      "creators": [
+        "Nes' Tarot"
+      ],
+      "title": "塔羅牌義速查簡表",
+      "publisher_or_site": "Nes' Tarot",
+      "tradition": "Contemporary Tarot spread-reading guidance",
+      "language": "zh-Hant",
+      "url": "https://nes-tarot.com/tarot-cartomantic-meanings/",
+      "accessed_on": "2026-12-29",
+      "notes": "The page directly describes choosing suitable meanings from a card’s possible meanings and combining them in a spread to explain the whole answer. It does not define one named spread or a deterministic algorithm."
+    },
+    {
+      "id": "tarotoo-tarot-card-dataset",
+      "type": "dataset",
+      "creators": [
+        "Tarotoo"
+      ],
+      "title": "Tarotoo Tarot Card Meanings Dataset & Developer Tools",
+      "publication_year": 2026,
+      "edition_or_version": "v2.0.1; commit 83202267973950eb5bf034f144b9405db9cb1e7e",
+      "publisher_or_site": "Tarotoo / GitHub",
+      "tradition": "Contemporary Rider–Waite–Smith Tarot meanings",
+      "language": "English",
+      "url": "https://github.com/Tarotoo-com/tarotoo-tarot-dataset/tree/83202267973950eb5bf034f144b9405db9cb1e7e",
+      "accessed_on": "2026-12-29",
+      "notes": "The repository states its interpretive text was initially AI-generated and then reviewed and edited by Tarotoo; it is licensed MIT. Its listed upstream books are not treated here as direct evidence for the repository text."
+    },
+    {
+      "id": "alrex5401-claude-tarot",
+      "type": "dataset",
+      "creators": [
+        "Alex Yeh (葉柏毅)"
+      ],
+      "title": "Claude Tarot",
+      "publication_year": 2026,
+      "edition_or_version": "main branch commit 181266ffc18abb7354452fa31632f675bb14e426",
+      "publisher_or_site": "GitHub",
+      "tradition": "Contemporary Traditional Chinese Tarot reading skill",
+      "language": "Chinese (Traditional) and English",
+      "url": "https://github.com/alrex5401/claude-tarot/tree/181266ffc18abb7354452fa31632f675bb14e426",
+      "accessed_on": "2026-12-29",
+      "notes": "The repository contains modern Traditional Chinese card-meaning text and a three-card reading procedure; its own README/SOURCES point to upstream works, but this record cites only the repository text. The repository provides an MIT license; the card text is described as a modern rewrite, not a verbatim Waite transcription."
+    },
+    {
+      "id": "daman-ovo-0404-tarot-skill",
+      "type": "other",
+      "creators": [
+        "daman-ovo-0404"
+      ],
+      "title": "塔罗手记 · Tarot Notes",
+      "publication_year": 2026,
+      "edition_or_version": "main branch commit 026c416e3378d5841a5d75fe793a49b3d663e685",
+      "publisher_or_site": "GitHub",
+      "tradition": "Contemporary AI-assisted Tarot reading skill",
+      "language": "Chinese (Simplified)",
+      "url": "https://github.com/daman-ovo-0404/tarot-skill/tree/026c416e3378d5841a5d75fe793a49b3d663e685",
+      "accessed_on": "2026-12-29",
+      "notes": "Directly inspected skill and spread files describe positions and a reading framework. The repository advertises 78-card meanings, but the inspected cards.md provides generalized rules rather than a verified complete per-card table. Its MITNC-1.0 license includes exclusions; citations do not imply reuse rights."
+    },
+    {
+      "id": "mrizhou-tarot-skill",
+      "type": "dataset",
+      "creators": [
+        "Mrizhou"
+      ],
+      "title": "tarot · 塔羅占卜 Skill",
+      "publication_year": 2026,
+      "edition_or_version": "main branch commit 746d6983fceb2927b7fa5cc4d13930077679e165",
+      "publisher_or_site": "GitHub",
+      "tradition": "Contemporary Chinese Tarot reading with Waite-inspired card data",
+      "language": "Chinese",
+      "url": "https://github.com/Mrizhou/tarot-skill/tree/746d6983fceb2927b7fa5cc4d13930077679e165",
+      "accessed_on": "2026-12-29",
+      "notes": "The pinned repository directly contains card meanings, spread positions, and multi-card reading guidance. Its files do not provide per-card upstream citations; MIT licensing does not establish the meanings as a historical or universal authority."
     }
   ]
 }

@@ -150,9 +150,7 @@ class TarotCatalogTests(unittest.TestCase):
                     meaning_count += 1
 
         self.assertEqual(meaning_count, 156)
-        self.assertEqual(sum(status_counts.values()), meaning_count)
-        self.assertTrue(status_counts["partial"])
-        self.assertTrue(status_counts["not_recorded"])
+        self.assertEqual(status_counts, Counter({"documented": 2, "partial": 69, "not_recorded": 85}))
 
     def test_spread_positions_and_methods_have_field_scoped_references(self):
         registry = read_json(self.catalog["sources"]["registry"])
@@ -184,9 +182,8 @@ class TarotCatalogTests(unittest.TestCase):
 
         self.assertEqual(position_count, 13)
         self.assertEqual(method_count, len(self.catalog["spreads"]))
-        self.assertEqual(sum(position_statuses.values()), position_count)
-        self.assertTrue(position_statuses["partial"])
-        self.assertTrue(method_statuses["documented"])
+        self.assertEqual(position_statuses, Counter({"documented": 9, "partial": 4}))
+        self.assertEqual(method_statuses, Counter({"documented": 2}))
 
     def test_every_registry_source_is_used_and_every_citation_resolves(self):
         registry = read_json(self.catalog["sources"]["registry"])

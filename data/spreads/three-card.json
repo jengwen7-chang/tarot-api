@@ -35,6 +35,39 @@
             "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
             "note": "直接支持位置名稱 Past 及其位於線性三牌時間序列中；未直接支持“背景”一詞。",
             "source_id": "labyrinthos-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "25 Easy Three-Card Tarot Spreads > General Three-Card Tarot Spreads > Past / Present / Future",
+            "note": "Directly lists Past as a position label; it does not define this repository’s context text.",
+            "source_id": "biddy-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "skill/tarot/SKILL.md > Mode B — Three-Card Spread; past-present-future labels",
+            "note": "Directly uses a three-card past → present → future layout; it does not define the repository’s detailed Past context.",
+            "source_id": "alrex5401-claude-tarot"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "references/spreads.md > 牌阵 > three",
+            "note": "Directly names 过去/现在/未来 as the three-card positions; no detailed position context is given there.",
+            "source_id": "daman-ovo-0404-tarot-skill"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 時間之流 > positions[0]",
+            "note": "Directly describes the Past position as a root and an influence that has already occurred, supporting the repository’s past-background/influence context.",
+            "source_id": "mrizhou-tarot-skill"
           }
         ],
         "note": "來源直接支持過去位置及其時間／影響功能，但沒有逐字或完整明確支持既有 context 的“過去的背景或影響”，所以整欄不能標為 documented。"
@@ -67,6 +100,39 @@
             "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
             "note": "直接列出 Present 作為該線性三牌牌陣的第二位置。",
             "source_id": "labyrinthos-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "25 Easy Three-Card Tarot Spreads > General Three-Card Tarot Spreads > Past / Present / Future",
+            "note": "Directly lists Present as the second position label.",
+            "source_id": "biddy-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "skill/tarot/SKILL.md > Mode B — Three-Card Spread; past-present-future labels",
+            "note": "Directly uses Present as the middle position in the three-card layout.",
+            "source_id": "alrex5401-claude-tarot"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "references/spreads.md > 牌阵 > three",
+            "note": "Directly names 现在 as the middle three-card position.",
+            "source_id": "daman-ovo-0404-tarot-skill"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 時間之流 > positions[1]",
+            "note": "Directly describes Present as the current state, matching the repository’s current-situation context.",
+            "source_id": "mrizhou-tarot-skill"
           }
         ],
         "note": "直接來源明確將第二位置命名為 Present，並明確稱其為 present situation；既有“現在／當前狀況”欄位要點均有支持。"
@@ -99,6 +165,39 @@
             "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
             "note": "直接列出 Future 作為該線性三牌牌陣的第三位置，但未定義“可能的發展方向”。",
             "source_id": "labyrinthos-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "25 Easy Three-Card Tarot Spreads > General Three-Card Tarot Spreads > Past / Present / Future",
+            "note": "Directly lists Future as the third position label.",
+            "source_id": "biddy-three-card-spreads"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "skill/tarot/SKILL.md > Mode B — Three-Card Spread; past-present-future labels",
+            "note": "Directly uses Future as the third position in the three-card layout.",
+            "source_id": "alrex5401-claude-tarot"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "references/spreads.md > 牌阵 > three",
+            "note": "Directly names 未来 as the third three-card position.",
+            "source_id": "daman-ovo-0404-tarot-skill"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 時間之流 > positions[2]",
+            "note": "Directly describes the future as the direction things may take if the current state continues; it does not define every nuance of the repository wording.",
+            "source_id": "mrizhou-tarot-skill"
           }
         ],
         "note": "來源支持 Future 名稱及未來時間位置，但未明確支持既有 context 中“可能的發展方向”全部要點，尤其“可能”與“發展方向”未被原文完整呈現，所以標為 partial。"
@@ -135,8 +234,48 @@
         "locator": "頁面章節“How to Lay Out and Read the Cards”第 1–6 步，以及“① Past, Present, Future (Timeline)”；正文要求依序解讀 left → center → right 並 weave all three cards into a single story",
         "note": "直接支持三牌依序、按時間線並整合成單一故事的解讀方法；該頁同時列出七種 reading variations，支持牌陣慣例可變，但不支持 repository-specific implementation。",
         "source_id": "lunafactory-tarot-three-card-spread"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "docs/integration.md > How a reading is grounded; card_context() and grounding_block()",
+        "note": "Directly describes a technical flow using the question, selected spread, positions, and retrieved card meanings as reading context. It is another project’s grounding example, not an algorithm implemented by this repository.",
+        "source_id": "tarotoo-tarot-card-dataset"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "skill/tarot/SKILL.md > Mode B — Three-Card Spread; Overall arc",
+        "note": "Directly instructs reading past, present, and future and connecting them into an overall arc; it is a candidate skill’s method, not a universal rule.",
+        "source_id": "alrex5401-claude-tarot"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "SKILL.md > 解读",
+        "note": "Directly says to center the user’s actual question, card meanings, orientation, positions, and relationships between cards; its additional A1–B3 framework is the candidate’s own method.",
+        "source_id": "daman-ovo-0404-tarot-skill"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "塔羅牌義速查簡表 > opening explanation of choosing and combining meanings",
+        "note": "Directly describes selecting one or more suitable meanings and combining them in a spread to explain the whole answer; it does not define a unique layout or deterministic procedure.",
+        "source_id": "nes-tarot-reading-method"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "references/reading.md > 相鄰牌怎麼串",
+        "note": "Directly describes reading neighboring or echoing positions through relationships such as cause, dialogue, progression, or turn; this is a general multi-card method, not a specific Past/Present/Future algorithm.",
+        "source_id": "mrizhou-tarot-skill"
       }
     ],
-    "note": "The cited modern guides support a focused question, choosing a layout, reading meanings in position order, and weaving the cards into a story. They describe reading approaches, not a unique universal rule or proof that this repository implements one."
+    "note": "Luna Factory directly describes a focused question, layout choice, ordered card meanings, and weaving three cards into one story. Tarotoo, Daman, and NES describe other ways to combine the question, positions, and card meanings; Alrex and Mrizhou describe narrative and card relationships. These are distinct source-specific approaches, not one shared or implemented algorithm."
   }
 }

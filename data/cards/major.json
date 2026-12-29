@@ -47,18 +47,58 @@
       "image_asset_id": "image-major-00-the-fool",
       "meaning_sources": {
         "upright": {
-          "status": "partial",
+          "status": "documented",
           "references": [
             {
               "covers": [
                 "meanings.upright.general"
               ],
-              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', 'Zero. The Fool'",
-              "note": "原文直接支持 folly／mania／extravagance／intoxication 等『愚昧、放縱、失控』概念；不支持既有欄位的『新的開始、自由、冒險』整組用語。",
-              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+              "locator": "Tarot Card Meanings, Major Arcana > The Fool > upright key meanings",
+              "note": "Directly lists beginnings and free spirit, supporting the field’s new-beginnings and freedom concepts; it does not state the full three-item wording.",
+              "source_id": "biddy-tarot-card-meanings"
+            },
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Tarot Card Meanings List > The Fool Meaning > upright",
+              "note": "Directly lists new beginnings and free spirit/innocence; it supports the beginning and freedom concepts, not the complete current list.",
+              "source_id": "labyrinthos-tarot-card-meanings-list"
+            },
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "0 愚者 / The Fool > 簡述、解說、占卜牌義速查",
+              "note": "Directly lists journey beginnings, adventure, childlike spirit, new life, initiative, and opportunity; it supports new beginnings and adventure, not the full current list.",
+              "source_id": "nes-tarot-fool-card-meaning"
+            },
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "data/cards.json; id=0, name=The Fool; keywords_upright and meaning_upright",
+              "note": "Directly lists new beginnings and free spirit among its upright meanings; it does not state every item in the current field.",
+              "source_id": "tarotoo-tarot-card-dataset"
+            },
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "skill/tarot/cards.json; The Fool / 愚人 object; keywords_upright",
+              "note": "Directly lists new beginnings, freedom, and adventure, matching all three current terms.",
+              "source_id": "alrex5401-claude-tarot"
+            },
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "assets/cards.json; id=M00, name_zh=愚者; upright keywords",
+              "note": "Directly lists new beginnings, adventure, and freedom, matching all three current terms.",
+              "source_id": "mrizhou-tarot-skill"
             }
           ],
-          "note": "原文只覆蓋部分概念，『新的開始、自由、冒險』仍缺乏直接支持，因此不能標為 documented。"
+          "note": "Alrex and Mrizhou directly list all three current terms (new beginnings, freedom, adventure); other sources independently support subsets. Waite §3 uses different Fool wording and is not cited for this field."
         },
         "reversed": {
           "status": "partial",
@@ -67,12 +107,44 @@
               "covers": [
                 "meanings.reversed.general"
               ],
-              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', 'Zero. The Fool', Reversed",
-              "note": "原文直接支持 negligence／carelessness／apathy 等『疏忽、粗心、冷漠』概念；不支持『衝動、魯莽、固執』整組用語。",
-              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+              "locator": "Tarot Card Meanings, Major Arcana > The Fool > reversed key meanings",
+              "note": "Directly lists recklessness and risk-taking, supporting the current rash/impulsive concepts but not stubbornness.",
+              "source_id": "biddy-tarot-card-meanings"
+            },
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Tarot Card Meanings List > The Fool Meaning > reversed",
+              "note": "Directly lists recklessness, supporting the current reckless concept but not all three terms.",
+              "source_id": "labyrinthos-tarot-card-meanings-list"
+            },
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "data/cards.json; id=0, name=The Fool; keywords_reversed and meaning_reversed",
+              "note": "Directly lists recklessness, supporting the current reckless concept but not stubbornness.",
+              "source_id": "tarotoo-tarot-card-dataset"
+            },
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "skill/tarot/cards.json; The Fool / 愚人 object; keywords_reversed",
+              "note": "Directly lists rashness, supporting the current impulsive/reckless concepts but not stubbornness.",
+              "source_id": "alrex5401-claude-tarot"
+            },
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "assets/cards.json; id=M00, name_zh=愚者; reversed keywords",
+              "note": "Directly lists rashness and recklessness, supporting those concepts but not stubbornness.",
+              "source_id": "mrizhou-tarot-skill"
             }
           ],
-          "note": "只有部分語義重疊，既有三項並未全部由原文直接支持。"
+          "note": "Several direct texts support reckless/rash or impulsive concepts, but none of these cited entries supports the current word 固執; the field therefore remains partial. Waite §3 uses negligence/carelessness/apathy, which does not directly support this current list and is not cited here."
         }
       }
     },
