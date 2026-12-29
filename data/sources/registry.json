@@ -1,0 +1,9 @@
+{
+  "registry_version": "1.0.0",
+  "citation_format": {
+    "id": "tarot-source-v1",
+    "render_template": "{creators} ({publication_year}). {title}. {edition_or_version}. {publisher_or_site}. {locator}. {url} (accessed {accessed_on}).",
+    "note": "Omit unavailable optional fields instead of guessing. The source record stores bibliographic metadata; each card or spread reference supplies its exact locator and covered field."
+  },
+  "sources": []
+}

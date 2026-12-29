@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-registry.schema.json",
+  "title": "Tarot source registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["registry_version", "citation_format", "sources"],
+  "properties": {
+    "registry_version": {"type": "string"},
+    "citation_format": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "render_template", "note"],
+      "properties": {
+        "id": {"type": "string"},
+        "render_template": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/source"}
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "creators", "title", "tradition", "language"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
+        "type": {
+          "type": "string",
+          "enum": ["book", "article", "website", "archive", "dataset", "video", "other"]
+        },
+        "creators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "title": {"type": "string", "minLength": 1},
+        "publication_year": {"type": "integer", "minimum": 1, "maximum": 9999},
+        "edition_or_version": {"type": "string"},
+        "publisher_or_site": {"type": "string"},
+        "tradition": {"type": "string", "minLength": 1},
+        "language": {"type": "string", "minLength": 2},
+        "url": {"type": "string", "format": "uri"},
+        "accessed_on": {"type": "string", "format": "date"},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}

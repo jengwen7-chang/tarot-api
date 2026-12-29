@@ -1,6 +1,7 @@
 import json
 import re
 import unittest
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +31,7 @@ class TarotCatalogTests(unittest.TestCase):
         ] + list(self.catalog["schemas"].values()) + [
             self.catalog["assets"]["manifest"],
             self.catalog["assets"]["prompt_list"],
+            self.catalog["sources"]["registry"],
         ]
         for relative_path in paths:
             with self.subTest(path=relative_path):
@@ -113,6 +115,69 @@ class TarotCatalogTests(unittest.TestCase):
                 self.assertEqual(len(ids), len(set(ids)))
                 for position_id in ids:
                     self.assertRegex(position_id, r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+    def assert_source_attribution(self, attribution, source_ids):
+        self.assertIn(attribution["status"], {"documented", "partial", "not_recorded"})
+        references = attribution["references"]
+        if attribution["status"] == "not_recorded":
+            self.assertEqual(references, [])
+        else:
+            self.assertTrue(references)
+            for reference in references:
+                self.assertIn(reference["source_id"], source_ids)
+                self.assertTrue(reference["locator"].strip())
+                self.assertTrue(reference["covers"])
+        return attribution["status"]
+
+    def test_current_card_meaning_source_gap_is_explicit_and_references_resolve(self):
+        registry = read_json(self.catalog["sources"]["registry"])
+        source_ids = {source["id"] for source in registry["sources"]}
+        self.assertEqual(len(source_ids), len(registry["sources"]))
+
+        status_counts = Counter()
+        meaning_count = 0
+        for _, collection in self.collections:
+            for card in collection["cards"]:
+                for orientation in ("upright", "reversed"):
+                    status = self.assert_source_attribution(
+                        card["meaning_sources"][orientation], source_ids
+                    )
+                    status_counts[status] += 1
+                    meaning_count += 1
+
+        self.assertEqual(meaning_count, 156)
+        self.assertEqual(status_counts, Counter({"not_recorded": 156}))
+        self.assertEqual(registry["sources"], [])
+
+    def test_current_spread_position_and_method_source_gap_is_explicit(self):
+        registry = read_json(self.catalog["sources"]["registry"])
+        source_ids = {source["id"] for source in registry["sources"]}
+        position_statuses = Counter()
+        method_statuses = Counter()
+        position_count = 0
+
+        for entry in self.catalog["spreads"]:
+            spread = read_json(entry["path"])
+            method_statuses[
+                self.assert_source_attribution(spread["interpretation_sources"], source_ids)
+            ] += 1
+            for position in spread["positions"]:
+                position_statuses[
+                    self.assert_source_attribution(position["source_attribution"], source_ids)
+                ] += 1
+                position_count += 1
+
+        self.assertEqual(position_count, 13)
+        self.assertEqual(position_statuses, Counter({"not_recorded": 13}))
+        self.assertEqual(method_statuses, Counter({"not_recorded": 2}))
+
+    def test_source_registry_has_a_single_documented_citation_format(self):
+        registry = read_json(self.catalog["sources"]["registry"])
+        citation_format = registry["citation_format"]
+        self.assertEqual(citation_format["id"], "tarot-source-v1")
+        self.assertIn("{title}", citation_format["render_template"])
+        self.assertIn("{locator}", citation_format["render_template"])
+        self.assertIn("{accessed_on}", citation_format["render_template"])
 
     def test_draw_defaults_are_labeled_as_project_implementation(self):
         rules_entry = self.catalog["rule_sets"][0]

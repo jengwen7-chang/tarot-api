@@ -14,7 +14,12 @@
         "zh-Hant": "過去",
         "en": "Past"
       },
-      "context": "過去的背景或影響"
+      "context": "過去的背景或影響",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "present",
@@ -23,7 +28,12 @@
         "zh-Hant": "現在",
         "en": "Present"
       },
-      "context": "當前狀況"
+      "context": "當前狀況",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "future",
@@ -32,7 +42,12 @@
         "zh-Hant": "未來",
         "en": "Future"
       },
-      "context": "可能的發展方向"
+      "context": "可能的發展方向",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     }
   ],
   "implementation_defaults": {
@@ -46,5 +61,10 @@
     "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
     "original_meaning_sources_recorded": false,
     "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "interpretation_sources": {
+    "status": "not_recorded",
+    "references": [],
+    "note": "No source for a method that combines a question, spread position, and card meaning was recorded."
   }
 }

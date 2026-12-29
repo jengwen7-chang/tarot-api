@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-attribution.schema.json",
+  "title": "Source attribution for a meaning or interpretation field",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "references"],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["documented", "partial", "not_recorded"]
+    },
+    "references": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/reference"}
+    },
+    "note": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "not_recorded"}}},
+      "then": {"properties": {"references": {"maxItems": 0}}}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["documented", "partial"]}}},
+      "then": {"properties": {"references": {"minItems": 1}}}
+    }
+  ],
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "locator", "covers"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
+        "locator": {"type": "string", "minLength": 1},
+        "covers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

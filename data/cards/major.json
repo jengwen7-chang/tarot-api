@@ -44,7 +44,19 @@
           "general": "衝動、魯莽、固執"
         }
       },
-      "image_asset_id": "image-major-00-the-fool"
+      "image_asset_id": "image-major-00-the-fool",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-01-the-magician",
@@ -74,7 +86,19 @@
           "general": "技藝不精、欺騙"
         }
       },
-      "image_asset_id": "image-major-01-the-magician"
+      "image_asset_id": "image-major-01-the-magician",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-02-the-high-priestess",
@@ -104,7 +128,19 @@
           "general": "冷漠、封閉"
         }
       },
-      "image_asset_id": "image-major-02-the-high-priestess"
+      "image_asset_id": "image-major-02-the-high-priestess",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-03-the-empress",
@@ -134,7 +170,19 @@
           "general": "依賴、過度保護"
         }
       },
-      "image_asset_id": "image-major-03-the-empress"
+      "image_asset_id": "image-major-03-the-empress",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-04-the-emperor",
@@ -164,7 +212,19 @@
           "general": "暴君、固執"
         }
       },
-      "image_asset_id": "image-major-04-the-emperor"
+      "image_asset_id": "image-major-04-the-emperor",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-05-the-hierophant",
@@ -194,7 +254,19 @@
           "general": "反叛、創新"
         }
       },
-      "image_asset_id": "image-major-05-the-hierophant"
+      "image_asset_id": "image-major-05-the-hierophant",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-06-the-lovers",
@@ -224,7 +296,19 @@
           "general": "不和、誘惑"
         }
       },
-      "image_asset_id": "image-major-06-the-lovers"
+      "image_asset_id": "image-major-06-the-lovers",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-07-the-chariot",
@@ -254,7 +338,19 @@
           "general": "失敗、缺乏方向"
         }
       },
-      "image_asset_id": "image-major-07-the-chariot"
+      "image_asset_id": "image-major-07-the-chariot",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-08-strength",
@@ -284,7 +380,19 @@
           "general": "軟弱、缺乏信心"
         }
       },
-      "image_asset_id": "image-major-08-strength"
+      "image_asset_id": "image-major-08-strength",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-09-the-hermit",
@@ -314,7 +422,19 @@
           "general": "孤立、過度謹慎"
         }
       },
-      "image_asset_id": "image-major-09-the-hermit"
+      "image_asset_id": "image-major-09-the-hermit",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-10-wheel-of-fortune",
@@ -344,7 +464,19 @@
           "general": "不走運、固執"
         }
       },
-      "image_asset_id": "image-major-10-wheel-of-fortune"
+      "image_asset_id": "image-major-10-wheel-of-fortune",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-11-justice",
@@ -374,7 +506,19 @@
           "general": "不公正、虛假"
         }
       },
-      "image_asset_id": "image-major-11-justice"
+      "image_asset_id": "image-major-11-justice",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-12-the-hanged-man",
@@ -404,7 +548,19 @@
           "general": "犧牲無回報、停滯"
         }
       },
-      "image_asset_id": "image-major-12-the-hanged-man"
+      "image_asset_id": "image-major-12-the-hanged-man",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-13-death",
@@ -434,7 +590,19 @@
           "general": "害怕改變、停滯"
         }
       },
-      "image_asset_id": "image-major-13-death"
+      "image_asset_id": "image-major-13-death",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-14-temperance",
@@ -464,7 +632,19 @@
           "general": "過度、失衡"
         }
       },
-      "image_asset_id": "image-major-14-temperance"
+      "image_asset_id": "image-major-14-temperance",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-15-the-devil",
@@ -493,7 +673,19 @@
           "general": "解脫覺醒"
         }
       },
-      "image_asset_id": "image-major-15-the-devil"
+      "image_asset_id": "image-major-15-the-devil",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-16-the-tower",
@@ -523,7 +715,19 @@
           "general": "擔心災難、逃避"
         }
       },
-      "image_asset_id": "image-major-16-the-tower"
+      "image_asset_id": "image-major-16-the-tower",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-17-the-star",
@@ -553,7 +757,19 @@
           "general": "絕望、失落"
         }
       },
-      "image_asset_id": "image-major-17-the-star"
+      "image_asset_id": "image-major-17-the-star",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-18-the-moon",
@@ -582,7 +798,19 @@
           "general": "覺醒擺脫恐懼"
         }
       },
-      "image_asset_id": "image-major-18-the-moon"
+      "image_asset_id": "image-major-18-the-moon",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-19-the-sun",
@@ -612,7 +840,19 @@
           "general": "暫時失敗、憂鬱"
         }
       },
-      "image_asset_id": "image-major-19-the-sun"
+      "image_asset_id": "image-major-19-the-sun",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-20-judgement",
@@ -642,7 +882,19 @@
           "general": "自我懷疑、批判"
         }
       },
-      "image_asset_id": "image-major-20-judgement"
+      "image_asset_id": "image-major-20-judgement",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "major-21-the-world",
@@ -672,7 +924,19 @@
           "general": "未完成、拖延"
         }
       },
-      "image_asset_id": "image-major-21-the-world"
+      "image_asset_id": "image-major-21-the-world",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     }
   ]
 }

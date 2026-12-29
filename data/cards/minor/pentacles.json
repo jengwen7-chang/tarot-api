@@ -58,7 +58,19 @@
           "general": "起步不穩、資源尚未到位"
         }
       },
-      "image_asset_id": "image-minor-pentacles-ace"
+      "image_asset_id": "image-minor-pentacles-ace",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-two",
@@ -101,7 +113,19 @@
           "general": "猶豫不決、兩難拉扯"
         }
       },
-      "image_asset_id": "image-minor-pentacles-two"
+      "image_asset_id": "image-minor-pentacles-two",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-three",
@@ -144,7 +168,19 @@
           "general": "協作卡住、期待落差"
         }
       },
-      "image_asset_id": "image-minor-pentacles-three"
+      "image_asset_id": "image-minor-pentacles-three",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-four",
@@ -187,7 +223,19 @@
           "general": "停滯、過度保守"
         }
       },
-      "image_asset_id": "image-minor-pentacles-four"
+      "image_asset_id": "image-minor-pentacles-four",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-five",
@@ -230,7 +278,19 @@
           "general": "消耗過度、難以收束"
         }
       },
-      "image_asset_id": "image-minor-pentacles-five"
+      "image_asset_id": "image-minor-pentacles-five",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-six",
@@ -273,7 +333,19 @@
           "general": "成果延遲、需要更多信任"
         }
       },
-      "image_asset_id": "image-minor-pentacles-six"
+      "image_asset_id": "image-minor-pentacles-six",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-seven",
@@ -316,7 +388,19 @@
           "general": "防衛過強、信心動搖"
         }
       },
-      "image_asset_id": "image-minor-pentacles-seven"
+      "image_asset_id": "image-minor-pentacles-seven",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-eight",
@@ -359,7 +443,19 @@
           "general": "節奏混亂、溝通延誤"
         }
       },
-      "image_asset_id": "image-minor-pentacles-eight"
+      "image_asset_id": "image-minor-pentacles-eight",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-nine",
@@ -402,7 +498,19 @@
           "general": "疲憊、防備心過高"
         }
       },
-      "image_asset_id": "image-minor-pentacles-nine"
+      "image_asset_id": "image-minor-pentacles-nine",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-ten",
@@ -445,7 +553,19 @@
           "general": "壓力過重、需要卸載"
         }
       },
-      "image_asset_id": "image-minor-pentacles-ten"
+      "image_asset_id": "image-minor-pentacles-ten",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-page",
@@ -488,7 +608,19 @@
           "general": "經驗不足、消息不明"
         }
       },
-      "image_asset_id": "image-minor-pentacles-page"
+      "image_asset_id": "image-minor-pentacles-page",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-knight",
@@ -531,7 +663,19 @@
           "general": "衝動、方向不穩"
         }
       },
-      "image_asset_id": "image-minor-pentacles-knight"
+      "image_asset_id": "image-minor-pentacles-knight",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-queen",
@@ -574,7 +718,19 @@
           "general": "過度付出、情緒失衡"
         }
       },
-      "image_asset_id": "image-minor-pentacles-queen"
+      "image_asset_id": "image-minor-pentacles-queen",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     },
     {
       "id": "minor-pentacles-king",
@@ -617,7 +773,19 @@
           "general": "控制欲、僵硬固執"
         }
       },
-      "image_asset_id": "image-minor-pentacles-king"
+      "image_asset_id": "image-minor-pentacles-king",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Original meaning source was not recorded in the repository."
+        }
+      }
     }
   ]
 }

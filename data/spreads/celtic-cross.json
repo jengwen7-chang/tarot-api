@@ -14,7 +14,12 @@
         "zh-Hant": "現在的問題",
         "en": "Present situation"
       },
-      "context": "當下核心狀況"
+      "context": "當下核心狀況",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "challenge",
@@ -23,7 +28,12 @@
         "zh-Hant": "挑戰",
         "en": "Challenge"
       },
-      "context": "阻礙或交叉影響"
+      "context": "阻礙或交叉影響",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "past",
@@ -32,7 +42,12 @@
         "zh-Hant": "過去",
         "en": "Past"
       },
-      "context": "過去因素"
+      "context": "過去因素",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "present",
@@ -41,7 +56,12 @@
         "zh-Hant": "現在",
         "en": "Present"
       },
-      "context": "當前狀況"
+      "context": "當前狀況",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "future",
@@ -50,7 +70,12 @@
         "zh-Hant": "未來",
         "en": "Future"
       },
-      "context": "可能發展"
+      "context": "可能發展",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "subconscious",
@@ -59,7 +84,12 @@
         "zh-Hant": "潛意識",
         "en": "Subconscious"
       },
-      "context": "內在或未明說的因素"
+      "context": "內在或未明說的因素",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "attitude",
@@ -68,7 +98,12 @@
         "zh-Hant": "態度",
         "en": "Attitude"
       },
-      "context": "求問者的態度或行動"
+      "context": "求問者的態度或行動",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "environment",
@@ -77,7 +112,12 @@
         "zh-Hant": "環境",
         "en": "Environment"
       },
-      "context": "外部環境或他人影響"
+      "context": "外部環境或他人影響",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "hopes-fears",
@@ -86,7 +126,12 @@
         "zh-Hant": "希望/恐懼",
         "en": "Hopes / fears"
       },
-      "context": "期待或擔憂"
+      "context": "期待或擔憂",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     },
     {
       "id": "outcome",
@@ -95,7 +140,12 @@
         "zh-Hant": "結果",
         "en": "Outcome"
       },
-      "context": "此牌陣所示的可能結果"
+      "context": "此牌陣所示的可能結果",
+      "source_attribution": {
+        "status": "not_recorded",
+        "references": [],
+        "note": "Original source for this position label/context was not recorded in the repository."
+      }
     }
   ],
   "implementation_defaults": {
@@ -109,5 +159,10 @@
     "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
     "original_meaning_sources_recorded": false,
     "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "interpretation_sources": {
+    "status": "not_recorded",
+    "references": [],
+    "note": "No source for a method that combines a question, spread position, and card meaning was recorded."
   }
 }
