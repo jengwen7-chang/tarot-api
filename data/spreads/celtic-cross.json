@@ -14,7 +14,40 @@
         "zh-Hant": "現在的問題",
         "en": "Present situation"
       },
-      "context": "當下核心狀況"
+      "context": "當下核心狀況",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 1, \"The Present / The Self\"",
+            "note": "Directly supports a present/current-situation position and describes it as what is now happening; this supports the repository's \"Present situation\" and \"當下核心狀況\" wording.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "How to Read The Celtic Cross Tarot Spread > Card 1: The present",
+            "note": "Directly defines card 1 as the present and what is happening now, supporting this repository’s first-position current-issue context.",
+            "source_id": "biddy-celtic-cross-guide"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 凱爾特十字 > positions[0]",
+            "note": "Directly describes the first position as the current core situation.",
+            "source_id": "mrizhou-tarot-skill"
+          }
+        ],
+        "note": "The cited item directly covers both the present-situation label and its current-state context."
+      }
     },
     {
       "id": "challenge",
@@ -23,7 +56,40 @@
         "zh-Hant": "挑戰",
         "en": "Challenge"
       },
-      "context": "阻礙或交叉影響"
+      "context": "阻礙或交叉影響",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 2, \"The Problem\"",
+            "note": "Directly describes the position as the challenge faced at this time and something to resolve; this supports \"Challenge\" and \"阻礙或交叉影響\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "How to Read The Celtic Cross Tarot Spread > Card 2: The challenge",
+            "note": "Directly defines card 2 as an immediate challenge, supporting the repository’s second-position challenge/obstacle context.",
+            "source_id": "biddy-celtic-cross-guide"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 凱爾特十字 > positions[1]",
+            "note": "Directly describes the second position as a crossing obstacle.",
+            "source_id": "mrizhou-tarot-skill"
+          }
+        ],
+        "note": "The source explicitly identifies the problem/challenge and obstacle-like function of the position."
+      }
     },
     {
       "id": "past",
@@ -32,7 +98,22 @@
         "zh-Hant": "過去",
         "en": "Past"
       },
-      "context": "過去因素"
+      "context": "過去因素",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 3, \"The Past\"",
+            "note": "Directly says the position shows past events and influences that led to the current state; this supports \"Past\" and \"過去因素\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "Both the label and the past-influence context are directly stated."
+      }
     },
     {
       "id": "present",
@@ -41,7 +122,22 @@
         "zh-Hant": "現在",
         "en": "Present"
       },
-      "context": "當前狀況"
+      "context": "當前狀況",
+      "source_attribution": {
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 1, \"The Present / The Self\"",
+            "note": "The source directly supports the repository's Present/current-situation wording as a concept, but it places that concept at item 1, while the repository assigns it to position order 4. It does not support this repository-specific ordering.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The present/current-situation wording is directly supported, but the cited convention assigns it to a different position number; the repository's position-4 mapping remains unsupported."
+      }
     },
     {
       "id": "future",
@@ -50,7 +146,22 @@
         "zh-Hant": "未來",
         "en": "Future"
       },
-      "context": "可能發展"
+      "context": "可能發展",
+      "source_attribution": {
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 4, \"The Future\"",
+            "note": "The source directly supports Future as a likely near-term development, but places it at item 4, while the repository assigns Future to position order 5. It does not support this repository-specific ordering.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The future/possible-development wording is directly supported, but the exact repository position mapping is not; the cited convention uses a different order."
+      }
     },
     {
       "id": "subconscious",
@@ -59,7 +170,22 @@
         "zh-Hant": "潛意識",
         "en": "Subconscious"
       },
-      "context": "內在或未明說的因素"
+      "context": "內在或未明說的因素",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 6, \"Unconscious\"",
+            "note": "Directly describes unconscious feelings, beliefs, values, and hidden influences; this supports the repository's \"Subconscious\" and \"內在或未明說的因素\" wording.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source directly supports both the unconscious/subconscious concept and hidden, not-yet-articulated factors."
+      }
     },
     {
       "id": "attitude",
@@ -68,7 +194,22 @@
         "zh-Hant": "態度",
         "en": "Attitude"
       },
-      "context": "求問者的態度或行動"
+      "context": "求問者的態度或行動",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 7, \"Your Influence\"",
+            "note": "Directly relates the position to how the querent sees themself and how that perception influences the situation; this supports the repository's attitude/action context.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source directly supports a querent-centered attitude/influence position, including its effect on how the situation plays out."
+      }
     },
     {
       "id": "environment",
@@ -77,7 +218,31 @@
         "zh-Hant": "環境",
         "en": "Environment"
       },
-      "context": "外部環境或他人影響"
+      "context": "外部環境或他人影響",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 8, \"External Influence\"",
+            "note": "Directly describes the world around the querent, social/emotional environment, and effects of others; this supports \"Environment\" and \"外部環境或他人影響\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 凱爾特十字 > positions[7] > 外部環境",
+            "note": "Directly labels position 8 as external environment, matching the repository’s environment/other-people context.",
+            "source_id": "mrizhou-tarot-skill"
+          }
+        ],
+        "note": "The source explicitly covers external environment and influence from other people."
+      }
     },
     {
       "id": "hopes-fears",
@@ -86,7 +251,31 @@
         "zh-Hant": "希望/恐懼",
         "en": "Hopes / fears"
       },
-      "context": "期待或擔憂"
+      "context": "期待或擔憂",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 9, \"Hopes and Fears\"",
+            "note": "Directly states that the position can represent secret desires and what the querent is trying to avoid; this supports \"Hopes / fears\" and \"期待或擔憂\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 凱爾特十字 > positions[8] > 希望與恐懼",
+            "note": "Directly labels position 9 as hopes and fears, matching the repository’s label and context.",
+            "source_id": "mrizhou-tarot-skill"
+          }
+        ],
+        "note": "Both hope/desire and fear/avoidance are explicitly stated."
+      }
     },
     {
       "id": "outcome",
@@ -95,19 +284,114 @@
         "zh-Hant": "結果",
         "en": "Outcome"
       },
-      "context": "此牌陣所示的可能結果"
+      "context": "此牌陣所示的可能結果",
+      "source_attribution": {
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 10, \"Outcome\"",
+            "note": "Directly describes the position as a summary and likely resolution of the event; this supports \"Outcome\" and \"此牌陣所示的可能結果\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "How to Read The Celtic Cross Tarot Spread > Card 10: Outcome",
+            "note": "Directly describes card 10 as the direction of the situation and how the question may be resolved.",
+            "source_id": "biddy-celtic-cross-guide"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "assets/spreads.json > 凱爾特十字 > positions[9] > 最終結果",
+            "note": "Directly labels position 10 as the final outcome.",
+            "source_id": "mrizhou-tarot-skill"
+          }
+        ],
+        "note": "The source directly supports the outcome label and likely-result context."
+      }
     }
   ],
   "implementation_defaults": {
     "draw_without_replacement": true,
     "reversal_probability": 0.25
   },
-  "interpretation_note": "Position labels reflect this repository’s current implementation; Tarot spread conventions can vary.",
+  "interpretation_note": "Position labels and order reflect this repository’s current implementation and can differ across traditions. Cited methods document particular Waite and contemporary approaches; this repository does not claim that its present layout is identical to either source.",
   "provenance": {
     "type": "extracted_from_existing_project_code",
     "path": "server.py",
     "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
     "original_meaning_sources_recorded": false,
     "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "interpretation_sources": {
+    "status": "documented",
+    "references": [
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "Section 7: An Ancient Celtic Method of Divination; opening paragraph; passages beginning \"This mode of divination is the most suitable for obtaining an answer to a definite question\" and \"The TENTH is what will come\"",
+        "note": "Directly presents a method that starts with a definite question, assigns cards to defined spread roles, and interprets the final card together with the other cards and their official divinatory meanings.",
+        "source_id": "waite-1910-pictorial-key-to-the-tarot"
+      },
+      {
+        "source_id": "labyrinthos-celtic-cross-positions",
+        "locator": "Sections “Understanding the Relationships in the 10 Card Celtic Cross Tarot Spread” and “Comparing and Contrasting Pairs in the Celtic Cross Spread”; item 10, “Outcome”",
+        "covers": [
+          "interpretation_method"
+        ],
+        "note": "Directly describes making a narrative from the spread, reading linked card groups, comparing card pairs, and treating Outcome as a summary of prior cards; it is a contemporary method description, not a source for card meanings or a deterministic software algorithm."
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "How to Read The Celtic Cross Tarot Spread > Mastering the Celtic Cross: Exploring the Dynamics Between the Tarot Cards; Card 1–10 definitions",
+        "note": "Directly describes card dynamics, comparisons among position pairs, and telling the Celtic Cross reading as a story; the article notes that versions differ.",
+        "source_id": "biddy-celtic-cross-guide"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "docs/integration.md > How a reading is grounded; card_context() and grounding_block()",
+        "note": "Directly describes a technical reading context built from the question, selected spread, positions, and retrieved card meanings; it is not evidence that this repository implements that flow.",
+        "source_id": "tarotoo-tarot-card-dataset"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "SKILL.md > 解读",
+        "note": "Directly centers a reading on the user’s actual question, card meanings, orientation, positions, and card-to-card relationships; the detailed sequence is this candidate’s own framework.",
+        "source_id": "daman-ovo-0404-tarot-skill"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "塔羅牌義速查簡表 > opening explanation of choosing and combining meanings",
+        "note": "Directly describes choosing suitable meanings and combining them in a spread for the whole answer; it is a generic method, not a Celtic Cross position map.",
+        "source_id": "nes-tarot-reading-method"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "references/reading.md > 先看全局 and 相鄰牌怎麼串",
+        "note": "Directly describes reading the spread as a whole and comparing related positions; this is a contemporary skill’s approach, not a historical source for Celtic Cross positions.",
+        "source_id": "mrizhou-tarot-skill"
+      }
+    ],
+    "note": "Waite §7, Labyrinthos, and Biddy Tarot describe particular Celtic Cross methods and card relationships. Tarotoo, Daman, NES, and Mrizhou give additional contemporary integration approaches. They differ in source, layout, and scope; this repository does not claim that its code or AI implements a single fixed synthesis algorithm."
   }
 }

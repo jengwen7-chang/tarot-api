@@ -58,7 +58,28 @@
           "general": "起步不穩、資源尚未到位"
         }
       },
-      "image_asset_id": "image-minor-wands-ace"
+      "image_asset_id": "image-minor-wands-ace",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Ace of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/ace-of-wands",
+              "note": "原文直接列出“principle, beginning, source”與“starting point of enterprises”，支持開始／起點；未直接支持行動、熱情、創造力或能量萌芽。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持原欄位中的起點概念；行動、熱情、創造力與能量萌芽未由該正文直接支持，因此整條不是 documented。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite 原文為“Fall, decadence, ruin, perdition, to perish ... clouded joy”，沒有直接核對到起步不穩或資源尚未到位。"
+        }
+      }
     },
     {
       "id": "minor-wands-two",
@@ -101,7 +122,19 @@
           "general": "猶豫不決、兩難拉扯"
         }
       },
-      "image_asset_id": "image-minor-wands-two"
+      "image_asset_id": "image-minor-wands-two",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "原文列 riches、fortune、magnificence，另列 physical suffering、disease、chagrin、sadness；未直接支持選擇、平衡或初步規劃。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "原文的反位條目不直接支持猶豫不決或兩難拉扯。"
+        }
+      }
     },
     {
       "id": "minor-wands-three",
@@ -144,7 +177,28 @@
           "general": "協作卡住、期待落差"
         }
       },
-      "image_asset_id": "image-minor-wands-three"
+      "image_asset_id": "image-minor-wands-three",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Three of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/three-of-wands",
+              "note": "原文直接說“able co-operation in business”；未直接說擴展或看見成果。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持合作；擴展與看見成果未由該正文直接支持。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "原文反位為 end of troubles、suspension or cessation of adversity、toil and disappointment，未直接支持協作卡住或期待落差。"
+        }
+      }
     },
     {
       "id": "minor-wands-four",
@@ -187,7 +241,28 @@
           "general": "停滯、過度保守"
         }
       },
-      "image_asset_id": "image-minor-wands-four"
+      "image_asset_id": "image-minor-wands-four",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Four of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/four-of-wands",
+              "note": "原文直接列“repose, concord, harmony, prosperity, peace”；repose 支持休整，和諧／安定語境部分支持穩定；未直接說建立基礎。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持休整與部分穩定意涵；建立基礎未直接出現。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite 原文明確說反位 meaning remains unaltered，並列 prosperity、increase、felicity、beauty、embellishment；未直接支持停滯或過度保守。"
+        }
+      }
     },
     {
       "id": "minor-wands-five",
@@ -230,7 +305,28 @@
           "general": "消耗過度、難以收束"
         }
       },
-      "image_asset_id": "image-minor-wands-five"
+      "image_asset_id": "image-minor-wands-five",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Five of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/five-of-wands",
+              "note": "原文列“strenuous competition and struggle”及“battle of life”，直接支持競爭／衝突與挑戰語境；未直接支持重新調整。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持衝突與挑戰；重新調整未由原文直接支持。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文為 litigation、disputes、trickery、contradiction，未直接支持消耗過度或難以收束。"
+        }
+      }
     },
     {
       "id": "minor-wands-six",
@@ -273,7 +369,37 @@
           "general": "成果延遲、需要更多信任"
         }
       },
-      "image_asset_id": "image-minor-wands-six"
+      "image_asset_id": "image-minor-wands-six",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Six of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/six-of-wands",
+              "note": "原文列 victor triumphing、great news、expectation crowned with its own desire、crown of hope，支持成功／進展方向；未直接支持改善或支持。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持成功／進展方向，不能把它擴充為改善與支持。"
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Six of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/six-of-wands",
+              "note": "原文反位直接列“indefinite delay”；未直接支持需要更多信任。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持延遲；需要更多信任未由原文直接支持。"
+        }
+      }
     },
     {
       "id": "minor-wands-seven",
@@ -316,7 +442,28 @@
           "general": "防衛過強、信心動搖"
         }
       },
-      "image_asset_id": "image-minor-wands-seven"
+      "image_asset_id": "image-minor-wands-seven",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Seven of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/seven-of-wands",
+              "note": "原文描寫 six attacking one with the vantage position，並列 valour、success，支持防守立場／抗爭語境；未直接使用守住界線一詞。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "正文支持勇於守勢與成功，但未逐項直接支持欄位全部用語，尤其創造力與明確的界線表述。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文為 perplexity、embarrassments、anxiety、indecision，未直接支持防衛過強或信心動搖。"
+        }
+      }
     },
     {
       "id": "minor-wands-eight",
@@ -359,7 +506,28 @@
           "general": "節奏混亂、溝通延誤"
         }
       },
-      "image_asset_id": "image-minor-wands-eight"
+      "image_asset_id": "image-minor-wands-eight",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Eight of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/eight-of-wands",
+              "note": "原文直接列 activity、swiftness、great haste、speed towards an end、that which is on the move；支持速度與流動，但未直接支持訊息流動。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持速度／移動；訊息流動未由原文直接支持。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文列 jealousy、internal dispute、stingings of conscience、quarrels、domestic disputes，未直接支持節奏混亂或溝通延誤。"
+        }
+      }
     },
     {
       "id": "minor-wands-nine",
@@ -402,7 +570,28 @@
           "general": "疲憊、防備心過高"
         }
       },
-      "image_asset_id": "image-minor-wands-nine"
+      "image_asset_id": "image-minor-wands-nine",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Nine of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/nine-of-wands",
+              "note": "原文直接列“strength in opposition”及 meet an onslaught boldly，支持韌性／抵抗；未直接支持累積經驗。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持抵抗與韌性；累積經驗未由正文直接支持。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文為 obstacles、adversity、calamity，未直接支持疲憊或防備心過高。"
+        }
+      }
     },
     {
       "id": "minor-wands-ten",
@@ -445,7 +634,37 @@
           "general": "壓力過重、需要卸載"
         }
       },
-      "image_asset_id": "image-minor-wands-ten"
+      "image_asset_id": "image-minor-wands-ten",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Ten of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/ten-of-wands",
+              "note": "原文以 man oppressed by the weight of ten staves 及 chief meaning is oppression，直接支持負荷／壓迫；另列 success、gain，但未直接支持階段完成。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持負荷過重的核心；階段完成與欄位其他用語未完整直接支持。"
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Ten of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/ten-of-wands",
+              "note": "反位正文可見 difficulties，與壓力／困難方向相符；未直接支持需要卸載。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持困難／壓力方向；需要卸載未由原文直接支持。"
+        }
+      }
     },
     {
       "id": "minor-wands-page",
@@ -488,7 +707,37 @@
           "general": "經驗不足、消息不明"
         }
       },
-      "image_asset_id": "image-minor-wands-page"
+      "image_asset_id": "image-minor-wands-page",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Page of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/page-of-wands",
+              "note": "原文直接列 envoy、postman、tidings、family intelligence，支持訊息／傳遞；未直接支持學習與探索。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持訊息與傳遞；學習、探索及創造力未由該正文直接支持。"
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Page of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/page-of-wands",
+              "note": "反位列 anecdotes、announcements、evil news、indecision、instability；支持消息／公告與不穩定方向，但未直接支持經驗不足。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持消息／公告與不穩定方向；經驗不足未由原文直接支持。"
+        }
+      }
     },
     {
       "id": "minor-wands-knight",
@@ -531,7 +780,28 @@
           "general": "衝動、方向不穩"
         }
       },
-      "image_asset_id": "image-minor-wands-knight"
+      "image_asset_id": "image-minor-wands-knight",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Knight of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/knight-of-wands",
+              "note": "原文以 on a journey、motion of the horse、Departure、flight、emigration、Change of residence 直接支持移動／行動方向；未直接支持追求目標或創造力。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持移動與行動方向；追求目標未由原文直接支持。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文為 rupture、division、interruption、discord，未直接支持衝動或方向不穩。"
+        }
+      }
     },
     {
       "id": "minor-wands-queen",
@@ -574,7 +844,28 @@
           "general": "過度付出、情緒失衡"
         }
       },
-      "image_asset_id": "image-minor-wands-queen"
+      "image_asset_id": "image-minor-wands-queen",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > Queen of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/queen-of-wands",
+              "note": "原文列 friendly、chaste、loving、honourable，並說 suit of life and animation；支持關懷／生命力方向，但未直接支持成熟照顧、滋養與承接的完整表述。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持友善、愛與生命力方向；欄位的成熟照顧、滋養與承接未全部直接出現。"
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "反位原文列 good、economical、obliging、serviceable，以及特定位置下 opposition、jealousy、deceit；未直接支持過度付出或情緒失衡。"
+        }
+      }
     },
     {
       "id": "minor-wands-king",
@@ -617,7 +908,37 @@
           "general": "控制欲、僵硬固執"
         }
       },
-      "image_asset_id": "image-minor-wands-king"
+      "image_asset_id": "image-minor-wands-king",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > King of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/king-of-wands",
+              "note": "原文直接列 dark, ardent, lithe, animated, impassioned, noble，以及 honest and conscientious；支持熱情與成熟／高貴力量方向，但未直接支持掌控或決策。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持熱情、活力與品格力量；掌控、決策及創造力未由正文直接支持。"
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 2 The Lesser Arcana > King of Wands; https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/king-of-wands",
+              "note": "反位列“Good, but severe; austere, yet tolerant”，可直接支持嚴厲／嚴苛方向；未直接支持控制欲，且僵硬固執只是近似轉述。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "反位只支持 severe/austere 的嚴苛方向；控制欲與完整的僵硬固執表述未由正文直接支持。"
+        }
+      }
     }
   ]
 }

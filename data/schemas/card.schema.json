@@ -4,7 +4,7 @@
   "title": "Tarot card record",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "deck_id", "arcana", "number", "name", "keywords", "meanings", "image_asset_id"],
+  "required": ["id", "deck_id", "arcana", "number", "name", "keywords", "meanings", "meaning_sources", "image_asset_id"],
   "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
     "deck_id": {"type": "string", "minLength": 1},
@@ -60,8 +60,16 @@
       },
       "additionalProperties": false
     },
-    "image_asset_id": {"type": "string", "minLength": 1},
-    "sources": {"type": "array", "items": {"type": "object"}}
+    "meaning_sources": {
+      "type": "object",
+      "required": ["upright", "reversed"],
+      "properties": {
+        "upright": {"$ref": "source-attribution.schema.json"},
+        "reversed": {"$ref": "source-attribution.schema.json"}
+      },
+      "additionalProperties": false
+    },
+    "image_asset_id": {"type": "string", "minLength": 1}
   },
   "$defs": {
     "meaning": {

@@ -73,10 +73,16 @@
     "prompt_list": "images/prompts.txt",
     "card_image_count": 78
   },
+  "sources": {
+    "registry": "data/sources/registry.json",
+    "schema": "data/schemas/source-registry.schema.json"
+  },
   "schemas": {
     "card": "data/schemas/card.schema.json",
     "card_collection": "data/schemas/card-collection.schema.json",
     "spread": "data/schemas/spread.schema.json",
+    "source_attribution": "data/schemas/source-attribution.schema.json",
+    "source_registry": "data/schemas/source-registry.schema.json",
     "rules": "data/schemas/rules.schema.json",
     "asset_manifest": "data/schemas/asset-manifest.schema.json",
     "catalog": "data/schemas/catalog.schema.json"

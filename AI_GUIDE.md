@@ -19,8 +19,10 @@
 
 ## 解讀資料時的限制
 
-- 牌義資料是從既有 `server.py` 抽取而來；原始牌義來源尚未記錄。不要虛構來源，也不要把專案文字宣稱為所有塔羅傳統的定論。
+- 牌義資料是從既有 `server.py` 抽取而來；`provenance` 只記錄程式碼抽取來源，不是原始牌義書目。不要虛構來源，也不要把專案文字宣稱為所有塔羅傳統的定論。
 - 正位與逆位文字是不同欄位。抽牌方向、牌陣位置和牌義是分開的概念，不要混成一個無來源的「固定規則」。
+- 每張牌以 `meaning_sources.upright` 與 `.reversed` 分別標註來源狀態；牌位以 `source_attribution`、牌陣整體解讀方法以 `interpretation_sources` 標註。狀態意義與統一引用格式見 `data/sources/README.md`。
+- 每筆引用的 `source_id` 必須存在於 `CATALOG.json` 指向的來源 registry，並提供精確 `locator` 與 `covers`。`not_recorded` 表示倉庫沒有可追溯來源紀錄，不可自行補成書目。
 - `data/rules/legacy-api-defaults.json` 和牌陣中的 `implementation_defaults` 描述目前專案程式的行為，不代表使用者指定了這些設定，也不代表通用占卜慣例。
 - 需要補充新的流派或來源時，先記錄名稱、版本／出版資訊及可查來源；不要默默覆寫現有內容。
 

@@ -4,7 +4,7 @@
   "title": "Tarot spread definition",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "id", "name", "card_count", "positions"],
+  "required": ["schema_version", "id", "name", "card_count", "positions", "interpretation_sources"],
   "properties": {
     "schema_version": {"type": "string"},
     "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
@@ -21,7 +21,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "order", "name", "context"],
+        "required": ["id", "order", "name", "context", "source_attribution"],
         "properties": {
           "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
           "order": {"type": "integer", "minimum": 1},
@@ -31,7 +31,8 @@
             "properties": {"zh-Hant": {"type": "string"}, "en": {"type": "string"}},
             "additionalProperties": {"type": "string"}
           },
-          "context": {"type": "string"}
+          "context": {"type": "string"},
+          "source_attribution": {"$ref": "source-attribution.schema.json"}
         }
       }
     },
@@ -44,6 +45,7 @@
       "additionalProperties": true
     },
     "interpretation_note": {"type": "string"},
+    "interpretation_sources": {"$ref": "source-attribution.schema.json"},
     "provenance": {"type": "object"}
   }
 }

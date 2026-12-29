@@ -58,7 +58,28 @@
           "general": "起步不穩、資源尚未到位"
         }
       },
-      "image_asset_id": "image-minor-pentacles-ace"
+      "image_asset_id": "image-minor-pentacles-ace",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/ace-of-pentacles#ace-of-pentacles; heading ‘Ace of Pentacles’, Divinatory Meanings sentence",
+              "note": "Waite directly describes ‘prosperity’ and ‘comfortable material conditions’, supporting the existing material/物質 aspect only.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The existing field also asserts work, body, a new beginning, and energy germination; those points are not directly stated in the cited passage."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No fetched source directly states the full existing reversed wording ‘起步不穩、資源尚未到位’."
+        }
+      }
     },
     {
       "id": "minor-pentacles-two",
@@ -101,7 +122,19 @@
           "general": "猶豫不決、兩難拉扯"
         }
       },
-      "image_asset_id": "image-minor-pentacles-two"
+      "image_asset_id": "image-minor-pentacles-two",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's passage gives gaiety, recreation, news, obstacles, agitation, trouble, and embroilment, but does not directly state the full existing wording about choice, balance, and preliminary planning."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording concerns enforced gaiety, simulated enjoyment, handwriting, composition, and exchange letters, not indecision or being pulled between two alternatives."
+        }
+      }
     },
     {
       "id": "minor-pentacles-three",
@@ -144,7 +177,19 @@
           "general": "協作卡住、期待落差"
         }
       },
-      "image_asset_id": "image-minor-pentacles-three"
+      "image_asset_id": "image-minor-pentacles-three",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite directly states métier, trade, skilled labour, nobility, renown, and glory, but not the repository's full wording about expansion, cooperation, and seeing results."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite states mediocrity, puerility, pettiness, and weakness; this does not directly support collaboration being blocked or an expectation gap."
+        }
+      }
     },
     {
       "id": "minor-pentacles-four",
@@ -187,7 +232,37 @@
           "general": "停滯、過度保守"
         }
       },
-      "image_asset_id": "image-minor-pentacles-four"
+      "image_asset_id": "image-minor-pentacles-four",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/four-of-pentacles#four-of-pentacles; heading ‘Four of Pentacles’, Divinatory Meanings sentence",
+              "note": "‘The surety of possessions’ and ‘cleaving to that which one has’ directly support the stability/holding-foundation aspect, but not work, body, rest, or the complete field.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source supports only the stability/retention aspect. It does not directly state work, body, rest, or establishing a foundation as the complete existing meaning."
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/four-of-pentacles#four-of-pentacles; heading ‘Four of Pentacles’, Reversed sentence",
+              "note": "Waite's ‘suspense, delay, opposition’ directly overlaps the existing stagnation/停滯 aspect, but not excessive conservatism.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source supports delay/stagnation only; the existing field still lacks direct support for excessive conservatism and the complete wording."
+        }
+      }
     },
     {
       "id": "minor-pentacles-five",
@@ -230,7 +305,28 @@
           "general": "消耗過度、難以收束"
         }
       },
-      "image_asset_id": "image-minor-pentacles-five"
+      "image_asset_id": "image-minor-pentacles-five",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/five-of-pentacles#five-of-pentacles; heading ‘Five of Pentacles’, Divinatory Meanings sentence",
+              "note": "‘Material trouble’ directly supports the material/物質 dimension; the source does not state the repository's work, body, challenge, or readjustment formulation.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Only material trouble is directly supported. Conflict, challenge, and readjustment, as well as work/body, remain unsupported as a complete field."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives disorder, chaos, ruin, discord, and profligacy, which does not directly state over-exhaustion or difficulty bringing matters to a close."
+        }
+      }
     },
     {
       "id": "minor-pentacles-six",
@@ -273,7 +369,28 @@
           "general": "成果延遲、需要更多信任"
         }
       },
-      "image_asset_id": "image-minor-pentacles-six"
+      "image_asset_id": "image-minor-pentacles-six",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/six-of-pentacles#six-of-pentacles; heading ‘Six of Pentacles’, Divinatory Meanings sentence",
+              "note": "‘Presents, gifts’ and ‘present prosperity’ directly support support/gifts and favorable material progress, but not the entire existing wording.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source supports gifts/support and present prosperity only; improvement, small progress, work, and body are not all directly stated."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed terms are desire, cupidity, envy, jealousy, and illusion, not delayed results or a need for more trust."
+        }
+      }
     },
     {
       "id": "minor-pentacles-seven",
@@ -316,7 +433,19 @@
           "general": "防衛過強、信心動搖"
         }
       },
-      "image_asset_id": "image-minor-pentacles-seven"
+      "image_asset_id": "image-minor-pentacles-seven",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives money, business, barter, altercation, quarrels, innocence, ingenuity, and purgation; it does not directly state insisting on one's position or holding boundaries."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed passage concerns anxiety about lending money, not excessive defensiveness or shaken confidence."
+        }
+      }
     },
     {
       "id": "minor-pentacles-eight",
@@ -359,7 +488,19 @@
           "general": "節奏混亂、溝通延誤"
         }
       },
-      "image_asset_id": "image-minor-pentacles-eight"
+      "image_asset_id": "image-minor-pentacles-eight",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives work, employment, commission, craftsmanship, skill, and business, not speed, change, or flowing messages as the full existing field."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives voided ambition, vanity, cupidity, exaction, usury, and cunning/intrigue, not disordered rhythm or delayed communication."
+        }
+      }
     },
     {
       "id": "minor-pentacles-nine",
@@ -402,7 +543,28 @@
           "general": "疲憊、防備心過高"
         }
       },
-      "image_asset_id": "image-minor-pentacles-nine"
+      "image_asset_id": "image-minor-pentacles-nine",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/nine-of-pentacles#nine-of-pentacles; heading ‘Nine of Pentacles’, image description and Divinatory Meanings",
+              "note": "The description directly says ‘material well-being’, and the meanings include success and accomplishment; these support only limited material/achievement aspects.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source does not directly state accumulated experience or maintaining resilience, nor the complete work/body formulation."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording is roguery, deception, voided project, and bad faith, not fatigue or excessive guardedness."
+        }
+      }
     },
     {
       "id": "minor-pentacles-ten",
@@ -445,7 +607,19 @@
           "general": "壓力過重、需要卸載"
         }
       },
-      "image_asset_id": "image-minor-pentacles-ten"
+      "image_asset_id": "image-minor-pentacles-ten",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives gain, riches, family matters, archives, extraction, and a family abode; it does not directly state maximum responsibility or completion of a stage."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives chance, fatality, loss, robbery, games of hazard, and sometimes gift/dowry/pension, not excessive pressure or needing to unload."
+        }
+      }
     },
     {
       "id": "minor-pentacles-page",
@@ -488,7 +662,37 @@
           "general": "經驗不足、消息不明"
         }
       },
-      "image_asset_id": "image-minor-pentacles-page"
+      "image_asset_id": "image-minor-pentacles-page",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/page-of-pentacles#page-of-pentacles; heading ‘Page of Pentacles’, Divinatory Meanings sentence",
+              "note": "‘Application, study, scholarship, reflection’ and ‘news, messages’ directly support learning and new-message aspects, but not the complete existing wording.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source supports study/learning and news/messages only; exploration, work, body, and the full field are not directly stated."
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/page-of-pentacles#page-of-pentacles; heading ‘Page of Pentacles’, Reversed sentence",
+              "note": "‘Unfavourable news’ directly supports a negative/unclear news aspect, but not lack of experience.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Only the unfavorable-news aspect is directly supported; inexperience and the complete ‘消息不明’ wording are not directly stated."
+        }
+      }
     },
     {
       "id": "minor-pentacles-knight",
@@ -531,7 +735,28 @@
           "general": "衝動、方向不穩"
         }
       },
-      "image_asset_id": "image-minor-pentacles-knight"
+      "image_asset_id": "image-minor-pentacles-knight",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/knight-of-pentacles#knight-of-pentacles; heading ‘Knight of Pentacles’, Divinatory Meanings sentence",
+              "note": "‘Utility, serviceableness, interest, responsibility’ directly supports an action/responsibility and practical-progress aspect, but not the complete repository wording.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "The source supports utility, service, and responsibility only; pursuit of a goal, work/body, and the full ‘推進、行動’ field are not all directly stated."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed terms are inertia, idleness, repose, stagnation, placidity, discouragement, and carelessness, not impulsiveness or unstable direction."
+        }
+      }
     },
     {
       "id": "minor-pentacles-queen",
@@ -574,7 +799,19 @@
           "general": "過度付出、情緒失衡"
         }
       },
-      "image_asset_id": "image-minor-pentacles-queen"
+      "image_asset_id": "image-minor-pentacles-queen",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives opulence, generosity, magnificence, security, and liberty; these do not directly state mature caregiving, nourishment, or holding/supporting others."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives evil, suspicion, suspense, fear, and mistrust, not excessive giving or emotional imbalance."
+        }
+      }
     },
     {
       "id": "minor-pentacles-king",
@@ -617,7 +854,19 @@
           "general": "控制欲、僵硬固執"
         }
       },
-      "image_asset_id": "image-minor-pentacles-king"
+      "image_asset_id": "image-minor-pentacles-king",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives valour, realizing intelligence, business, aptitude, mathematical gifts, and success; it does not directly state control, decision-making, or mature power as the complete existing field."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite gives vice, weakness, ugliness, perversity, corruption, and peril, not control-seeking or rigid stubbornness."
+        }
+      }
     }
   ]
 }

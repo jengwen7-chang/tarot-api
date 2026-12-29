@@ -4,7 +4,7 @@
   "title": "Tarot repository catalog",
   "type": "object",
   "additionalProperties": false,
-  "required": ["catalog_version", "repository_role", "default_working_mode", "deck", "collections", "spreads", "rule_sets", "assets", "schemas", "runtime_status", "optional_adapters"],
+  "required": ["catalog_version", "repository_role", "default_working_mode", "deck", "collections", "spreads", "rule_sets", "assets", "sources", "schemas", "runtime_status", "optional_adapters"],
   "properties": {
     "catalog_version": {"type": "string"},
     "repository_role": {"type": "string"},
@@ -24,6 +24,15 @@
     "spreads": {"type": "array", "items": {"type": "object"}},
     "rule_sets": {"type": "array", "items": {"type": "object"}},
     "assets": {"type": "object"},
+    "sources": {
+      "type": "object",
+      "required": ["registry", "schema"],
+      "properties": {
+        "registry": {"type": "string"},
+        "schema": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
     "schemas": {"type": "object"},
     "runtime_status": {
       "type": "object",

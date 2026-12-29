@@ -58,7 +58,19 @@
           "general": "起步不穩、資源尚未到位"
         }
       },
-      "image_asset_id": "image-minor-cups-ace"
+      "image_asset_id": "image-minor-cups-ace",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's Ace of Cups wording was not found to directly support the complete existing field: 情感、關係、直覺：新的起點與能量萌芽."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for the complete existing field: 起步不穩、資源尚未到位."
+        }
+      }
     },
     {
       "id": "minor-cups-two",
@@ -101,7 +113,19 @@
           "general": "猶豫不決、兩難拉扯"
         }
       },
-      "image_asset_id": "image-minor-cups-two"
+      "image_asset_id": "image-minor-cups-two",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for the complete existing field: 情感、關係、直覺：選擇、平衡與初步規劃."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for the complete existing field: 猶豫不決、兩難拉扯."
+        }
+      }
     },
     {
       "id": "minor-cups-three",
@@ -144,7 +168,37 @@
           "general": "協作卡住、期待落差"
         }
       },
-      "image_asset_id": "image-minor-cups-three"
+      "image_asset_id": "image-minor-cups-three",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "§3.4, Some Additional Meanings of the Lesser Arcana, heading 'Cups', 'Three': https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+              "note": "Waite directly uses 'collaboration' for the Three of Cups in the additional meanings. This supports the existing用語「合作」 only; it does not support 情感、關係、直覺、擴展、看見成果 as a complete field.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "partial because only「合作」is directly supported; the field still lacks direct support for 情感、關係、直覺、擴展、看見成果."
+        },
+        "reversed": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "§3.4, Some Additional Meanings of the Lesser Arcana, heading 'Cups', 'Three': https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+              "note": "Waite directly uses 'achievement' and 'end' for the reversed Three of Cups in the additional meanings; this supports only the broad outcome aspect of「成果」, not「協作卡住、期待落差」.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "partial because only a broad「成果／結束」aspect is directly supported;「協作卡住、期待落差」remains unsupported."
+        }
+      }
     },
     {
       "id": "minor-cups-four",
@@ -187,7 +241,19 @@
           "general": "停滯、過度保守"
         }
       },
-      "image_asset_id": "image-minor-cups-four"
+      "image_asset_id": "image-minor-cups-four",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's direct Four of Cups text does not support the complete existing field: 情感、關係、直覺：穩定、休整與建立基礎."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed Four of Cups text does not directly support 停滯、過度保守."
+        }
+      }
     },
     {
       "id": "minor-cups-five",
@@ -230,7 +296,19 @@
           "general": "消耗過度、難以收束"
         }
       },
-      "image_asset_id": "image-minor-cups-five"
+      "image_asset_id": "image-minor-cups-five",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite directly describes loss, inheritance and frustration, but that does not directly support the complete existing field: 情感、關係、直覺：衝突、挑戰與重新調整."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording does not directly support 消耗過度、難以收束."
+        }
+      }
     },
     {
       "id": "minor-cups-six",
@@ -273,7 +351,19 @@
           "general": "成果延遲、需要更多信任"
         }
       },
-      "image_asset_id": "image-minor-cups-six"
+      "image_asset_id": "image-minor-cups-six",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's Six of Cups text directly mentions the past, memories, happiness and new relations, but not the complete existing field: 情感、關係、直覺：改善、支持與小有進展."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording is 'The future, renewal...' and does not directly support 成果延遲、需要更多信任."
+        }
+      }
     },
     {
       "id": "minor-cups-seven",
@@ -316,7 +406,19 @@
           "general": "防衛過強、信心動搖"
         }
       },
-      "image_asset_id": "image-minor-cups-seven"
+      "image_asset_id": "image-minor-cups-seven",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's Seven of Cups wording concerns imagination, reflection and impermanence, not the complete existing field: 情感、關係、直覺：堅持立場、守住界線."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording 'Desire, will, determination, project' does not directly support 防衛過強、信心動搖."
+        }
+      }
     },
     {
       "id": "minor-cups-eight",
@@ -359,7 +461,19 @@
           "general": "節奏混亂、溝通延誤"
         }
       },
-      "image_asset_id": "image-minor-cups-eight"
+      "image_asset_id": "image-minor-cups-eight",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's direct Eight of Cups text concerns decline or a matter's slight consequence and does not support the complete existing field: 情感、關係、直覺：速度、變化與訊息流動."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording 'Great joy, happiness, feasting' does not directly support 節奏混亂、溝通延誤."
+        }
+      }
     },
     {
       "id": "minor-cups-nine",
@@ -402,7 +516,19 @@
           "general": "疲憊、防備心過高"
         }
       },
-      "image_asset_id": "image-minor-cups-nine"
+      "image_asset_id": "image-minor-cups-nine",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite directly gives concord, contentment, victory, success and satisfaction, but not the complete existing field: 情感、關係、直覺：累積經驗、保持韌性."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording gives truth, loyalty, liberty and variable readings including mistakes and imperfections, not 疲憊、防備心過高."
+        }
+      }
     },
     {
       "id": "minor-cups-ten",
@@ -445,7 +571,28 @@
           "general": "壓力過重、需要卸載"
         }
       },
-      "image_asset_id": "image-minor-cups-ten"
+      "image_asset_id": "image-minor-cups-ten",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "§3.2, The Lesser Arcana, 'Ten of Cups': https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+              "note": "Waite directly says 'perfection of human love and friendship', supporting the broad existing用語「情感、關係」 only; it does not support 責任到頂、階段完成 or the full field.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "partial because direct support is limited to human love/friendship; 情感、關係、直覺、責任到頂、階段完成 is not wholly documented."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording 'repose of the false heart, indignation, violence' does not directly support 壓力過重、需要卸載."
+        }
+      }
     },
     {
       "id": "minor-cups-page",
@@ -488,7 +635,28 @@
           "general": "經驗不足、消息不明"
         }
       },
-      "image_asset_id": "image-minor-cups-page"
+      "image_asset_id": "image-minor-cups-page",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "§3.2, The Lesser Arcana, 'Page of Cups': https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+              "note": "Waite directly uses 'news, message', supporting「新訊息」 only; it does not support 情感、關係、直覺、學習與探索 as a complete field.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "partial because only「新訊息」is directly supported; 學習與探索 and the other listed points remain unsupported."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording 'Taste, inclination, attachment, seduction, deception, artifice' does not directly support 經驗不足、消息不明."
+        }
+      }
     },
     {
       "id": "minor-cups-knight",
@@ -531,7 +699,28 @@
           "general": "衝動、方向不穩"
         }
       },
-      "image_asset_id": "image-minor-cups-knight"
+      "image_asset_id": "image-minor-cups-knight",
+      "meaning_sources": {
+        "upright": {
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "§3.2, The Lesser Arcana, 'Knight of Cups': https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+              "note": "Waite directly uses 'arrival, approach, advances, proposition, invitation, incitement', supporting a limited「推進／行動」aspect; it does not support 情感、關係、直覺、追求目標 as a complete field.",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "partial because only the approach/advance/action aspect is directly supported; the rest of the field remains unsupported."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "Waite's reversed wording concerns trickery, artifice, subtlety, swindling, duplicity and fraud, not the complete existing field: 衝動、方向不穩."
+        }
+      }
     },
     {
       "id": "minor-cups-queen",
@@ -574,7 +763,19 @@
           "general": "過度付出、情緒失衡"
         }
       },
-      "image_asset_id": "image-minor-cups-queen"
+      "image_asset_id": "image-minor-cups-queen",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching Waite wording was found for the complete existing field: 情感、關係、直覺：成熟照顧、滋養與承接."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for 過度付出、情緒失衡."
+        }
+      }
     },
     {
       "id": "minor-cups-king",
@@ -617,7 +818,19 @@
           "general": "控制欲、僵硬固執"
         }
       },
-      "image_asset_id": "image-minor-cups-king"
+      "image_asset_id": "image-minor-cups-king",
+      "meaning_sources": {
+        "upright": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for the complete existing field: 情感、關係、直覺：掌控、決策與成熟力量."
+        },
+        "reversed": {
+          "status": "not_recorded",
+          "references": [],
+          "note": "No directly matching source wording was found for 控制欲、僵硬固執."
+        }
+      }
     }
   ]
 }
