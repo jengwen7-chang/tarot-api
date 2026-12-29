@@ -34,6 +34,6 @@
 
 - 新增牌卡時使用唯一、穩定的英文 slug ID；不可用顯示名稱作為唯一鍵。
 - 依 `data/schemas/` 中的 JSON Schema 維持資料格式，更新 `CATALOG.json` 與完整性測試。
-- 只有明確的 API 任務才修改 `server.py`。若 API 需要改為讀取 canonical JSON，先保留現有路由與回應格式，並另外測試相容性。
-- 目前 `server.py` 尚未讀取 `CATALOG.json` 或 `data/` 中的結構化資料；它仍有自己的程式碼內資料。因此只修改 JSON 不會改變 API 回應。若任務明確涉及既有 API 資料，先檢查兩邊並維持一致；若要遷移 adapter，另加回應相容性測試。
+- 只有明確的 API 任務才修改 `server.py`。adapter 已透過 `CATALOG.json` 載入 `data/cards/`、`data/spreads/` 和 `data/rules/`；修改時保留既有路由、參數限制及回應欄位，並更新 API 相容性測試。
+- `server.py` 在啟動時載入 JSON。編輯資料檔後需重新啟動服務才能套用；牌義或規則更新應改結構化資料，不要另加一份程式碼內副本。
 - 完成後至少執行 `python3 -m unittest discover -s tests -v`。

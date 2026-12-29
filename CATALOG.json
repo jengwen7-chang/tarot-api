@@ -83,14 +83,14 @@
   },
   "runtime_status": {
     "api_adapter": "server.py",
-    "uses_catalog_data": false,
-    "migration_status": "not_migrated"
+    "uses_catalog_data": true,
+    "migration_status": "complete"
   },
   "optional_adapters": [
     {
       "id": "legacy-fastapi",
       "path": "server.py",
-      "purpose": "Optional REST interface; not the repository’s primary purpose. It still uses inline data and does not read the structured JSON collections."
+      "purpose": "Optional REST interface; not the repository’s primary purpose. It loads card, spread, and rule data through this catalog."
     }
   ]
 }

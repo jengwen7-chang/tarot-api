@@ -39,13 +39,13 @@ class TarotCatalogTests(unittest.TestCase):
         self.assertIn("knowledge and assets library", self.catalog["repository_role"])
         self.assertIn("Do not assume a backend/API task", self.catalog["default_working_mode"])
         self.assertEqual(self.catalog["optional_adapters"][0]["path"], "server.py")
-        self.assertFalse(self.catalog["runtime_status"]["uses_catalog_data"])
-        self.assertEqual(self.catalog["runtime_status"]["migration_status"], "not_migrated")
+        self.assertTrue(self.catalog["runtime_status"]["uses_catalog_data"])
+        self.assertEqual(self.catalog["runtime_status"]["migration_status"], "complete")
         guide = (ROOT / "AI_GUIDE.md").read_text(encoding="utf-8")
         agent_instructions = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
         self.assertIn("Do not add, expand, or deploy a backend/API", agent_instructions)
         self.assertIn("server.py", guide)
-        self.assertIn("尚未讀取", guide)
+        self.assertIn("已透過 `CATALOG.json` 載入", guide)
 
     def test_card_collections_have_expected_counts_and_unique_ids(self):
         cards = []
