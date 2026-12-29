@@ -47,14 +47,32 @@
       "image_asset_id": "image-major-00-the-fool",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', 'Zero. The Fool'",
+              "note": "原文直接支持 folly／mania／extravagance／intoxication 等『愚昧、放縱、失控』概念；不支持既有欄位的『新的開始、自由、冒險』整組用語。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "原文只覆蓋部分概念，『新的開始、自由、冒險』仍缺乏直接支持，因此不能標為 documented。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', 'Zero. The Fool', Reversed",
+              "note": "原文直接支持 negligence／carelessness／apathy 等『疏忽、粗心、冷漠』概念；不支持『衝動、魯莽、固執』整組用語。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只有部分語義重疊，既有三項並未全部由原文直接支持。"
         }
       }
     },
@@ -89,14 +107,32 @@
       "image_asset_id": "image-major-01-the-magician",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '1. The Magician'",
+              "note": "原文直接支持 skill／self-confidence／will（技能、自信、意志）；不直接呈現『創造力』作為本欄位用語。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "技能與意志獲直接支持，但『創造力』未被原文以同等明確用語支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '1. The Magician', Reversed",
+              "note": "原文直接支持 disgrace／disquiet（恥辱、不安）等負面概念；不支持『技藝不精、欺騙』整組用語。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "既有反位文字與原文只有部分重疊，仍缺『技藝不精、欺騙』的直接證據。"
         }
       }
     },
@@ -131,14 +167,23 @@
       "image_asset_id": "image-major-02-the-high-priestess",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '2. The High Priestess'",
+              "note": "原文直接支持 secrets／mystery／wisdom／science（神秘、智慧、知識）；不直接支持『直覺』。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "『智慧、神秘』有直接支持，但『直覺』未被該段明確寫出。"
         },
         "reversed": {
           "status": "not_recorded",
           "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "note": "Waite 反位原文為 passion、moral or physical ardor、conceit、surface knowledge，不能精確核對既有『冷漠、封閉』。"
         }
       }
     },
@@ -173,14 +218,32 @@
       "image_asset_id": "image-major-03-the-empress",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '3. The Empress'",
+              "note": "原文直接支持 fruitfulness／action／initiative（豐饒、行動、主動）；不直接支持『母性』。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "『豐盛、創造』可部分對應 fruitfulness／initiative，但『母性』及整組文字未全被支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '3. The Empress', Reversed",
+              "note": "原文直接支持 vacillation（搖擺）；不支持『依賴、過度保護』。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持部分反位概念，兩項既有用語仍未獲直接支持。"
         }
       }
     },
@@ -215,14 +278,32 @@
       "image_asset_id": "image-major-04-the-emperor",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '4. The Emperor'",
+              "note": "原文直接列出 stability、power、authority、will，對應穩定、權威、意志／領導的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists stability, power and authority, but does not directly name leadership as a meaning; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '4. The Emperor', Reversed",
+              "note": "原文列 benevolence、compassion、confusion、obstruction、immaturity，未列 tyrant／stubbornness。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "既有『暴君、固執』沒有直接對應原文，不能標為 documented。"
         }
       }
     },
@@ -257,14 +338,32 @@
       "image_asset_id": "image-major-05-the-hierophant",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '5. The Hierophant'",
+              "note": "原文直接支持 marriage／alliance／inspiration／mercy and goodness（結合、指導性／善意）；不直接列 traditional faith。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "『傳統、信仰』未在該牌義列表明確出現，整欄仍只部分支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '5. The Hierophant', Reversed",
+              "note": "原文直接支持 society／good understanding／concord／weakness，未支持反叛、創新。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "原文未直接支持既有兩項反位用語。"
         }
       }
     },
@@ -299,14 +398,32 @@
       "image_asset_id": "image-major-06-the-lovers",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '6. The Lovers'",
+              "note": "原文直接支持 attraction／love／beauty，與愛情結合及和諧的部分語義相近；未直接列 choice。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "愛情與吸引力有直接支持，但『選擇』及整組既有文字未全被原文支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '6. The Lovers', Reversed",
+              "note": "原文直接支持 failure／foolish designs／marriage frustrated／contrarieties，與不和部分對應；未直接列誘惑。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "『不和』可由 contrarieties 部分支持，但『誘惑』缺乏直接證據。"
         }
       }
     },
@@ -341,14 +458,32 @@
       "image_asset_id": "image-major-07-the-chariot",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '7. The Chariot'",
+              "note": "原文直接支持 triumph／providence（勝利、助力）；未直接列意志與決心。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持勝利相關要點，不能覆蓋整個既有欄位。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '7. The Chariot', Reversed",
+              "note": "原文直接支持 defeat（失敗）；未直接列缺乏方向。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "僅『失敗』有直接支持，另一要點缺證。"
         }
       }
     },
@@ -383,14 +518,32 @@
       "image_asset_id": "image-major-08-strength",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '8. Fortitude'",
+              "note": "原文直接列 power、energy、courage、complete success，支持勇氣與內在力量的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists power, energy and courage, but does not directly list patience; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '8. Fortitude', Reversed",
+              "note": "原文直接列 weakness（軟弱）及 abuse of power／discord，支持既有反位核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists weakness, but does not directly list lack of confidence; this attribution is partial."
         }
       }
     },
@@ -425,14 +578,32 @@
       "image_asset_id": "image-major-09-the-hermit",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '9. The Hermit'",
+              "note": "原文直接支持 prudence／circumspection（審慎、內省式考量）；未直接列智慧、指引。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只有部分概念可直接對應，智慧與指引仍缺直接支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '9. The Hermit', Reversed",
+              "note": "原文直接支持 fear／unreasoned caution（恐懼、無理由的謹慎）；未直接列孤立。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "過度謹慎有直接支持，但孤立沒有。"
         }
       }
     },
@@ -467,14 +638,32 @@
       "image_asset_id": "image-major-10-wheel-of-fortune",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '10. Wheel of Fortune'",
+              "note": "原文直接列 destiny、fortune、success、luck，支持命運轉變、機會與幸運的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists destiny, fortune, success and luck, but does not directly state the existing wording about change and opportunity; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '10. Wheel of Fortune', Reversed",
+              "note": "原文直接列 increase／abundance／superfluity，未支持不走運、固執。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "既有反位文字與原文不一致，僅能部分記錄來源限制。"
         }
       }
     },
@@ -509,14 +698,32 @@
       "image_asset_id": "image-major-11-justice",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "documented",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '11. Justice'",
+              "note": "原文直接列 equity、rightness、law，支持公正、真相／正當性與法律核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "原文直接支持正位欄位的核心含義。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '11. Justice', Reversed",
+              "note": "原文直接列 legal complications、bias、excessive severity，與不公正部分相符；未直接列虛假。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "反位的法律偏差與不公有部分支持，但虛假缺直接證據。"
         }
       }
     },
@@ -551,14 +758,23 @@
       "image_asset_id": "image-major-12-the-hanged-man",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '12. The Hanged Man'",
+              "note": "原文直接列 wisdom、sacrifice、intuition、discernment，支持犧牲、等待／審慎與新視角核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists sacrifice, wisdom, discernment and intuition, but does not directly state waiting or a new perspective; this attribution is partial."
         },
         "reversed": {
           "status": "not_recorded",
           "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "note": "原文反位為 selfishness、the crowd、body politic，無法精確核對『犧牲無回報、停滯』。"
         }
       }
     },
@@ -593,14 +809,32 @@
       "image_asset_id": "image-major-13-death",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '13. Death'",
+              "note": "原文直接列 end、mortality、destruction、corruption，支持結束與轉變／重生相關的結束性核心。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists end and mortality; the existing wording also says transformation and rebirth, which this passage does not directly state; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '13. Death', Reversed",
+              "note": "原文直接列 inertia／lethargy／hope destroyed，支持停滯及恐懼改變的部分後果；未直接列害怕改變。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只部分覆蓋既有反位文字，不能標為 documented。"
         }
       }
     },
@@ -635,14 +869,32 @@
       "image_asset_id": "image-major-14-temperance",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '14. Temperance'",
+              "note": "原文直接列 economy、moderation、management，支持平衡、耐心／節制的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists moderation and management, but does not directly state patience or balance as the existing field does; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '14. Temperance', Reversed",
+              "note": "原文直接列 disunion／unfortunate combinations／competing interests，支持失衡或不協調；未直接列過度。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只支持部分反位概念。"
         }
       }
     },
@@ -676,14 +928,32 @@
       "image_asset_id": "image-major-15-the-devil",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '15. The Devil'",
+              "note": "原文直接列 violence、vehemence、force、fatality，支持束縛／強制與慾望力量的部分語義；未直接列物質。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "既有三項只部分可由原文支持。"
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '15. The Devil', Reversed",
+              "note": "原文直接列 weakness／blindness，未直接列解脫覺醒。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "反位既有概念未被原文完整直接呈現。"
         }
       }
     },
@@ -718,14 +988,32 @@
       "image_asset_id": "image-major-16-the-tower",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '16. The Tower'",
+              "note": "原文直接列 calamity、ruin、unforeseen catastrophe，支持突變、瓦解的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists calamity, ruin and unforeseen catastrophe, but does not directly state awakening; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '16. The Tower', Reversed",
+              "note": "原文直接列 oppression／imprisonment／tyranny，未直接列擔心災難、逃避。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "反位欄位只獲部分支持。"
         }
       }
     },
@@ -760,14 +1048,23 @@
       "image_asset_id": "image-major-17-the-star",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '17. The Star'",
+              "note": "原文提供兩種讀法，其中一種直接列 hope and bright prospects（希望、光明前景）；未直接列靈感、平靜。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "希望獲直接支持，但其餘既有要點缺乏直接原文。"
         },
         "reversed": {
           "status": "not_recorded",
           "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "note": "原文反位為 arrogance、haughtiness、impotence，無法精確核對『絕望、失落』。"
         }
       }
     },
@@ -801,14 +1098,32 @@
       "image_asset_id": "image-major-18-the-moon",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '18. The Moon'",
+              "note": "原文直接列 darkness、terror、deception、error，支持幻覺、恐懼與不可靠知覺的核心語義。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists darkness, terror, deception and error, but does not directly state intuition; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '18. The Moon', Reversed",
+              "note": "原文直接列 lesser degrees of deception and error，支持擺脫恐懼／錯誤的部分方向；未直接列覺醒。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只有部分語義方向獲支持。"
         }
       }
     },
@@ -843,14 +1158,32 @@
       "image_asset_id": "image-major-19-the-sun",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '19. The Sun'",
+              "note": "原文直接列 material happiness、fortunate marriage、contentment，並以光與意識描述牌義，支持成功、活力、快樂核心。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists material happiness and contentment; the existing field also says vitality and success, which are not directly stated as such; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '19. The Sun', Reversed",
+              "note": "原文只說 same in a lesser sense（同一意義但程度較低），未直接列暫時失敗、憂鬱。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只能支持『程度減弱』，不能完整支持既有兩項用語。"
         }
       }
     },
@@ -885,14 +1218,32 @@
       "image_asset_id": "image-major-20-judgement",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '20. The Last Judgment'",
+              "note": "原文直接列 change of position、renewal、outcome，支持重生、覺醒／更新與結果。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "Waite directly lists renewal and outcome, but does not directly state an inner calling; this attribution is partial."
         },
         "reversed": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.reversed.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '20. The Last Judgment', Reversed",
+              "note": "原文直接列 weakness／pusillanimity（軟弱、怯懦），未直接列自我懷疑、批判。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "只有部分負面語義相符，既有欄位仍缺直接支持。"
         }
       }
     },
@@ -927,14 +1278,23 @@
       "image_asset_id": "image-major-21-the-world",
       "meaning_sources": {
         "upright": {
-          "status": "not_recorded",
-          "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "status": "partial",
+          "references": [
+            {
+              "covers": [
+                "meanings.upright.general"
+              ],
+              "locator": "Section 3, 'The Greater Arcana and Their Divinatory Meanings', '21. The World'",
+              "note": "本次可取得的原典正文直接呈現世界牌的完成、恢復世界與成果意象，但未在抽取到的牌義列表中完整呈現既有三項短語。",
+              "source_id": "waite-1910-pictorial-key-to-the-tarot"
+            }
+          ],
+          "note": "原典正文支持完成／成果方向，但不能把『完成、成就、週期結束』三項逐一視為完整 documented。"
         },
         "reversed": {
           "status": "not_recorded",
           "references": [],
-          "note": "Original meaning source was not recorded in the repository."
+          "note": "未找到可精確核對『未完成、拖延』的直接反位原文。"
         }
       }
     }

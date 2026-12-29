@@ -16,9 +16,28 @@
       },
       "context": "過去的背景或影響",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "頁面章節“① Past, Present, Future (Timeline)”；同段原文“a past event → the present situation → the future that's coming”；“⑦ Optional: Past, Present, One Month From Now”段落中的“the influence of the past”",
+            "note": "直接支持 Past 位置及其作為過去事件／過去影響的時間線功能；未直接呈現既有中文 context 的完整措辭“過去的背景或影響”，其中“背景”未被明確支持。",
+            "source_id": "lunafactory-tarot-three-card-spread"
+          },
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
+            "note": "直接支持位置名稱 Past 及其位於線性三牌時間序列中；未直接支持“背景”一詞。",
+            "source_id": "labyrinthos-three-card-spreads"
+          }
+        ],
+        "note": "來源直接支持過去位置及其時間／影響功能，但沒有逐字或完整明確支持既有 context 的“過去的背景或影響”，所以整欄不能標為 documented。"
       }
     },
     {
@@ -30,9 +49,27 @@
       },
       "context": "當前狀況",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "頁面章節“① Past, Present, Future (Timeline)”；原文“a past event → the present situation → the future that's coming”以及“the present”",
+            "note": "直接支持 Present 位置及“present situation”，與既有 context“當前狀況”語義相符。",
+            "source_id": "lunafactory-tarot-three-card-spread"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
+            "note": "直接列出 Present 作為該線性三牌牌陣的第二位置。",
+            "source_id": "labyrinthos-three-card-spreads"
+          }
+        ],
+        "note": "直接來源明確將第二位置命名為 Present，並明確稱其為 present situation；既有“現在／當前狀況”欄位要點均有支持。"
       }
     },
     {
@@ -44,9 +81,27 @@
       },
       "context": "可能的發展方向",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "頁面章節“① Past, Present, Future (Timeline)”；原文“a past event → the present situation → the future that's coming”",
+            "note": "直接支持 Future 位置及未來將到來的時間線功能；未直接使用既有 context 的“可能”或“發展方向”完整表述。",
+            "source_id": "lunafactory-tarot-three-card-spread"
+          },
+          {
+            "covers": [
+              "name"
+            ],
+            "locator": "頁面章節“Linear 3 Card Tarot Spreads”，條目“Past, Present, Future”",
+            "note": "直接列出 Future 作為該線性三牌牌陣的第三位置，但未定義“可能的發展方向”。",
+            "source_id": "labyrinthos-three-card-spreads"
+          }
+        ],
+        "note": "來源支持 Future 名稱及未來時間位置，但未明確支持既有 context 中“可能的發展方向”全部要點，尤其“可能”與“發展方向”未被原文完整呈現，所以標為 partial。"
       }
     }
   ],
@@ -54,7 +109,7 @@
     "draw_without_replacement": true,
     "reversal_probability": 0.3
   },
-  "interpretation_note": "Position labels reflect this repository’s current implementation; Tarot spread conventions can vary.",
+  "interpretation_note": "The Past / Present / Future labels are this repository’s current implementation. The cited guides describe this as one available three-card method; they do not establish a universal rule or a deterministic AI synthesis algorithm.",
   "provenance": {
     "type": "extracted_from_existing_project_code",
     "path": "server.py",
@@ -63,8 +118,25 @@
     "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
   },
   "interpretation_sources": {
-    "status": "not_recorded",
-    "references": [],
-    "note": "No source for a method that combines a question, spread position, and card meaning was recorded."
+    "status": "documented",
+    "references": [
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "頁面章節“How to Use These 3 Card Tarot Spreads”與“Linear 3 Card Tarot Spreads”；正文說明可按 layout 組織三牌，並列出“Past, Present, Future”",
+        "note": "直接支持以牌位／layout 組織三牌解讀，並確認 Past, Present, Future 是一種線性三牌排列；未支持本倉庫特有的實作來源或唯一通用方法。",
+        "source_id": "labyrinthos-three-card-spreads"
+      },
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "頁面章節“How to Lay Out and Read the Cards”第 1–6 步，以及“① Past, Present, Future (Timeline)”；正文要求依序解讀 left → center → right 並 weave all three cards into a single story",
+        "note": "直接支持三牌依序、按時間線並整合成單一故事的解讀方法；該頁同時列出七種 reading variations，支持牌陣慣例可變，但不支持 repository-specific implementation。",
+        "source_id": "lunafactory-tarot-three-card-spread"
+      }
+    ],
+    "note": "The cited modern guides support a focused question, choosing a layout, reading meanings in position order, and weaving the cards into a story. They describe reading approaches, not a unique universal rule or proof that this repository implements one."
   }
 }

@@ -16,9 +16,19 @@
       },
       "context": "當下核心狀況",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 1, \"The Present / The Self\"",
+            "note": "Directly supports a present/current-situation position and describes it as what is now happening; this supports the repository's \"Present situation\" and \"當下核心狀況\" wording.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The cited item directly covers both the present-situation label and its current-state context."
       }
     },
     {
@@ -30,9 +40,19 @@
       },
       "context": "阻礙或交叉影響",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 2, \"The Problem\"",
+            "note": "Directly describes the position as the challenge faced at this time and something to resolve; this supports \"Challenge\" and \"阻礙或交叉影響\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source explicitly identifies the problem/challenge and obstacle-like function of the position."
       }
     },
     {
@@ -44,9 +64,19 @@
       },
       "context": "過去因素",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 3, \"The Past\"",
+            "note": "Directly says the position shows past events and influences that led to the current state; this supports \"Past\" and \"過去因素\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "Both the label and the past-influence context are directly stated."
       }
     },
     {
@@ -58,9 +88,19 @@
       },
       "context": "當前狀況",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 1, \"The Present / The Self\"",
+            "note": "The source directly supports the repository's Present/current-situation wording as a concept, but it places that concept at item 1, while the repository assigns it to position order 4. It does not support this repository-specific ordering.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The present/current-situation wording is directly supported, but the cited convention assigns it to a different position number; the repository's position-4 mapping remains unsupported."
       }
     },
     {
@@ -72,9 +112,19 @@
       },
       "context": "可能發展",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "partial",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 4, \"The Future\"",
+            "note": "The source directly supports Future as a likely near-term development, but places it at item 4, while the repository assigns Future to position order 5. It does not support this repository-specific ordering.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The future/possible-development wording is directly supported, but the exact repository position mapping is not; the cited convention uses a different order."
       }
     },
     {
@@ -86,9 +136,19 @@
       },
       "context": "內在或未明說的因素",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 6, \"Unconscious\"",
+            "note": "Directly describes unconscious feelings, beliefs, values, and hidden influences; this supports the repository's \"Subconscious\" and \"內在或未明說的因素\" wording.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source directly supports both the unconscious/subconscious concept and hidden, not-yet-articulated factors."
       }
     },
     {
@@ -100,9 +160,19 @@
       },
       "context": "求問者的態度或行動",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 7, \"Your Influence\"",
+            "note": "Directly relates the position to how the querent sees themself and how that perception influences the situation; this supports the repository's attitude/action context.",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source directly supports a querent-centered attitude/influence position, including its effect on how the situation plays out."
       }
     },
     {
@@ -114,9 +184,19 @@
       },
       "context": "外部環境或他人影響",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 8, \"External Influence\"",
+            "note": "Directly describes the world around the querent, social/emotional environment, and effects of others; this supports \"Environment\" and \"外部環境或他人影響\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source explicitly covers external environment and influence from other people."
       }
     },
     {
@@ -128,9 +208,19 @@
       },
       "context": "期待或擔憂",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 9, \"Hopes and Fears\"",
+            "note": "Directly states that the position can represent secret desires and what the querent is trying to avoid; this supports \"Hopes / fears\" and \"期待或擔憂\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "Both hope/desire and fear/avoidance are explicitly stated."
       }
     },
     {
@@ -142,9 +232,19 @@
       },
       "context": "此牌陣所示的可能結果",
       "source_attribution": {
-        "status": "not_recorded",
-        "references": [],
-        "note": "Original source for this position label/context was not recorded in the repository."
+        "status": "documented",
+        "references": [
+          {
+            "covers": [
+              "name",
+              "context"
+            ],
+            "locator": "The Positions of the 10 Card Celtic Cross Tarot Spread, item 10, \"Outcome\"",
+            "note": "Directly describes the position as a summary and likely resolution of the event; this supports \"Outcome\" and \"此牌陣所示的可能結果\".",
+            "source_id": "labyrinthos-celtic-cross-positions"
+          }
+        ],
+        "note": "The source directly supports the outcome label and likely-result context."
       }
     }
   ],
@@ -152,7 +252,7 @@
     "draw_without_replacement": true,
     "reversal_probability": 0.25
   },
-  "interpretation_note": "Position labels reflect this repository’s current implementation; Tarot spread conventions can vary.",
+  "interpretation_note": "Position labels and order reflect this repository’s current implementation and can differ across traditions. Cited methods document particular Waite and contemporary approaches; this repository does not claim that its present layout is identical to either source.",
   "provenance": {
     "type": "extracted_from_existing_project_code",
     "path": "server.py",
@@ -161,8 +261,25 @@
     "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
   },
   "interpretation_sources": {
-    "status": "not_recorded",
-    "references": [],
-    "note": "No source for a method that combines a question, spread position, and card meaning was recorded."
+    "status": "documented",
+    "references": [
+      {
+        "covers": [
+          "interpretation_method"
+        ],
+        "locator": "Section 7: An Ancient Celtic Method of Divination; opening paragraph; passages beginning \"This mode of divination is the most suitable for obtaining an answer to a definite question\" and \"The TENTH is what will come\"",
+        "note": "Directly presents a method that starts with a definite question, assigns cards to defined spread roles, and interprets the final card together with the other cards and their official divinatory meanings.",
+        "source_id": "waite-1910-pictorial-key-to-the-tarot"
+      },
+      {
+        "source_id": "labyrinthos-celtic-cross-positions",
+        "locator": "Sections “Understanding the Relationships in the 10 Card Celtic Cross Tarot Spread” and “Comparing and Contrasting Pairs in the Celtic Cross Spread”; item 10, “Outcome”",
+        "covers": [
+          "interpretation_method"
+        ],
+        "note": "Directly describes making a narrative from the spread, reading linked card groups, comparing card pairs, and treating Outcome as a summary of prior cards; it is a contemporary method description, not a source for card meanings or a deterministic software algorithm."
+      }
+    ],
+    "note": "Waite §7 directly documents one method that begins with a definite question, assigns roles to cards, and synthesizes the outcome with the other cards and their divinatory meanings. Labyrinthos describes narrative and card-pair relationships for a contemporary Celtic Cross. These sources document methods; they do not prove that this repository or an AI follows one fixed algorithm."
   }
 }

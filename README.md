@@ -36,9 +36,9 @@ tests/                        # catalog 與資料完整性測試
 
 ## 資料說明
 
-牌卡內容從既有 `server.py` 抽取，並以穩定 ID、繁中／英文名稱、花色、牌階、正逆位含義和牌圖 ID 表示。這次抽取沒有補造牌義來源：原始來源尚未記錄，相關內容也不應被描述成所有塔羅流派共通的唯一解釋。
+牌卡內容從既有 `server.py` 抽取，並以穩定 ID、繁中／英文名稱、花色、牌階、正逆位含義和牌圖 ID 表示。後續來源稽核只把可直接核對的原典／指南登錄為來源；它們支持現有欄位的程度逐項標記，並不證明既有內容原本抄自這些資料，也不應被描述成所有塔羅流派共通的唯一解釋。
 
-**來源稽核：**目前 78 張牌的正位與逆位通用牌義共 156 個欄位，全都標為 `not_recorded`；三張牌與凱爾特十字的 13 個牌位，以及兩個牌陣的整體解讀方法來源也未記錄。引用格式、欄位定義與目前缺口見 [`data/sources/README.md`](data/sources/README.md)；集中 registry 位於 `data/sources/registry.json`，目前沒有登錄來源。程式碼抽取 provenance 不能當作牌義書目引用。
+**來源稽核：**156 個正逆位通用牌義欄位中，1 個為 `documented`、70 個為 `partial`、85 個仍為 `not_recorded`；13 個牌位中，9 個為 `documented`、4 個為 `partial`。兩個牌陣的解讀方法均有可定位的文字來源，但這不表示本倉庫已有一套引用這些書文的 AI 合成演算法。來源範圍、狀態定義和引用格式見 [`data/sources/README.md`](data/sources/README.md)；登錄來源集中於 `data/sources/registry.json`。程式碼抽取 provenance 不能當作牌義原典引用。
 
 `data/rules/legacy-api-defaults.json` 記錄目前程式的抽牌預設，例如不重複抽牌與逆位機率；它們是專案實作設定，不是通用塔羅規則。
 

@@ -5,5 +5,64 @@
     "render_template": "{creators} ({publication_year}). {title}. {edition_or_version}. {publisher_or_site}. {locator}. {url} (accessed {accessed_on}).",
     "note": "Omit unavailable optional fields instead of guessing. The source record stores bibliographic metadata; each card or spread reference supplies its exact locator and covered field."
   },
-  "sources": []
+  "sources": [
+    {
+      "id": "waite-1910-pictorial-key-to-the-tarot",
+      "type": "book",
+      "creators": [
+        "Arthur Edward Waite"
+      ],
+      "title": "The Pictorial Key to the Tarot",
+      "publication_year": 1910,
+      "edition_or_version": "Full-text transcription of the 1910 work",
+      "publisher_or_site": "Internet Archive / Sacred Texts",
+      "tradition": "Waite tarot divination method",
+      "language": "English",
+      "url": "https://archive.org/stream/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot_djvu.txt",
+      "accessed_on": "2026-12-29",
+      "notes": "The Internet Archive full-text transcription identifies the work as The Pictorial Key to the Tarot by A. E. Waite (1910); Sacred Texts provides chapter and card pages used as precise locators. The Project Gutenberg URL 43548 was excluded because the retrieved title page identifies a different L. W. de Laurence 1918 work."
+    },
+    {
+      "id": "labyrinthos-three-card-spreads",
+      "type": "website",
+      "creators": [
+        "Tina Gong"
+      ],
+      "title": "3 Card Tarot Spreads - A List of 18 Simple Tarot Spreads by Layout",
+      "publisher_or_site": "Labyrinthos Academy",
+      "tradition": "Contemporary Tarot spread guidance",
+      "language": "English",
+      "url": "https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/3-card-tarot-spreads-simple-tarot-spreads-organized-by-layout",
+      "accessed_on": "2026-12-29",
+      "notes": "The page is by Tina Gong and directly lists Past, Present, Future as a linear three-card layout; it also discusses how layout positions create relationships between cards."
+    },
+    {
+      "id": "lunafactory-tarot-three-card-spread",
+      "type": "website",
+      "creators": [
+        "Luna Factory Editorial Team"
+      ],
+      "title": "Tarot 3-Card Spread — 7 ways to read past, present & future",
+      "publisher_or_site": "Luna Factory",
+      "tradition": "Contemporary Tarot reading guidance",
+      "language": "English",
+      "url": "https://lunafactory.com/blogs/fortune-telling-guide/tarot-3-card-spread",
+      "accessed_on": "2026-12-29",
+      "notes": "The page credits the Luna Factory Editorial Team as writer and Usatoko WHITE as supervisor; it directly explains focused questions, ordered positions, card meanings, and combining the three cards into one story."
+    },
+    {
+      "id": "labyrinthos-celtic-cross-positions",
+      "type": "website",
+      "creators": [
+        "Tina Gong"
+      ],
+      "title": "The Celtic Cross Tarot Spread - Exploring the Classic 10 Card Tarot Spread",
+      "publisher_or_site": "Labyrinthos Academy",
+      "tradition": "Contemporary Tarot spread guidance",
+      "language": "English",
+      "url": "https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/the-celtic-cross-tarot-spread-exploring-the-classic-10-card-tarot-spread",
+      "accessed_on": "2026-12-29",
+      "notes": "The page is by Tina Gong. It directly defines the ten positions and describes narratives, relationships between card groups, pair comparisons, and the outcome as a summary. Its order differs from the repository’s current Present/Future positions."
+    }
+  ]
 }

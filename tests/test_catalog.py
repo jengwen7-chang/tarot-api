@@ -116,7 +116,7 @@ class TarotCatalogTests(unittest.TestCase):
                 for position_id in ids:
                     self.assertRegex(position_id, r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
-    def assert_source_attribution(self, attribution, source_ids):
+    def assert_source_attribution(self, attribution, source_ids, expected_covers):
         self.assertIn(attribution["status"], {"documented", "partial", "not_recorded"})
         references = attribution["references"]
         if attribution["status"] == "not_recorded":
@@ -127,11 +127,13 @@ class TarotCatalogTests(unittest.TestCase):
                 self.assertIn(reference["source_id"], source_ids)
                 self.assertTrue(reference["locator"].strip())
                 self.assertTrue(reference["covers"])
+                self.assertLessEqual(set(reference["covers"]), expected_covers)
         return attribution["status"]
 
-    def test_current_card_meaning_source_gap_is_explicit_and_references_resolve(self):
+    def test_card_meaning_attributions_are_conservative_and_references_resolve(self):
         registry = read_json(self.catalog["sources"]["registry"])
         source_ids = {source["id"] for source in registry["sources"]}
+        self.assertTrue(source_ids)
         self.assertEqual(len(source_ids), len(registry["sources"]))
 
         status_counts = Counter()
@@ -140,36 +142,75 @@ class TarotCatalogTests(unittest.TestCase):
             for card in collection["cards"]:
                 for orientation in ("upright", "reversed"):
                     status = self.assert_source_attribution(
-                        card["meaning_sources"][orientation], source_ids
+                        card["meaning_sources"][orientation],
+                        source_ids,
+                        {f"meanings.{orientation}.general"},
                     )
                     status_counts[status] += 1
                     meaning_count += 1
 
         self.assertEqual(meaning_count, 156)
-        self.assertEqual(status_counts, Counter({"not_recorded": 156}))
-        self.assertEqual(registry["sources"], [])
+        self.assertEqual(sum(status_counts.values()), meaning_count)
+        self.assertTrue(status_counts["partial"])
+        self.assertTrue(status_counts["not_recorded"])
 
-    def test_current_spread_position_and_method_source_gap_is_explicit(self):
+    def test_spread_positions_and_methods_have_field_scoped_references(self):
         registry = read_json(self.catalog["sources"]["registry"])
         source_ids = {source["id"] for source in registry["sources"]}
         position_statuses = Counter()
         method_statuses = Counter()
         position_count = 0
+        method_count = 0
 
         for entry in self.catalog["spreads"]:
             spread = read_json(entry["path"])
             method_statuses[
-                self.assert_source_attribution(spread["interpretation_sources"], source_ids)
+                self.assert_source_attribution(
+                    spread["interpretation_sources"],
+                    source_ids,
+                    {"interpretation_method"},
+                )
             ] += 1
+            method_count += 1
             for position in spread["positions"]:
                 position_statuses[
-                    self.assert_source_attribution(position["source_attribution"], source_ids)
+                    self.assert_source_attribution(
+                        position["source_attribution"],
+                        source_ids,
+                        {"name", "context"},
+                    )
                 ] += 1
                 position_count += 1
 
         self.assertEqual(position_count, 13)
-        self.assertEqual(position_statuses, Counter({"not_recorded": 13}))
-        self.assertEqual(method_statuses, Counter({"not_recorded": 2}))
+        self.assertEqual(method_count, len(self.catalog["spreads"]))
+        self.assertEqual(sum(position_statuses.values()), position_count)
+        self.assertTrue(position_statuses["partial"])
+        self.assertTrue(method_statuses["documented"])
+
+    def test_every_registry_source_is_used_and_every_citation_resolves(self):
+        registry = read_json(self.catalog["sources"]["registry"])
+        source_ids = {source["id"] for source in registry["sources"]}
+        used_source_ids = set()
+
+        for _, collection in self.collections:
+            for card in collection["cards"]:
+                for attribution in card["meaning_sources"].values():
+                    used_source_ids.update(
+                        reference["source_id"] for reference in attribution["references"]
+                    )
+
+        for entry in self.catalog["spreads"]:
+            spread = read_json(entry["path"])
+            attributions = [spread["interpretation_sources"]] + [
+                position["source_attribution"] for position in spread["positions"]
+            ]
+            for attribution in attributions:
+                used_source_ids.update(
+                    reference["source_id"] for reference in attribution["references"]
+                )
+
+        self.assertEqual(used_source_ids, source_ids)
 
     def test_source_registry_has_a_single_documented_citation_format(self):
         registry = read_json(self.catalog["sources"]["registry"])
