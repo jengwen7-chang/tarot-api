@@ -1,0 +1,623 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cards-minor-cups",
+  "deck_id": "project-default-78",
+  "arcana": "minor",
+  "suit": {
+    "id": "cups",
+    "zh-Hant": "聖杯",
+    "en": "Cups",
+    "element": "水",
+    "theme": "情感、關係、直覺"
+  },
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "cards": [
+    {
+      "id": "minor-cups-ace",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 1,
+      "rank": {
+        "id": "ace",
+        "zh-Hant": "一",
+        "en": "Ace"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯一",
+        "en": "Ace of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "新的起點與能量萌芽"
+        ],
+        "reversed": [
+          "起步不穩",
+          "資源尚未到位"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：新的起點與能量萌芽"
+        },
+        "reversed": {
+          "general": "起步不穩、資源尚未到位"
+        }
+      },
+      "image_asset_id": "image-minor-cups-ace"
+    },
+    {
+      "id": "minor-cups-two",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 2,
+      "rank": {
+        "id": "two",
+        "zh-Hant": "二",
+        "en": "Two"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯二",
+        "en": "Two of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "選擇",
+          "平衡與初步規劃"
+        ],
+        "reversed": [
+          "猶豫不決",
+          "兩難拉扯"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：選擇、平衡與初步規劃"
+        },
+        "reversed": {
+          "general": "猶豫不決、兩難拉扯"
+        }
+      },
+      "image_asset_id": "image-minor-cups-two"
+    },
+    {
+      "id": "minor-cups-three",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 3,
+      "rank": {
+        "id": "three",
+        "zh-Hant": "三",
+        "en": "Three"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯三",
+        "en": "Three of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "擴展",
+          "合作與看見成果"
+        ],
+        "reversed": [
+          "協作卡住",
+          "期待落差"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：擴展、合作與看見成果"
+        },
+        "reversed": {
+          "general": "協作卡住、期待落差"
+        }
+      },
+      "image_asset_id": "image-minor-cups-three"
+    },
+    {
+      "id": "minor-cups-four",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 4,
+      "rank": {
+        "id": "four",
+        "zh-Hant": "四",
+        "en": "Four"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯四",
+        "en": "Four of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "穩定",
+          "休整與建立基礎"
+        ],
+        "reversed": [
+          "停滯",
+          "過度保守"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：穩定、休整與建立基礎"
+        },
+        "reversed": {
+          "general": "停滯、過度保守"
+        }
+      },
+      "image_asset_id": "image-minor-cups-four"
+    },
+    {
+      "id": "minor-cups-five",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 5,
+      "rank": {
+        "id": "five",
+        "zh-Hant": "五",
+        "en": "Five"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯五",
+        "en": "Five of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "衝突",
+          "挑戰與重新調整"
+        ],
+        "reversed": [
+          "消耗過度",
+          "難以收束"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：衝突、挑戰與重新調整"
+        },
+        "reversed": {
+          "general": "消耗過度、難以收束"
+        }
+      },
+      "image_asset_id": "image-minor-cups-five"
+    },
+    {
+      "id": "minor-cups-six",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 6,
+      "rank": {
+        "id": "six",
+        "zh-Hant": "六",
+        "en": "Six"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯六",
+        "en": "Six of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "改善",
+          "支持與小有進展"
+        ],
+        "reversed": [
+          "成果延遲",
+          "需要更多信任"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：改善、支持與小有進展"
+        },
+        "reversed": {
+          "general": "成果延遲、需要更多信任"
+        }
+      },
+      "image_asset_id": "image-minor-cups-six"
+    },
+    {
+      "id": "minor-cups-seven",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 7,
+      "rank": {
+        "id": "seven",
+        "zh-Hant": "七",
+        "en": "Seven"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯七",
+        "en": "Seven of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "堅持立場",
+          "守住界線"
+        ],
+        "reversed": [
+          "防衛過強",
+          "信心動搖"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：堅持立場、守住界線"
+        },
+        "reversed": {
+          "general": "防衛過強、信心動搖"
+        }
+      },
+      "image_asset_id": "image-minor-cups-seven"
+    },
+    {
+      "id": "minor-cups-eight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 8,
+      "rank": {
+        "id": "eight",
+        "zh-Hant": "八",
+        "en": "Eight"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯八",
+        "en": "Eight of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "速度",
+          "變化與訊息流動"
+        ],
+        "reversed": [
+          "節奏混亂",
+          "溝通延誤"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：速度、變化與訊息流動"
+        },
+        "reversed": {
+          "general": "節奏混亂、溝通延誤"
+        }
+      },
+      "image_asset_id": "image-minor-cups-eight"
+    },
+    {
+      "id": "minor-cups-nine",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 9,
+      "rank": {
+        "id": "nine",
+        "zh-Hant": "九",
+        "en": "Nine"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯九",
+        "en": "Nine of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "累積經驗",
+          "保持韌性"
+        ],
+        "reversed": [
+          "疲憊",
+          "防備心過高"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：累積經驗、保持韌性"
+        },
+        "reversed": {
+          "general": "疲憊、防備心過高"
+        }
+      },
+      "image_asset_id": "image-minor-cups-nine"
+    },
+    {
+      "id": "minor-cups-ten",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 10,
+      "rank": {
+        "id": "ten",
+        "zh-Hant": "十",
+        "en": "Ten"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯十",
+        "en": "Ten of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "責任到頂",
+          "階段完成"
+        ],
+        "reversed": [
+          "壓力過重",
+          "需要卸載"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：責任到頂、階段完成"
+        },
+        "reversed": {
+          "general": "壓力過重、需要卸載"
+        }
+      },
+      "image_asset_id": "image-minor-cups-ten"
+    },
+    {
+      "id": "minor-cups-page",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 11,
+      "rank": {
+        "id": "page",
+        "zh-Hant": "侍者",
+        "en": "Page"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯侍者",
+        "en": "Page of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "新訊息",
+          "學習與探索"
+        ],
+        "reversed": [
+          "經驗不足",
+          "消息不明"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：新訊息、學習與探索"
+        },
+        "reversed": {
+          "general": "經驗不足、消息不明"
+        }
+      },
+      "image_asset_id": "image-minor-cups-page"
+    },
+    {
+      "id": "minor-cups-knight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 12,
+      "rank": {
+        "id": "knight",
+        "zh-Hant": "騎士",
+        "en": "Knight"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯騎士",
+        "en": "Knight of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "推進",
+          "行動與追求目標"
+        ],
+        "reversed": [
+          "衝動",
+          "方向不穩"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：推進、行動與追求目標"
+        },
+        "reversed": {
+          "general": "衝動、方向不穩"
+        }
+      },
+      "image_asset_id": "image-minor-cups-knight"
+    },
+    {
+      "id": "minor-cups-queen",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 13,
+      "rank": {
+        "id": "queen",
+        "zh-Hant": "皇后",
+        "en": "Queen"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯皇后",
+        "en": "Queen of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "成熟照顧",
+          "滋養與承接"
+        ],
+        "reversed": [
+          "過度付出",
+          "情緒失衡"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：成熟照顧、滋養與承接"
+        },
+        "reversed": {
+          "general": "過度付出、情緒失衡"
+        }
+      },
+      "image_asset_id": "image-minor-cups-queen"
+    },
+    {
+      "id": "minor-cups-king",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 14,
+      "rank": {
+        "id": "king",
+        "zh-Hant": "國王",
+        "en": "King"
+      },
+      "suit": {
+        "id": "cups",
+        "zh-Hant": "聖杯",
+        "en": "Cups"
+      },
+      "element": "水",
+      "name": {
+        "zh-Hant": "聖杯國王",
+        "en": "King of Cups"
+      },
+      "keywords": {
+        "upright": [
+          "情感",
+          "關係",
+          "直覺",
+          "掌控",
+          "決策與成熟力量"
+        ],
+        "reversed": [
+          "控制欲",
+          "僵硬固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "情感、關係、直覺：掌控、決策與成熟力量"
+        },
+        "reversed": {
+          "general": "控制欲、僵硬固執"
+        }
+      },
+      "image_asset_id": "image-minor-cups-king"
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cards-major-arcana",
+  "deck_id": "project-default-78",
+  "arcana": "major",
+  "title": {
+    "zh-Hant": "大秘儀",
+    "en": "Major Arcana"
+  },
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "Meanings preserve the existing project content; major-10's Traditional Chinese display name follows README.md. Original meaning sources are not recorded and this is not a universal Tarot authority."
+  },
+  "cards": [
+    {
+      "id": "major-00-the-fool",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 0,
+      "name": {
+        "zh-Hant": "愚人",
+        "en": "The Fool"
+      },
+      "keywords": {
+        "upright": [
+          "新的開始",
+          "自由",
+          "冒險"
+        ],
+        "reversed": [
+          "衝動",
+          "魯莽",
+          "固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "新的開始、自由、冒險"
+        },
+        "reversed": {
+          "general": "衝動、魯莽、固執"
+        }
+      },
+      "image_asset_id": "image-major-00-the-fool"
+    },
+    {
+      "id": "major-01-the-magician",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 1,
+      "name": {
+        "zh-Hant": "魔術師",
+        "en": "The Magician"
+      },
+      "keywords": {
+        "upright": [
+          "創造力",
+          "意志力",
+          "技能"
+        ],
+        "reversed": [
+          "技藝不精",
+          "欺騙"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "創造力、意志力、技能"
+        },
+        "reversed": {
+          "general": "技藝不精、欺騙"
+        }
+      },
+      "image_asset_id": "image-major-01-the-magician"
+    },
+    {
+      "id": "major-02-the-high-priestess",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 2,
+      "name": {
+        "zh-Hant": "女祭司",
+        "en": "The High Priestess"
+      },
+      "keywords": {
+        "upright": [
+          "直覺",
+          "智慧",
+          "神秘"
+        ],
+        "reversed": [
+          "冷漠",
+          "封閉"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "直覺、智慧、神秘"
+        },
+        "reversed": {
+          "general": "冷漠、封閉"
+        }
+      },
+      "image_asset_id": "image-major-02-the-high-priestess"
+    },
+    {
+      "id": "major-03-the-empress",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 3,
+      "name": {
+        "zh-Hant": "皇后",
+        "en": "The Empress"
+      },
+      "keywords": {
+        "upright": [
+          "豐盛",
+          "母性",
+          "創造"
+        ],
+        "reversed": [
+          "依賴",
+          "過度保護"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "豐盛、母性、創造"
+        },
+        "reversed": {
+          "general": "依賴、過度保護"
+        }
+      },
+      "image_asset_id": "image-major-03-the-empress"
+    },
+    {
+      "id": "major-04-the-emperor",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 4,
+      "name": {
+        "zh-Hant": "皇帝",
+        "en": "The Emperor"
+      },
+      "keywords": {
+        "upright": [
+          "權威",
+          "穩定",
+          "領導"
+        ],
+        "reversed": [
+          "暴君",
+          "固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "權威、穩定、領導"
+        },
+        "reversed": {
+          "general": "暴君、固執"
+        }
+      },
+      "image_asset_id": "image-major-04-the-emperor"
+    },
+    {
+      "id": "major-05-the-hierophant",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 5,
+      "name": {
+        "zh-Hant": "教皇",
+        "en": "The Hierophant"
+      },
+      "keywords": {
+        "upright": [
+          "傳統",
+          "指導",
+          "信仰"
+        ],
+        "reversed": [
+          "反叛",
+          "創新"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "傳統、指導、信仰"
+        },
+        "reversed": {
+          "general": "反叛、創新"
+        }
+      },
+      "image_asset_id": "image-major-05-the-hierophant"
+    },
+    {
+      "id": "major-06-the-lovers",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 6,
+      "name": {
+        "zh-Hant": "戀人",
+        "en": "The Lovers"
+      },
+      "keywords": {
+        "upright": [
+          "愛情的結合",
+          "選擇",
+          "和諧"
+        ],
+        "reversed": [
+          "不和",
+          "誘惑"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "愛情的結合、選擇、和諧"
+        },
+        "reversed": {
+          "general": "不和、誘惑"
+        }
+      },
+      "image_asset_id": "image-major-06-the-lovers"
+    },
+    {
+      "id": "major-07-the-chariot",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 7,
+      "name": {
+        "zh-Hant": "戰車",
+        "en": "The Chariot"
+      },
+      "keywords": {
+        "upright": [
+          "勝利",
+          "意志",
+          "決心"
+        ],
+        "reversed": [
+          "失敗",
+          "缺乏方向"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "勝利、意志、決心"
+        },
+        "reversed": {
+          "general": "失敗、缺乏方向"
+        }
+      },
+      "image_asset_id": "image-major-07-the-chariot"
+    },
+    {
+      "id": "major-08-strength",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 8,
+      "name": {
+        "zh-Hant": "力量",
+        "en": "Strength"
+      },
+      "keywords": {
+        "upright": [
+          "勇氣",
+          "耐心",
+          "內在力量"
+        ],
+        "reversed": [
+          "軟弱",
+          "缺乏信心"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "勇氣、耐心、內在力量"
+        },
+        "reversed": {
+          "general": "軟弱、缺乏信心"
+        }
+      },
+      "image_asset_id": "image-major-08-strength"
+    },
+    {
+      "id": "major-09-the-hermit",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 9,
+      "name": {
+        "zh-Hant": "隱士",
+        "en": "The Hermit"
+      },
+      "keywords": {
+        "upright": [
+          "內省",
+          "智慧",
+          "指引"
+        ],
+        "reversed": [
+          "孤立",
+          "過度謹慎"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "內省、智慧、指引"
+        },
+        "reversed": {
+          "general": "孤立、過度謹慎"
+        }
+      },
+      "image_asset_id": "image-major-09-the-hermit"
+    },
+    {
+      "id": "major-10-wheel-of-fortune",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 10,
+      "name": {
+        "zh-Hant": "命運之輪",
+        "en": "Wheel of Fortune"
+      },
+      "keywords": {
+        "upright": [
+          "命運轉變",
+          "機會",
+          "幸運"
+        ],
+        "reversed": [
+          "不走運",
+          "固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "命運轉變、機會、幸運"
+        },
+        "reversed": {
+          "general": "不走運、固執"
+        }
+      },
+      "image_asset_id": "image-major-10-wheel-of-fortune"
+    },
+    {
+      "id": "major-11-justice",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 11,
+      "name": {
+        "zh-Hant": "正義",
+        "en": "Justice"
+      },
+      "keywords": {
+        "upright": [
+          "公正",
+          "真相",
+          "法律"
+        ],
+        "reversed": [
+          "不公正",
+          "虛假"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "公正、真相、法律"
+        },
+        "reversed": {
+          "general": "不公正、虛假"
+        }
+      },
+      "image_asset_id": "image-major-11-justice"
+    },
+    {
+      "id": "major-12-the-hanged-man",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 12,
+      "name": {
+        "zh-Hant": "倒吊人",
+        "en": "The Hanged Man"
+      },
+      "keywords": {
+        "upright": [
+          "犧牲",
+          "等待",
+          "新視角"
+        ],
+        "reversed": [
+          "犧牲無回報",
+          "停滯"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "犧牲、等待、新視角"
+        },
+        "reversed": {
+          "general": "犧牲無回報、停滯"
+        }
+      },
+      "image_asset_id": "image-major-12-the-hanged-man"
+    },
+    {
+      "id": "major-13-death",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 13,
+      "name": {
+        "zh-Hant": "死神",
+        "en": "Death"
+      },
+      "keywords": {
+        "upright": [
+          "結束",
+          "轉變",
+          "重生"
+        ],
+        "reversed": [
+          "害怕改變",
+          "停滯"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "結束、轉變、重生"
+        },
+        "reversed": {
+          "general": "害怕改變、停滯"
+        }
+      },
+      "image_asset_id": "image-major-13-death"
+    },
+    {
+      "id": "major-14-temperance",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 14,
+      "name": {
+        "zh-Hant": "節制",
+        "en": "Temperance"
+      },
+      "keywords": {
+        "upright": [
+          "平衡",
+          "耐心",
+          "節制"
+        ],
+        "reversed": [
+          "過度",
+          "失衡"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "平衡、耐心、節制"
+        },
+        "reversed": {
+          "general": "過度、失衡"
+        }
+      },
+      "image_asset_id": "image-major-14-temperance"
+    },
+    {
+      "id": "major-15-the-devil",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 15,
+      "name": {
+        "zh-Hant": "惡魔",
+        "en": "The Devil"
+      },
+      "keywords": {
+        "upright": [
+          "束縛",
+          "慾望",
+          "物質"
+        ],
+        "reversed": [
+          "解脫覺醒"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "束縛、慾望、物質"
+        },
+        "reversed": {
+          "general": "解脫覺醒"
+        }
+      },
+      "image_asset_id": "image-major-15-the-devil"
+    },
+    {
+      "id": "major-16-the-tower",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 16,
+      "name": {
+        "zh-Hant": "塔",
+        "en": "The Tower"
+      },
+      "keywords": {
+        "upright": [
+          "突變",
+          "瓦解",
+          "覺醒"
+        ],
+        "reversed": [
+          "擔心災難",
+          "逃避"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "突變、瓦解、覺醒"
+        },
+        "reversed": {
+          "general": "擔心災難、逃避"
+        }
+      },
+      "image_asset_id": "image-major-16-the-tower"
+    },
+    {
+      "id": "major-17-the-star",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 17,
+      "name": {
+        "zh-Hant": "星星",
+        "en": "The Star"
+      },
+      "keywords": {
+        "upright": [
+          "希望",
+          "靈感",
+          "平靜"
+        ],
+        "reversed": [
+          "絕望",
+          "失落"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "希望、靈感、平靜"
+        },
+        "reversed": {
+          "general": "絕望、失落"
+        }
+      },
+      "image_asset_id": "image-major-17-the-star"
+    },
+    {
+      "id": "major-18-the-moon",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 18,
+      "name": {
+        "zh-Hant": "月亮",
+        "en": "The Moon"
+      },
+      "keywords": {
+        "upright": [
+          "幻覺",
+          "直覺",
+          "恐懼"
+        ],
+        "reversed": [
+          "覺醒擺脫恐懼"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "幻覺、直覺、恐懼"
+        },
+        "reversed": {
+          "general": "覺醒擺脫恐懼"
+        }
+      },
+      "image_asset_id": "image-major-18-the-moon"
+    },
+    {
+      "id": "major-19-the-sun",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 19,
+      "name": {
+        "zh-Hant": "太陽",
+        "en": "The Sun"
+      },
+      "keywords": {
+        "upright": [
+          "成功",
+          "活力",
+          "快樂"
+        ],
+        "reversed": [
+          "暫時失敗",
+          "憂鬱"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "成功、活力、快樂"
+        },
+        "reversed": {
+          "general": "暫時失敗、憂鬱"
+        }
+      },
+      "image_asset_id": "image-major-19-the-sun"
+    },
+    {
+      "id": "major-20-judgement",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 20,
+      "name": {
+        "zh-Hant": "審判",
+        "en": "Judgement"
+      },
+      "keywords": {
+        "upright": [
+          "重生",
+          "覺醒",
+          "內在呼喚"
+        ],
+        "reversed": [
+          "自我懷疑",
+          "批判"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "重生、覺醒、內在呼喚"
+        },
+        "reversed": {
+          "general": "自我懷疑、批判"
+        }
+      },
+      "image_asset_id": "image-major-20-judgement"
+    },
+    {
+      "id": "major-21-the-world",
+      "deck_id": "project-default-78",
+      "arcana": "major",
+      "number": 21,
+      "name": {
+        "zh-Hant": "世界",
+        "en": "The World"
+      },
+      "keywords": {
+        "upright": [
+          "完成",
+          "成就",
+          "週期結束"
+        ],
+        "reversed": [
+          "未完成",
+          "拖延"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "完成、成就、週期結束"
+        },
+        "reversed": {
+          "general": "未完成、拖延"
+        }
+      },
+      "image_asset_id": "image-major-21-the-world"
+    }
+  ]
+}

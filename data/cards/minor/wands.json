@@ -1,0 +1,623 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cards-minor-wands",
+  "deck_id": "project-default-78",
+  "arcana": "minor",
+  "suit": {
+    "id": "wands",
+    "zh-Hant": "權杖",
+    "en": "Wands",
+    "element": "火",
+    "theme": "行動、熱情、創造力"
+  },
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "cards": [
+    {
+      "id": "minor-wands-ace",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 1,
+      "rank": {
+        "id": "ace",
+        "zh-Hant": "一",
+        "en": "Ace"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖一",
+        "en": "Ace of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "新的起點與能量萌芽"
+        ],
+        "reversed": [
+          "起步不穩",
+          "資源尚未到位"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：新的起點與能量萌芽"
+        },
+        "reversed": {
+          "general": "起步不穩、資源尚未到位"
+        }
+      },
+      "image_asset_id": "image-minor-wands-ace"
+    },
+    {
+      "id": "minor-wands-two",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 2,
+      "rank": {
+        "id": "two",
+        "zh-Hant": "二",
+        "en": "Two"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖二",
+        "en": "Two of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "選擇",
+          "平衡與初步規劃"
+        ],
+        "reversed": [
+          "猶豫不決",
+          "兩難拉扯"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：選擇、平衡與初步規劃"
+        },
+        "reversed": {
+          "general": "猶豫不決、兩難拉扯"
+        }
+      },
+      "image_asset_id": "image-minor-wands-two"
+    },
+    {
+      "id": "minor-wands-three",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 3,
+      "rank": {
+        "id": "three",
+        "zh-Hant": "三",
+        "en": "Three"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖三",
+        "en": "Three of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "擴展",
+          "合作與看見成果"
+        ],
+        "reversed": [
+          "協作卡住",
+          "期待落差"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：擴展、合作與看見成果"
+        },
+        "reversed": {
+          "general": "協作卡住、期待落差"
+        }
+      },
+      "image_asset_id": "image-minor-wands-three"
+    },
+    {
+      "id": "minor-wands-four",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 4,
+      "rank": {
+        "id": "four",
+        "zh-Hant": "四",
+        "en": "Four"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖四",
+        "en": "Four of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "穩定",
+          "休整與建立基礎"
+        ],
+        "reversed": [
+          "停滯",
+          "過度保守"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：穩定、休整與建立基礎"
+        },
+        "reversed": {
+          "general": "停滯、過度保守"
+        }
+      },
+      "image_asset_id": "image-minor-wands-four"
+    },
+    {
+      "id": "minor-wands-five",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 5,
+      "rank": {
+        "id": "five",
+        "zh-Hant": "五",
+        "en": "Five"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖五",
+        "en": "Five of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "衝突",
+          "挑戰與重新調整"
+        ],
+        "reversed": [
+          "消耗過度",
+          "難以收束"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：衝突、挑戰與重新調整"
+        },
+        "reversed": {
+          "general": "消耗過度、難以收束"
+        }
+      },
+      "image_asset_id": "image-minor-wands-five"
+    },
+    {
+      "id": "minor-wands-six",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 6,
+      "rank": {
+        "id": "six",
+        "zh-Hant": "六",
+        "en": "Six"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖六",
+        "en": "Six of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "改善",
+          "支持與小有進展"
+        ],
+        "reversed": [
+          "成果延遲",
+          "需要更多信任"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：改善、支持與小有進展"
+        },
+        "reversed": {
+          "general": "成果延遲、需要更多信任"
+        }
+      },
+      "image_asset_id": "image-minor-wands-six"
+    },
+    {
+      "id": "minor-wands-seven",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 7,
+      "rank": {
+        "id": "seven",
+        "zh-Hant": "七",
+        "en": "Seven"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖七",
+        "en": "Seven of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "堅持立場",
+          "守住界線"
+        ],
+        "reversed": [
+          "防衛過強",
+          "信心動搖"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：堅持立場、守住界線"
+        },
+        "reversed": {
+          "general": "防衛過強、信心動搖"
+        }
+      },
+      "image_asset_id": "image-minor-wands-seven"
+    },
+    {
+      "id": "minor-wands-eight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 8,
+      "rank": {
+        "id": "eight",
+        "zh-Hant": "八",
+        "en": "Eight"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖八",
+        "en": "Eight of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "速度",
+          "變化與訊息流動"
+        ],
+        "reversed": [
+          "節奏混亂",
+          "溝通延誤"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：速度、變化與訊息流動"
+        },
+        "reversed": {
+          "general": "節奏混亂、溝通延誤"
+        }
+      },
+      "image_asset_id": "image-minor-wands-eight"
+    },
+    {
+      "id": "minor-wands-nine",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 9,
+      "rank": {
+        "id": "nine",
+        "zh-Hant": "九",
+        "en": "Nine"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖九",
+        "en": "Nine of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "累積經驗",
+          "保持韌性"
+        ],
+        "reversed": [
+          "疲憊",
+          "防備心過高"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：累積經驗、保持韌性"
+        },
+        "reversed": {
+          "general": "疲憊、防備心過高"
+        }
+      },
+      "image_asset_id": "image-minor-wands-nine"
+    },
+    {
+      "id": "minor-wands-ten",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 10,
+      "rank": {
+        "id": "ten",
+        "zh-Hant": "十",
+        "en": "Ten"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖十",
+        "en": "Ten of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "責任到頂",
+          "階段完成"
+        ],
+        "reversed": [
+          "壓力過重",
+          "需要卸載"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：責任到頂、階段完成"
+        },
+        "reversed": {
+          "general": "壓力過重、需要卸載"
+        }
+      },
+      "image_asset_id": "image-minor-wands-ten"
+    },
+    {
+      "id": "minor-wands-page",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 11,
+      "rank": {
+        "id": "page",
+        "zh-Hant": "侍者",
+        "en": "Page"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖侍者",
+        "en": "Page of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "新訊息",
+          "學習與探索"
+        ],
+        "reversed": [
+          "經驗不足",
+          "消息不明"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：新訊息、學習與探索"
+        },
+        "reversed": {
+          "general": "經驗不足、消息不明"
+        }
+      },
+      "image_asset_id": "image-minor-wands-page"
+    },
+    {
+      "id": "minor-wands-knight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 12,
+      "rank": {
+        "id": "knight",
+        "zh-Hant": "騎士",
+        "en": "Knight"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖騎士",
+        "en": "Knight of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "推進",
+          "行動與追求目標"
+        ],
+        "reversed": [
+          "衝動",
+          "方向不穩"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：推進、行動與追求目標"
+        },
+        "reversed": {
+          "general": "衝動、方向不穩"
+        }
+      },
+      "image_asset_id": "image-minor-wands-knight"
+    },
+    {
+      "id": "minor-wands-queen",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 13,
+      "rank": {
+        "id": "queen",
+        "zh-Hant": "皇后",
+        "en": "Queen"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖皇后",
+        "en": "Queen of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "成熟照顧",
+          "滋養與承接"
+        ],
+        "reversed": [
+          "過度付出",
+          "情緒失衡"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：成熟照顧、滋養與承接"
+        },
+        "reversed": {
+          "general": "過度付出、情緒失衡"
+        }
+      },
+      "image_asset_id": "image-minor-wands-queen"
+    },
+    {
+      "id": "minor-wands-king",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 14,
+      "rank": {
+        "id": "king",
+        "zh-Hant": "國王",
+        "en": "King"
+      },
+      "suit": {
+        "id": "wands",
+        "zh-Hant": "權杖",
+        "en": "Wands"
+      },
+      "element": "火",
+      "name": {
+        "zh-Hant": "權杖國王",
+        "en": "King of Wands"
+      },
+      "keywords": {
+        "upright": [
+          "行動",
+          "熱情",
+          "創造力",
+          "掌控",
+          "決策與成熟力量"
+        ],
+        "reversed": [
+          "控制欲",
+          "僵硬固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "行動、熱情、創造力：掌控、決策與成熟力量"
+        },
+        "reversed": {
+          "general": "控制欲、僵硬固執"
+        }
+      },
+      "image_asset_id": "image-minor-wands-king"
+    }
+  ]
+}

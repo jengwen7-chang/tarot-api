@@ -1,0 +1,1666 @@
+{
+  "manifest_version": "1.0.0",
+  "title": {
+    "zh-Hant": "塔羅牌圖與提示詞清冊",
+    "en": "Tarot artwork and prompt manifest"
+  },
+  "rights_note": "Unknown provenance or license is marked not_recorded; do not infer permission to redistribute or train on an asset.",
+  "assets": [
+    {
+      "id": "image-major-00-the-fool",
+      "type": "card_image",
+      "card_id": "major-00-the-fool",
+      "path": "images/00_the_fool.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "愚人塔羅牌圖",
+        "en": "The Fool tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-01-the-magician",
+      "type": "card_image",
+      "card_id": "major-01-the-magician",
+      "path": "images/01_the_magician.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "魔術師塔羅牌圖",
+        "en": "The Magician tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-02-the-high-priestess",
+      "type": "card_image",
+      "card_id": "major-02-the-high-priestess",
+      "path": "images/02_high_priestess.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "女祭司塔羅牌圖",
+        "en": "The High Priestess tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-03-the-empress",
+      "type": "card_image",
+      "card_id": "major-03-the-empress",
+      "path": "images/03_the_empress.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "皇后塔羅牌圖",
+        "en": "The Empress tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-04-the-emperor",
+      "type": "card_image",
+      "card_id": "major-04-the-emperor",
+      "path": "images/04_the_emperor.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "皇帝塔羅牌圖",
+        "en": "The Emperor tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-05-the-hierophant",
+      "type": "card_image",
+      "card_id": "major-05-the-hierophant",
+      "path": "images/05_the_hierophant.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "教皇塔羅牌圖",
+        "en": "The Hierophant tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-06-the-lovers",
+      "type": "card_image",
+      "card_id": "major-06-the-lovers",
+      "path": "images/06_the_lovers.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "戀人塔羅牌圖",
+        "en": "The Lovers tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-07-the-chariot",
+      "type": "card_image",
+      "card_id": "major-07-the-chariot",
+      "path": "images/07_the_chariot.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "戰車塔羅牌圖",
+        "en": "The Chariot tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-08-strength",
+      "type": "card_image",
+      "card_id": "major-08-strength",
+      "path": "images/08_strength.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "力量塔羅牌圖",
+        "en": "Strength tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-09-the-hermit",
+      "type": "card_image",
+      "card_id": "major-09-the-hermit",
+      "path": "images/09_the_hermit.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "隱士塔羅牌圖",
+        "en": "The Hermit tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-10-wheel-of-fortune",
+      "type": "card_image",
+      "card_id": "major-10-wheel-of-fortune",
+      "path": "images/10_wheel_of_fortune.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "命運之輪塔羅牌圖",
+        "en": "Wheel of Fortune tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-11-justice",
+      "type": "card_image",
+      "card_id": "major-11-justice",
+      "path": "images/11_justice.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "正義塔羅牌圖",
+        "en": "Justice tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-12-the-hanged-man",
+      "type": "card_image",
+      "card_id": "major-12-the-hanged-man",
+      "path": "images/12_the_hanged_man.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "倒吊人塔羅牌圖",
+        "en": "The Hanged Man tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-13-death",
+      "type": "card_image",
+      "card_id": "major-13-death",
+      "path": "images/13_death.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "死神塔羅牌圖",
+        "en": "Death tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-14-temperance",
+      "type": "card_image",
+      "card_id": "major-14-temperance",
+      "path": "images/14_temperance.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "節制塔羅牌圖",
+        "en": "Temperance tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-15-the-devil",
+      "type": "card_image",
+      "card_id": "major-15-the-devil",
+      "path": "images/15_the_devil.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "惡魔塔羅牌圖",
+        "en": "The Devil tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-16-the-tower",
+      "type": "card_image",
+      "card_id": "major-16-the-tower",
+      "path": "images/16_the_tower.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "塔塔羅牌圖",
+        "en": "The Tower tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-17-the-star",
+      "type": "card_image",
+      "card_id": "major-17-the-star",
+      "path": "images/17_the_star.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "星星塔羅牌圖",
+        "en": "The Star tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-18-the-moon",
+      "type": "card_image",
+      "card_id": "major-18-the-moon",
+      "path": "images/18_the_moon.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "月亮塔羅牌圖",
+        "en": "The Moon tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-19-the-sun",
+      "type": "card_image",
+      "card_id": "major-19-the-sun",
+      "path": "images/19_the_sun.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "太陽塔羅牌圖",
+        "en": "The Sun tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-20-judgement",
+      "type": "card_image",
+      "card_id": "major-20-judgement",
+      "path": "images/20_judgement.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "審判塔羅牌圖",
+        "en": "Judgement tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-major-21-the-world",
+      "type": "card_image",
+      "card_id": "major-21-the-world",
+      "path": "images/21_the_world.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "世界塔羅牌圖",
+        "en": "The World tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-ace",
+      "type": "card_image",
+      "card_id": "minor-wands-ace",
+      "path": "images/minor/01_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖一塔羅牌圖",
+        "en": "Ace of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-two",
+      "type": "card_image",
+      "card_id": "minor-wands-two",
+      "path": "images/minor/02_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖二塔羅牌圖",
+        "en": "Two of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-three",
+      "type": "card_image",
+      "card_id": "minor-wands-three",
+      "path": "images/minor/03_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖三塔羅牌圖",
+        "en": "Three of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-four",
+      "type": "card_image",
+      "card_id": "minor-wands-four",
+      "path": "images/minor/04_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖四塔羅牌圖",
+        "en": "Four of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-five",
+      "type": "card_image",
+      "card_id": "minor-wands-five",
+      "path": "images/minor/05_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖五塔羅牌圖",
+        "en": "Five of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-six",
+      "type": "card_image",
+      "card_id": "minor-wands-six",
+      "path": "images/minor/06_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖六塔羅牌圖",
+        "en": "Six of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-seven",
+      "type": "card_image",
+      "card_id": "minor-wands-seven",
+      "path": "images/minor/07_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖七塔羅牌圖",
+        "en": "Seven of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-eight",
+      "type": "card_image",
+      "card_id": "minor-wands-eight",
+      "path": "images/minor/08_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖八塔羅牌圖",
+        "en": "Eight of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-nine",
+      "type": "card_image",
+      "card_id": "minor-wands-nine",
+      "path": "images/minor/09_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖九塔羅牌圖",
+        "en": "Nine of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-ten",
+      "type": "card_image",
+      "card_id": "minor-wands-ten",
+      "path": "images/minor/10_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖十塔羅牌圖",
+        "en": "Ten of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-page",
+      "type": "card_image",
+      "card_id": "minor-wands-page",
+      "path": "images/minor/Page_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖侍者塔羅牌圖",
+        "en": "Page of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-knight",
+      "type": "card_image",
+      "card_id": "minor-wands-knight",
+      "path": "images/minor/Knight_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖騎士塔羅牌圖",
+        "en": "Knight of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-queen",
+      "type": "card_image",
+      "card_id": "minor-wands-queen",
+      "path": "images/minor/Queen_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖皇后塔羅牌圖",
+        "en": "Queen of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-wands-king",
+      "type": "card_image",
+      "card_id": "minor-wands-king",
+      "path": "images/minor/King_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "權杖國王塔羅牌圖",
+        "en": "King of Wands tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-ace",
+      "type": "card_image",
+      "card_id": "minor-cups-ace",
+      "path": "images/minor/01_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯一塔羅牌圖",
+        "en": "Ace of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-two",
+      "type": "card_image",
+      "card_id": "minor-cups-two",
+      "path": "images/minor/02_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯二塔羅牌圖",
+        "en": "Two of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-three",
+      "type": "card_image",
+      "card_id": "minor-cups-three",
+      "path": "images/minor/03_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯三塔羅牌圖",
+        "en": "Three of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-four",
+      "type": "card_image",
+      "card_id": "minor-cups-four",
+      "path": "images/minor/04_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯四塔羅牌圖",
+        "en": "Four of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-five",
+      "type": "card_image",
+      "card_id": "minor-cups-five",
+      "path": "images/minor/05_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯五塔羅牌圖",
+        "en": "Five of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-six",
+      "type": "card_image",
+      "card_id": "minor-cups-six",
+      "path": "images/minor/06_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯六塔羅牌圖",
+        "en": "Six of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-seven",
+      "type": "card_image",
+      "card_id": "minor-cups-seven",
+      "path": "images/minor/07_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯七塔羅牌圖",
+        "en": "Seven of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-eight",
+      "type": "card_image",
+      "card_id": "minor-cups-eight",
+      "path": "images/minor/08_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯八塔羅牌圖",
+        "en": "Eight of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-nine",
+      "type": "card_image",
+      "card_id": "minor-cups-nine",
+      "path": "images/minor/09_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯九塔羅牌圖",
+        "en": "Nine of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-ten",
+      "type": "card_image",
+      "card_id": "minor-cups-ten",
+      "path": "images/minor/10_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯十塔羅牌圖",
+        "en": "Ten of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-page",
+      "type": "card_image",
+      "card_id": "minor-cups-page",
+      "path": "images/minor/Page_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯侍者塔羅牌圖",
+        "en": "Page of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-knight",
+      "type": "card_image",
+      "card_id": "minor-cups-knight",
+      "path": "images/minor/Knight_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯騎士塔羅牌圖",
+        "en": "Knight of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-queen",
+      "type": "card_image",
+      "card_id": "minor-cups-queen",
+      "path": "images/minor/Queen_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯皇后塔羅牌圖",
+        "en": "Queen of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-cups-king",
+      "type": "card_image",
+      "card_id": "minor-cups-king",
+      "path": "images/minor/King_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "聖杯國王塔羅牌圖",
+        "en": "King of Cups tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-ace",
+      "type": "card_image",
+      "card_id": "minor-swords-ace",
+      "path": "images/minor/01_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍一塔羅牌圖",
+        "en": "Ace of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-two",
+      "type": "card_image",
+      "card_id": "minor-swords-two",
+      "path": "images/minor/02_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍二塔羅牌圖",
+        "en": "Two of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-three",
+      "type": "card_image",
+      "card_id": "minor-swords-three",
+      "path": "images/minor/03_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍三塔羅牌圖",
+        "en": "Three of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-four",
+      "type": "card_image",
+      "card_id": "minor-swords-four",
+      "path": "images/minor/04_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍四塔羅牌圖",
+        "en": "Four of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-five",
+      "type": "card_image",
+      "card_id": "minor-swords-five",
+      "path": "images/minor/05_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍五塔羅牌圖",
+        "en": "Five of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-six",
+      "type": "card_image",
+      "card_id": "minor-swords-six",
+      "path": "images/minor/06_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍六塔羅牌圖",
+        "en": "Six of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-seven",
+      "type": "card_image",
+      "card_id": "minor-swords-seven",
+      "path": "images/minor/07_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍七塔羅牌圖",
+        "en": "Seven of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-eight",
+      "type": "card_image",
+      "card_id": "minor-swords-eight",
+      "path": "images/minor/08_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍八塔羅牌圖",
+        "en": "Eight of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-nine",
+      "type": "card_image",
+      "card_id": "minor-swords-nine",
+      "path": "images/minor/09_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍九塔羅牌圖",
+        "en": "Nine of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-ten",
+      "type": "card_image",
+      "card_id": "minor-swords-ten",
+      "path": "images/minor/10_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍十塔羅牌圖",
+        "en": "Ten of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-page",
+      "type": "card_image",
+      "card_id": "minor-swords-page",
+      "path": "images/minor/Page_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍侍者塔羅牌圖",
+        "en": "Page of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-knight",
+      "type": "card_image",
+      "card_id": "minor-swords-knight",
+      "path": "images/minor/Knight_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍騎士塔羅牌圖",
+        "en": "Knight of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-queen",
+      "type": "card_image",
+      "card_id": "minor-swords-queen",
+      "path": "images/minor/Queen_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍皇后塔羅牌圖",
+        "en": "Queen of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-swords-king",
+      "type": "card_image",
+      "card_id": "minor-swords-king",
+      "path": "images/minor/King_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "寶劍國王塔羅牌圖",
+        "en": "King of Swords tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-ace",
+      "type": "card_image",
+      "card_id": "minor-pentacles-ace",
+      "path": "images/minor/01_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣一塔羅牌圖",
+        "en": "Ace of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-two",
+      "type": "card_image",
+      "card_id": "minor-pentacles-two",
+      "path": "images/minor/02_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣二塔羅牌圖",
+        "en": "Two of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-three",
+      "type": "card_image",
+      "card_id": "minor-pentacles-three",
+      "path": "images/minor/03_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣三塔羅牌圖",
+        "en": "Three of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-four",
+      "type": "card_image",
+      "card_id": "minor-pentacles-four",
+      "path": "images/minor/04_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣四塔羅牌圖",
+        "en": "Four of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-five",
+      "type": "card_image",
+      "card_id": "minor-pentacles-five",
+      "path": "images/minor/05_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣五塔羅牌圖",
+        "en": "Five of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-six",
+      "type": "card_image",
+      "card_id": "minor-pentacles-six",
+      "path": "images/minor/06_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣六塔羅牌圖",
+        "en": "Six of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-seven",
+      "type": "card_image",
+      "card_id": "minor-pentacles-seven",
+      "path": "images/minor/07_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣七塔羅牌圖",
+        "en": "Seven of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-eight",
+      "type": "card_image",
+      "card_id": "minor-pentacles-eight",
+      "path": "images/minor/08_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣八塔羅牌圖",
+        "en": "Eight of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-nine",
+      "type": "card_image",
+      "card_id": "minor-pentacles-nine",
+      "path": "images/minor/09_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣九塔羅牌圖",
+        "en": "Nine of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-ten",
+      "type": "card_image",
+      "card_id": "minor-pentacles-ten",
+      "path": "images/minor/10_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣十塔羅牌圖",
+        "en": "Ten of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-page",
+      "type": "card_image",
+      "card_id": "minor-pentacles-page",
+      "path": "images/minor/Page_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣侍者塔羅牌圖",
+        "en": "Page of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-knight",
+      "type": "card_image",
+      "card_id": "minor-pentacles-knight",
+      "path": "images/minor/Knight_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣騎士塔羅牌圖",
+        "en": "Knight of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-queen",
+      "type": "card_image",
+      "card_id": "minor-pentacles-queen",
+      "path": "images/minor/Queen_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣皇后塔羅牌圖",
+        "en": "Queen of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-minor-pentacles-king",
+      "type": "card_image",
+      "card_id": "minor-pentacles-king",
+      "path": "images/minor/King_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "金幣國王塔羅牌圖",
+        "en": "King of Pentacles tarot card artwork"
+      },
+      "provenance": {
+        "status": "not_recorded",
+        "source": null,
+        "creator": null
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "prompts-major-arcana",
+      "type": "generation_prompt_list",
+      "path": "images/prompts.txt",
+      "media_type": "text/plain",
+      "record_count": 22,
+      "scope": "major_arcana",
+      "linked_image_status": "not_verified",
+      "generation_model": "not_recorded",
+      "provenance": {
+        "status": "repository_file; original author and model not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    }
+  ]
+}

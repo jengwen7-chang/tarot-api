@@ -1,0 +1,96 @@
+{
+  "catalog_version": "1.0.0",
+  "repository_role": "Reusable Tarot knowledge and assets library",
+  "default_working_mode": "Use only the relevant structured knowledge or assets. Do not assume a backend/API task.",
+  "deck": {
+    "id": "project-default-78",
+    "card_count": 78,
+    "major_arcana_count": 22,
+    "minor_arcana_count": 56
+  },
+  "collections": [
+    {
+      "id": "cards-major-arcana",
+      "path": "data/cards/major.json",
+      "schema": "data/schemas/card-collection.schema.json",
+      "arcana": "major",
+      "card_count": 22
+    },
+    {
+      "id": "cards-minor-wands",
+      "path": "data/cards/minor/wands.json",
+      "schema": "data/schemas/card-collection.schema.json",
+      "arcana": "minor",
+      "suit": "wands",
+      "card_count": 14
+    },
+    {
+      "id": "cards-minor-cups",
+      "path": "data/cards/minor/cups.json",
+      "schema": "data/schemas/card-collection.schema.json",
+      "arcana": "minor",
+      "suit": "cups",
+      "card_count": 14
+    },
+    {
+      "id": "cards-minor-swords",
+      "path": "data/cards/minor/swords.json",
+      "schema": "data/schemas/card-collection.schema.json",
+      "arcana": "minor",
+      "suit": "swords",
+      "card_count": 14
+    },
+    {
+      "id": "cards-minor-pentacles",
+      "path": "data/cards/minor/pentacles.json",
+      "schema": "data/schemas/card-collection.schema.json",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "card_count": 14
+    }
+  ],
+  "spreads": [
+    {
+      "id": "spread-three-card-past-present-future",
+      "path": "data/spreads/three-card.json",
+      "card_count": 3
+    },
+    {
+      "id": "spread-celtic-cross",
+      "path": "data/spreads/celtic-cross.json",
+      "card_count": 10
+    }
+  ],
+  "rule_sets": [
+    {
+      "id": "legacy-api-defaults",
+      "path": "data/rules/legacy-api-defaults.json",
+      "scope": "project_implementation_default"
+    }
+  ],
+  "assets": {
+    "manifest": "assets/manifest.json",
+    "prompt_list": "images/prompts.txt",
+    "card_image_count": 78
+  },
+  "schemas": {
+    "card": "data/schemas/card.schema.json",
+    "card_collection": "data/schemas/card-collection.schema.json",
+    "spread": "data/schemas/spread.schema.json",
+    "rules": "data/schemas/rules.schema.json",
+    "asset_manifest": "data/schemas/asset-manifest.schema.json",
+    "catalog": "data/schemas/catalog.schema.json"
+  },
+  "runtime_status": {
+    "api_adapter": "server.py",
+    "uses_catalog_data": true,
+    "migration_status": "complete"
+  },
+  "optional_adapters": [
+    {
+      "id": "legacy-fastapi",
+      "path": "server.py",
+      "purpose": "Optional REST interface; not the repository’s primary purpose. It loads card, spread, and rule data through this catalog."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "spread.schema.json",
+  "title": "Tarot spread definition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "name", "card_count", "positions"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
+    "name": {
+      "type": "object",
+      "required": ["zh-Hant", "en"],
+      "properties": {"zh-Hant": {"type": "string"}, "en": {"type": "string"}},
+      "additionalProperties": {"type": "string"}
+    },
+    "card_count": {"type": "integer", "minimum": 1},
+    "positions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "order", "name", "context"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "order": {"type": "integer", "minimum": 1},
+          "name": {
+            "type": "object",
+            "required": ["zh-Hant", "en"],
+            "properties": {"zh-Hant": {"type": "string"}, "en": {"type": "string"}},
+            "additionalProperties": {"type": "string"}
+          },
+          "context": {"type": "string"}
+        }
+      }
+    },
+    "implementation_defaults": {
+      "type": "object",
+      "properties": {
+        "draw_without_replacement": {"type": "boolean"},
+        "reversal_probability": {"type": "number", "minimum": 0, "maximum": 1}
+      },
+      "additionalProperties": true
+    },
+    "interpretation_note": {"type": "string"},
+    "provenance": {"type": "object"}
+  }
+}

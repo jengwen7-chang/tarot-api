@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "id": "spread-three-card-past-present-future",
+  "name": {
+    "zh-Hant": "三張牌：過去／現在／未來",
+    "en": "Three-card: Past / Present / Future"
+  },
+  "card_count": 3,
+  "positions": [
+    {
+      "id": "past",
+      "order": 1,
+      "name": {
+        "zh-Hant": "過去",
+        "en": "Past"
+      },
+      "context": "過去的背景或影響"
+    },
+    {
+      "id": "present",
+      "order": 2,
+      "name": {
+        "zh-Hant": "現在",
+        "en": "Present"
+      },
+      "context": "當前狀況"
+    },
+    {
+      "id": "future",
+      "order": 3,
+      "name": {
+        "zh-Hant": "未來",
+        "en": "Future"
+      },
+      "context": "可能的發展方向"
+    }
+  ],
+  "implementation_defaults": {
+    "draw_without_replacement": true,
+    "reversal_probability": 0.3
+  },
+  "interpretation_note": "Position labels reflect this repository’s current implementation; Tarot spread conventions can vary.",
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  }
+}

@@ -1,117 +1,69 @@
-# 🃏 Tarot API
+# 塔羅知識與素材資料庫
 
-簡易塔羅牌占卜 API，使用 Python + FastAPI 開發。
+這個倉庫的主要用途是提供可重用、可查詢的塔羅牌知識與素材，讓 AI、應用程式和研究工具按需要讀取牌義、牌陣規則或牌圖。**它不是以建立或擴充後端 API 為預設目標。**
 
-## ✨ 功能
+不需要執行服務即可直接讀取倉庫中的 JSON 與牌圖。若某個任務明確需要 HTTP 介面，再使用下方的既有 FastAPI adapter。
 
-| 端點 | 說明 |
-|------|------|
-| `GET /draw?num=1` | 從完整 78 張牌組抽 1-5 張牌 |
-| `GET /three` | 三張牌占卜（過去/現在/未來），使用完整 78 張牌組 |
-| `GET /celtic` | 凱爾特十字牌陣（10張牌），使用完整 78 張牌組 |
-| `GET /major?num=3` | 僅抽大秘儀 1-10 張 |
+## 給 AI 與工具的入口
 
-## 🚀 啟動
+1. 先讀 [`AGENTS.md`](AGENTS.md) 與 [`AI_GUIDE.md`](AI_GUIDE.md)，確認任務適合讀取哪一部分。
+2. 以 [`CATALOG.json`](CATALOG.json) 找到牌卡集合、牌陣、實作預設、schema 和素材清冊。
+3. 只讀取完成任務所需的集合；例如一個花色的牌義在 `data/cards/minor/<suit>.json`，不必載入全部 78 張牌。
+4. 圖片與提示詞路徑以 [`assets/manifest.json`](assets/manifest.json) 為準，不要只靠檔名猜牌卡對應。
+
+## 內容地圖
+
+```text
+AGENTS.md                     # AI coding agent 的倉庫定位與限制
+AI_GUIDE.md                   # AI 如何按任務取用知識與素材
+CATALOG.json                  # 機器可讀的內容索引
+assets/manifest.json          # 78 張牌圖及提示詞清冊
+images/                       # 既有圖檔與提示詞檔
+  prompts.txt                 # 目前列出 22 張大秘儀提示詞
+
+data/cards/                   # 結構化牌卡資料
+  major.json                  # 22 張大秘儀
+  minor/{wands,cups,swords,pentacles}.json  # 每花色 14 張
+
+data/spreads/                 # 牌陣位置與專案使用的解讀語境
+data/rules/                   # 專案實作預設；不代表所有塔羅傳統
+
+data/schemas/                 # JSON Schema
+
+server.py                     # 既有、可選的 FastAPI adapter
+tests/                        # catalog 與資料完整性測試
+```
+
+## 資料說明
+
+牌卡內容從既有 `server.py` 抽取，並以穩定 ID、繁中／英文名稱、花色、牌階、正逆位含義和牌圖 ID 表示。這次抽取沒有補造牌義來源：原始來源尚未記錄，相關內容也不應被描述成所有塔羅流派共通的唯一解釋。
+
+`data/rules/legacy-api-defaults.json` 記錄目前程式的抽牌預設，例如不重複抽牌與逆位機率；它們是專案實作設定，不是通用塔羅規則。
+
+牌圖與提示詞的來源／授權目前沒有完整紀錄。清冊會明確標成 `not_recorded`；在來源與授權確認前，不要由檔案已存在或能公開讀取推論出可再散布或可用於訓練。
+
+**資料同步現況：**`server.py` 透過 `CATALOG.json` 讀取牌卡、牌陣和抽牌預設；既有端點與回應欄位維持不變。修改 JSON 後需重新啟動服務，讓 adapter 重新載入資料。
+
+## 選配：既有 REST API
+
+REST API 只是其中一種使用方式；adapter 讀取結構化資料並保留既有端點。若明確需要啟動目前服務：
 
 ```bash
-cd ~/tarot-api
 pip install fastapi uvicorn
 uvicorn server:app --host 0.0.0.0 --port 3010
 ```
 
-## 📡 API 使用
+既有端點：
+
+| 端點 | 說明 |
+|---|---|
+| `GET /draw?num=1` | 從 78 張牌中不重複抽 1–5 張 |
+| `GET /three` | 三張牌：過去／現在／未來 |
+| `GET /celtic` | 凱爾特十字，10 張牌 |
+| `GET /major?num=3` | 僅從 22 張大秘儀抽 1–10 張 |
+
+## 驗證資料
 
 ```bash
-# 單張牌或多張牌
-curl 'http://localhost:3010/draw?num=1'
-
-# 多張牌
-curl "http://localhost:3010/draw?num=5"
-
-# 三張牌
-curl http://localhost:3010/three
-
-# 凱爾特十字
-curl http://localhost:3010/celtic
-
-# 僅大秘儀
-curl 'http://localhost:3010/major?num=3'
+python3 -m unittest discover -s tests -v
 ```
-
-## 🃏 牌義說明
-
-### 大秘儀（Major Arcana）
-
-| 編號 | 名稱 | 關鍵詞 |
-|------|------|--------|
-| 0 | 愚人 The Fool | 新開始、自由冒險 |
-| 1 | 魔術師 The Magician | 創造、意志力 |
-| 2 | 女祭司 The High Priestess | 直覺、潛意識 |
-| 3 | 皇后 The Empress | 豐盛、母性 |
-| 4 | 皇帝 The Emperor | 權威、穩定 |
-| 5 | 教皇 The Hierophant | 傳統、指引 |
-| 6 | 戀人 The Lovers | 選擇、和諧 |
-| 7 | 戰車 The Chariot | 勝利、意志 |
-| 8 | 力量 Strength | 勇氣、耐心 |
-| 9 | 隱士 The Hermit | 內省、尋找真相 |
-| 10 | 命運之輪 Wheel of Fortune | 轉變、命運 |
-| 11 | 正義 Justice | 平衡、因果 |
-| 12 | 倒吊人 The Hanged Man | 犧牲、換個角度 |
-| 13 | 死亡 Death | 轉化、結束 |
-| 14 | 節制 Temperance | 平衡、耐心 |
-| 15 | 惡魔 The Devil | 慾望、束縛 |
-| 16 | 塔 The Tower | 突變、覺醒 |
-| 17 | 星星 The Star | 希望、靈感 |
-| 18 | 月亮 The Moon | 幻象、直覺 |
-| 19 | 太陽 The Sun | 成功、活力 |
-| 20 | 審判 Judgement | 覺醒、重新開始 |
-| 21 | 世界 The World | 完成、成就 |
-
-### 小秘儀（Minor Arcana）
-
-#### 權杖 Wands
-- **元素**：火
-- **代表**：創意、熱情、行動力
-- **牌組**：1-10、侍者、騎士、皇后、國王
-
-#### 聖杯 Cups
-- **元素**：水
-- **代表**：情感、愛、直覺
-- **牌組**：1-10、侍者、騎士、皇后、國王
-
-#### 寶劍 Swords
-- **元素**：風
-- **代表**：思想、溝通、挑戰
-- **牌組**：1-10、侍者、騎士、皇后、國王
-
-#### 金幣 Pentacles
-- **元素**：土
-- **代表**：物質、工作、實際
-- **牌組**：1-10、侍者、騎士、皇后、國王
-
-## 📁 目錄結構
-
-```
-tarot-api/
-├── server.py          # API 主程式
-├── images/
-│   ├── 00_the_fool.jpg      # 大秘儀 22 張
-│   ├── 01_the_magician.jpg
-│   ├── ...
-│   └── minor/
-│       ├── 01_wands.jpg     # 小秘儀 56 張
-│       ├── 01_cups.jpg
-│       └── ...
-└── README.md
-```
-
-## 🔧 技術細節
-
-- **框架**：FastAPI
-- **牌組資料**：大秘儀 22 張 + 小秘儀 56 張
-- **端口**：3010
-- **圖片尺寸**：512x768 (大秘儀), 256x384 (小秘儀)
-
----
-
-*Made with ❤️ by Alex Family V6*
