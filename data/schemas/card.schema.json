@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "card.schema.json",
+  "title": "Tarot card record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "deck_id", "arcana", "number", "name", "keywords", "meanings", "image_asset_id"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$"},
+    "deck_id": {"type": "string", "minLength": 1},
+    "arcana": {"type": "string", "enum": ["major", "minor"]},
+    "number": {"type": "integer", "minimum": 0, "maximum": 21},
+    "rank": {
+      "type": "object",
+      "required": ["id", "zh-Hant", "en"],
+      "properties": {
+        "id": {"type": "string"},
+        "zh-Hant": {"type": "string"},
+        "en": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "suit": {
+      "type": "object",
+      "required": ["id", "zh-Hant", "en"],
+      "properties": {
+        "id": {"type": "string"},
+        "zh-Hant": {"type": "string"},
+        "en": {"type": "string"},
+        "element": {"type": "string"},
+        "theme": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "element": {"type": "string"},
+    "name": {
+      "type": "object",
+      "required": ["zh-Hant", "en"],
+      "properties": {
+        "zh-Hant": {"type": "string", "minLength": 1},
+        "en": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": {"type": "string"}
+    },
+    "keywords": {
+      "type": "object",
+      "required": ["upright", "reversed"],
+      "properties": {
+        "upright": {"type": "array", "items": {"type": "string"}},
+        "reversed": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "meanings": {
+      "type": "object",
+      "required": ["upright", "reversed"],
+      "properties": {
+        "upright": {"$ref": "#/$defs/meaning"},
+        "reversed": {"$ref": "#/$defs/meaning"}
+      },
+      "additionalProperties": false
+    },
+    "image_asset_id": {"type": "string", "minLength": 1},
+    "sources": {"type": "array", "items": {"type": "object"}}
+  },
+  "$defs": {
+    "meaning": {
+      "type": "object",
+      "required": ["general"],
+      "properties": {
+        "general": {"type": "string", "minLength": 1},
+        "contexts": {"type": "object", "additionalProperties": {"type": "string"}}
+      },
+      "additionalProperties": false
+    }
+  }
+}

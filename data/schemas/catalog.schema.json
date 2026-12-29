@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalog.schema.json",
+  "title": "Tarot repository catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["catalog_version", "repository_role", "default_working_mode", "deck", "collections", "spreads", "rule_sets", "assets", "schemas", "runtime_status", "optional_adapters"],
+  "properties": {
+    "catalog_version": {"type": "string"},
+    "repository_role": {"type": "string"},
+    "default_working_mode": {"type": "string"},
+    "deck": {
+      "type": "object",
+      "required": ["id", "card_count", "major_arcana_count", "minor_arcana_count"],
+      "properties": {
+        "id": {"type": "string"},
+        "card_count": {"type": "integer"},
+        "major_arcana_count": {"type": "integer"},
+        "minor_arcana_count": {"type": "integer"}
+      },
+      "additionalProperties": false
+    },
+    "collections": {"type": "array", "items": {"type": "object"}},
+    "spreads": {"type": "array", "items": {"type": "object"}},
+    "rule_sets": {"type": "array", "items": {"type": "object"}},
+    "assets": {"type": "object"},
+    "schemas": {"type": "object"},
+    "runtime_status": {
+      "type": "object",
+      "required": ["api_adapter", "uses_catalog_data", "migration_status"],
+      "properties": {
+        "api_adapter": {"type": "string"},
+        "uses_catalog_data": {"type": "boolean"},
+        "migration_status": {"enum": ["not_migrated", "in_progress", "complete"]}
+      },
+      "additionalProperties": false
+    },
+    "optional_adapters": {"type": "array", "items": {"type": "object"}}
+  }
+}

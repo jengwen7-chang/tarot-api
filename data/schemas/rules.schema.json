@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rules.schema.json",
+  "title": "Tarot rule set",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "scope", "universal_tarot_rule", "settings", "note"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "id": {"type": "string"},
+    "title": {
+      "type": "object",
+      "properties": {"zh-Hant": {"type": "string"}, "en": {"type": "string"}},
+      "additionalProperties": {"type": "string"}
+    },
+    "scope": {"type": "string", "enum": ["project_implementation_default", "tradition_reference"]},
+    "universal_tarot_rule": {"type": "boolean"},
+    "settings": {"type": "object"},
+    "note": {"type": "string"},
+    "provenance": {"type": "object"}
+  }
+}

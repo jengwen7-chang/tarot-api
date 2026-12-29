@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "id": "spread-celtic-cross",
+  "name": {
+    "zh-Hant": "凱爾特十字",
+    "en": "Celtic Cross"
+  },
+  "card_count": 10,
+  "positions": [
+    {
+      "id": "current-issue",
+      "order": 1,
+      "name": {
+        "zh-Hant": "現在的問題",
+        "en": "Present situation"
+      },
+      "context": "當下核心狀況"
+    },
+    {
+      "id": "challenge",
+      "order": 2,
+      "name": {
+        "zh-Hant": "挑戰",
+        "en": "Challenge"
+      },
+      "context": "阻礙或交叉影響"
+    },
+    {
+      "id": "past",
+      "order": 3,
+      "name": {
+        "zh-Hant": "過去",
+        "en": "Past"
+      },
+      "context": "過去因素"
+    },
+    {
+      "id": "present",
+      "order": 4,
+      "name": {
+        "zh-Hant": "現在",
+        "en": "Present"
+      },
+      "context": "當前狀況"
+    },
+    {
+      "id": "future",
+      "order": 5,
+      "name": {
+        "zh-Hant": "未來",
+        "en": "Future"
+      },
+      "context": "可能發展"
+    },
+    {
+      "id": "subconscious",
+      "order": 6,
+      "name": {
+        "zh-Hant": "潛意識",
+        "en": "Subconscious"
+      },
+      "context": "內在或未明說的因素"
+    },
+    {
+      "id": "attitude",
+      "order": 7,
+      "name": {
+        "zh-Hant": "態度",
+        "en": "Attitude"
+      },
+      "context": "求問者的態度或行動"
+    },
+    {
+      "id": "environment",
+      "order": 8,
+      "name": {
+        "zh-Hant": "環境",
+        "en": "Environment"
+      },
+      "context": "外部環境或他人影響"
+    },
+    {
+      "id": "hopes-fears",
+      "order": 9,
+      "name": {
+        "zh-Hant": "希望／恐懼",
+        "en": "Hopes / fears"
+      },
+      "context": "期待或擔憂"
+    },
+    {
+      "id": "outcome",
+      "order": 10,
+      "name": {
+        "zh-Hant": "結果",
+        "en": "Outcome"
+      },
+      "context": "此牌陣所示的可能結果"
+    }
+  ],
+  "implementation_defaults": {
+    "draw_without_replacement": true,
+    "reversal_probability": 0.25
+  },
+  "interpretation_note": "Position labels reflect this repository’s current implementation; Tarot spread conventions can vary.",
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  }
+}

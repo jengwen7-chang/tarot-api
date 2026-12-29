@@ -1,0 +1,623 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cards-minor-swords",
+  "deck_id": "project-default-78",
+  "arcana": "minor",
+  "suit": {
+    "id": "swords",
+    "zh-Hant": "寶劍",
+    "en": "Swords",
+    "element": "風",
+    "theme": "思考、溝通、抉擇"
+  },
+  "provenance": {
+    "type": "extracted_from_existing_project_code",
+    "path": "server.py",
+    "commit": "0b04a52c58aa2e97c3d5c56bc35d9fc2c52c84d3",
+    "original_meaning_sources_recorded": false,
+    "note": "This extraction preserves the repository content; it does not establish one universal Tarot authority."
+  },
+  "cards": [
+    {
+      "id": "minor-swords-ace",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 1,
+      "rank": {
+        "id": "ace",
+        "zh-Hant": "一",
+        "en": "Ace"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍一",
+        "en": "Ace of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "新的起點與能量萌芽"
+        ],
+        "reversed": [
+          "起步不穩",
+          "資源尚未到位"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：新的起點與能量萌芽"
+        },
+        "reversed": {
+          "general": "起步不穩、資源尚未到位"
+        }
+      },
+      "image_asset_id": "image-minor-swords-ace"
+    },
+    {
+      "id": "minor-swords-two",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 2,
+      "rank": {
+        "id": "two",
+        "zh-Hant": "二",
+        "en": "Two"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍二",
+        "en": "Two of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "選擇",
+          "平衡與初步規劃"
+        ],
+        "reversed": [
+          "猶豫不決",
+          "兩難拉扯"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：選擇、平衡與初步規劃"
+        },
+        "reversed": {
+          "general": "猶豫不決、兩難拉扯"
+        }
+      },
+      "image_asset_id": "image-minor-swords-two"
+    },
+    {
+      "id": "minor-swords-three",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 3,
+      "rank": {
+        "id": "three",
+        "zh-Hant": "三",
+        "en": "Three"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍三",
+        "en": "Three of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "擴展",
+          "合作與看見成果"
+        ],
+        "reversed": [
+          "協作卡住",
+          "期待落差"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：擴展、合作與看見成果"
+        },
+        "reversed": {
+          "general": "協作卡住、期待落差"
+        }
+      },
+      "image_asset_id": "image-minor-swords-three"
+    },
+    {
+      "id": "minor-swords-four",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 4,
+      "rank": {
+        "id": "four",
+        "zh-Hant": "四",
+        "en": "Four"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍四",
+        "en": "Four of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "穩定",
+          "休整與建立基礎"
+        ],
+        "reversed": [
+          "停滯",
+          "過度保守"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：穩定、休整與建立基礎"
+        },
+        "reversed": {
+          "general": "停滯、過度保守"
+        }
+      },
+      "image_asset_id": "image-minor-swords-four"
+    },
+    {
+      "id": "minor-swords-five",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 5,
+      "rank": {
+        "id": "five",
+        "zh-Hant": "五",
+        "en": "Five"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍五",
+        "en": "Five of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "衝突",
+          "挑戰與重新調整"
+        ],
+        "reversed": [
+          "消耗過度",
+          "難以收束"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：衝突、挑戰與重新調整"
+        },
+        "reversed": {
+          "general": "消耗過度、難以收束"
+        }
+      },
+      "image_asset_id": "image-minor-swords-five"
+    },
+    {
+      "id": "minor-swords-six",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 6,
+      "rank": {
+        "id": "six",
+        "zh-Hant": "六",
+        "en": "Six"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍六",
+        "en": "Six of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "改善",
+          "支持與小有進展"
+        ],
+        "reversed": [
+          "成果延遲",
+          "需要更多信任"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：改善、支持與小有進展"
+        },
+        "reversed": {
+          "general": "成果延遲、需要更多信任"
+        }
+      },
+      "image_asset_id": "image-minor-swords-six"
+    },
+    {
+      "id": "minor-swords-seven",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 7,
+      "rank": {
+        "id": "seven",
+        "zh-Hant": "七",
+        "en": "Seven"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍七",
+        "en": "Seven of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "堅持立場",
+          "守住界線"
+        ],
+        "reversed": [
+          "防衛過強",
+          "信心動搖"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：堅持立場、守住界線"
+        },
+        "reversed": {
+          "general": "防衛過強、信心動搖"
+        }
+      },
+      "image_asset_id": "image-minor-swords-seven"
+    },
+    {
+      "id": "minor-swords-eight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 8,
+      "rank": {
+        "id": "eight",
+        "zh-Hant": "八",
+        "en": "Eight"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍八",
+        "en": "Eight of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "速度",
+          "變化與訊息流動"
+        ],
+        "reversed": [
+          "節奏混亂",
+          "溝通延誤"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：速度、變化與訊息流動"
+        },
+        "reversed": {
+          "general": "節奏混亂、溝通延誤"
+        }
+      },
+      "image_asset_id": "image-minor-swords-eight"
+    },
+    {
+      "id": "minor-swords-nine",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 9,
+      "rank": {
+        "id": "nine",
+        "zh-Hant": "九",
+        "en": "Nine"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍九",
+        "en": "Nine of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "累積經驗",
+          "保持韌性"
+        ],
+        "reversed": [
+          "疲憊",
+          "防備心過高"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：累積經驗、保持韌性"
+        },
+        "reversed": {
+          "general": "疲憊、防備心過高"
+        }
+      },
+      "image_asset_id": "image-minor-swords-nine"
+    },
+    {
+      "id": "minor-swords-ten",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 10,
+      "rank": {
+        "id": "ten",
+        "zh-Hant": "十",
+        "en": "Ten"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍十",
+        "en": "Ten of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "責任到頂",
+          "階段完成"
+        ],
+        "reversed": [
+          "壓力過重",
+          "需要卸載"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：責任到頂、階段完成"
+        },
+        "reversed": {
+          "general": "壓力過重、需要卸載"
+        }
+      },
+      "image_asset_id": "image-minor-swords-ten"
+    },
+    {
+      "id": "minor-swords-page",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 11,
+      "rank": {
+        "id": "page",
+        "zh-Hant": "侍者",
+        "en": "Page"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍侍者",
+        "en": "Page of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "新訊息",
+          "學習與探索"
+        ],
+        "reversed": [
+          "經驗不足",
+          "消息不明"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：新訊息、學習與探索"
+        },
+        "reversed": {
+          "general": "經驗不足、消息不明"
+        }
+      },
+      "image_asset_id": "image-minor-swords-page"
+    },
+    {
+      "id": "minor-swords-knight",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 12,
+      "rank": {
+        "id": "knight",
+        "zh-Hant": "騎士",
+        "en": "Knight"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍騎士",
+        "en": "Knight of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "推進",
+          "行動與追求目標"
+        ],
+        "reversed": [
+          "衝動",
+          "方向不穩"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：推進、行動與追求目標"
+        },
+        "reversed": {
+          "general": "衝動、方向不穩"
+        }
+      },
+      "image_asset_id": "image-minor-swords-knight"
+    },
+    {
+      "id": "minor-swords-queen",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 13,
+      "rank": {
+        "id": "queen",
+        "zh-Hant": "皇后",
+        "en": "Queen"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍皇后",
+        "en": "Queen of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "成熟照顧",
+          "滋養與承接"
+        ],
+        "reversed": [
+          "過度付出",
+          "情緒失衡"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：成熟照顧、滋養與承接"
+        },
+        "reversed": {
+          "general": "過度付出、情緒失衡"
+        }
+      },
+      "image_asset_id": "image-minor-swords-queen"
+    },
+    {
+      "id": "minor-swords-king",
+      "deck_id": "project-default-78",
+      "arcana": "minor",
+      "number": 14,
+      "rank": {
+        "id": "king",
+        "zh-Hant": "國王",
+        "en": "King"
+      },
+      "suit": {
+        "id": "swords",
+        "zh-Hant": "寶劍",
+        "en": "Swords"
+      },
+      "element": "風",
+      "name": {
+        "zh-Hant": "寶劍國王",
+        "en": "King of Swords"
+      },
+      "keywords": {
+        "upright": [
+          "思考",
+          "溝通",
+          "抉擇",
+          "掌控",
+          "決策與成熟力量"
+        ],
+        "reversed": [
+          "控制欲",
+          "僵硬固執"
+        ]
+      },
+      "meanings": {
+        "upright": {
+          "general": "思考、溝通、抉擇：掌控、決策與成熟力量"
+        },
+        "reversed": {
+          "general": "控制欲、僵硬固執"
+        }
+      },
+      "image_asset_id": "image-minor-swords-king"
+    }
+  ]
+}
