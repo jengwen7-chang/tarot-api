@@ -9,7 +9,7 @@
 1. 先讀 [`AGENTS.md`](AGENTS.md) 與 [`AI_GUIDE.md`](AI_GUIDE.md)，確認任務適合讀取哪一部分。
 2. 以 [`CATALOG.json`](CATALOG.json) 找到牌卡集合、牌陣、實作預設、schema 和素材清冊。
 3. 只讀取完成任務所需的集合；例如一個花色的牌義在 `data/cards/minor/<suit>.json`，不必載入全部 78 張牌。
-4. 圖片與提示詞路徑以 [`assets/manifest.json`](assets/manifest.json) 為準，不要只靠檔名猜牌卡對應。
+4. 圖片與提示詞路徑以 [`assets/manifest.json`](assets/manifest.json) 為準，不要只靠檔名猜牌卡對應；替代視覺牌組則看 `CATALOG.json` 的 `assets.visual_decks`。
 
 ## 內容地圖
 
@@ -17,9 +17,10 @@
 AGENTS.md                     # AI coding agent 的倉庫定位與限制
 AI_GUIDE.md                   # AI 如何按任務取用知識與素材
 CATALOG.json                  # 機器可讀的內容索引
-assets/manifest.json          # 78 張牌圖及提示詞清冊
-images/                       # 既有圖檔與提示詞檔
-  prompts.txt                 # 目前列出 22 張大秘儀提示詞
+assets/manifest.json          # 既有牌圖與替代視覺牌組的素材清冊
+images/                       # 原有 78 張牌圖與提示詞檔
+  prompts.txt                # 目前列出 22 張大秘儀提示詞
+  plush-clay/                 # 新增的 78 張毛絨／黏土風格替代牌圖與提示詞
 
 data/cards/                   # 結構化牌卡資料
   major.json                  # 22 張大秘儀
@@ -42,7 +43,11 @@ tests/                        # catalog 與資料完整性測試
 
 `data/rules/legacy-api-defaults.json` 記錄目前程式的抽牌預設，例如不重複抽牌與逆位機率；它們是專案實作設定，不是通用塔羅規則。
 
-牌圖與提示詞的來源／授權目前沒有完整紀錄。清冊會明確標成 `not_recorded`；在來源與授權確認前，不要由檔案已存在或能公開讀取推論出可再散布或可用於訓練。
+原有牌圖與提示詞的來源／授權紀錄並不完整。新增毛絨黏土牌圖已在清冊記下 AI 生成來源，但其授權仍標為 `not_recorded`；不要由檔案已存在或能公開讀取推論出可再散布或可用於訓練。
+
+## 替代牌圖：毛絨黏土塔羅
+
+新增牌組 `plush-clay-cute-78` 提供另一套 78 張可愛毛絨／手捏黏土牌圖。原本 `images/` 圖片及牌卡資料中的 `image_asset_id` 保持不變；需要替代牌圖時，依 `CATALOG.json` 的 `assets.visual_decks` 篩選 manifest 中相同 `style_set_id` 的素材。逐張生成提示詞與檔案對應記錄在 [`images/plush-clay/prompts.json`](images/plush-clay/prompts.json)。
 
 **資料同步現況：**`server.py` 透過 `CATALOG.json` 讀取牌卡、牌陣和抽牌預設；既有端點與回應欄位維持不變。修改 JSON 後需重新啟動服務，讓 adapter 重新載入資料。
 

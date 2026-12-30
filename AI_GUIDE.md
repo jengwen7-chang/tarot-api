@@ -13,7 +13,8 @@
 | 查三張牌或凱爾特十字位置 | `data/spreads/` 對應 JSON |
 | 了解不重複抽牌、逆位機率等程式設定 | `data/rules/legacy-api-defaults.json` |
 | 找牌圖、替代文字或檔案授權狀態 | `assets/manifest.json`，再依 `path` 讀 `images/` |
-| 找生成提示詞清單 | `images/prompts.txt`；目前只有 22 張大秘儀的提示詞記錄 |
+| 選用替代視覺牌組 | `CATALOG.json` 的 `assets.visual_decks`，再用 `manifest_filter` 篩選素材清冊 |
+| 找牌圖生成提示詞 | 原有大秘儀提示詞在 `images/prompts.txt`；毛絨黏土牌組提示詞在 `images/plush-clay/prompts.json` |
 | 找可用資料集、數量和 schema | `CATALOG.json` |
 | 使用既有 HTTP 端點 | 只有在明確需要 API 時才讀 `server.py` 和 README 的 REST 區段 |
 
@@ -28,7 +29,9 @@
 
 ## 素材與授權
 
-- 以 manifest 的 `id` 與 `path` 連結牌卡和素材，不要只靠檔名推斷對應。
+- 以 manifest 的 `id` 與 `path` 連結牌卡和素材，不要只靠檔名推斷。
+- 預設牌組仍是每張牌既有的 `image_asset_id`；替代圖以 `style_set_id` 選取，不要覆寫預設素材連結。
+- `CATALOG.json` 的 `assets.visual_decks` 提供替代牌組 ID、風格、提示詞清單與 manifest 篩選鍵，方便其他 AI 工具按需載入。
 - `provenance.status` 或 `license.status` 為 `not_recorded` 時，表示來源／授權未知；不能推論素材可再散布或可用於模型訓練。
 - `images/prompts.txt` 只列 22 個大秘儀提示詞。manifest 標成 `linked_image_status: not_verified`，不可直接聲稱每張現有牌圖都是由該提示詞生成。
 

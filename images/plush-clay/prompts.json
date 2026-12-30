@@ -1,0 +1,556 @@
+{
+  "deck_id": "plush-clay-cute-78",
+  "generation_model": "seedream-5.5",
+  "aspect_ratio": "2:3",
+  "reference_image": "images/plush-clay/major/00_the_fool.jpg",
+  "style_guide": "Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels.",
+  "record_count": 78,
+  "cards": [
+    {
+      "card_id": "major-00-the-fool",
+      "name_en": "The Fool",
+      "path": "images/plush-clay/major/00_the_fool.jpg",
+      "scene": "A brave cream kitten adventurer steps toward a small cliff with a bundle on a stick; a tiny white dog trots beside it; sunrise, wildflowers, and open mountains suggest a joyful new beginning.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Fool. Scene: A brave cream kitten adventurer steps toward a small cliff with a bundle on a stick; a tiny white dog trots beside it; sunrise, wildflowers, and open mountains suggest a joyful new beginning. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-01-the-magician",
+      "name_en": "The Magician",
+      "path": "images/plush-clay/major/01_the_magician.jpg",
+      "scene": "A charming orange fox magician stands at a tiny wooden table with one wand, one cup, one sword, and one gold pentacle, raising a wand beneath a glowing infinity-shaped garland.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Magician. Scene: A charming orange fox magician stands at a tiny wooden table with one wand, one cup, one sword, and one gold pentacle, raising a wand beneath a glowing infinity-shaped garland. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-02-the-high-priestess",
+      "name_en": "The High Priestess",
+      "path": "images/plush-clay/major/02_high_priestess.jpg",
+      "scene": "A serene plush owl priestess sits between two moon-marked pillars behind a soft blue veil, holding a closed scroll while a crescent moon glows above.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The High Priestess. Scene: A serene plush owl priestess sits between two moon-marked pillars behind a soft blue veil, holding a closed scroll while a crescent moon glows above. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-03-the-empress",
+      "name_en": "The Empress",
+      "path": "images/plush-clay/major/03_the_empress.jpg",
+      "scene": "A gentle rabbit empress rests in a flowered garden beside wheat, roses, a little stream, and a heart-shaped shield, wearing a crown of stars.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Empress. Scene: A gentle rabbit empress rests in a flowered garden beside wheat, roses, a little stream, and a heart-shaped shield, wearing a crown of stars. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-04-the-emperor",
+      "name_en": "The Emperor",
+      "path": "images/plush-clay/major/04_the_emperor.jpg",
+      "scene": "A dignified teddy-bear emperor sits on a sturdy stone throne with ram carvings, a red cloak, mountain backdrop, and a small golden scepter.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Emperor. Scene: A dignified teddy-bear emperor sits on a sturdy stone throne with ram carvings, a red cloak, mountain backdrop, and a small golden scepter. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-05-the-hierophant",
+      "name_en": "The Hierophant",
+      "path": "images/plush-clay/major/05_the_hierophant.jpg",
+      "scene": "A kind elephant teacher in ceremonial robes blesses two small animal students between simple pillars, with a pair of crossed golden keys and a book nearby.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Hierophant. Scene: A kind elephant teacher in ceremonial robes blesses two small animal students between simple pillars, with a pair of crossed golden keys and a book nearby. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-06-the-lovers",
+      "name_en": "The Lovers",
+      "path": "images/plush-clay/major/06_the_lovers.jpg",
+      "scene": "Two sweet lambs stand together under a tiny winged guardian among a flowering tree and a fruit tree, looking toward one another in trust.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Lovers. Scene: Two sweet lambs stand together under a tiny winged guardian among a flowering tree and a fruit tree, looking toward one another in trust. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-07-the-chariot",
+      "name_en": "The Chariot",
+      "path": "images/plush-clay/major/07_the_chariot.jpg",
+      "scene": "A determined bunny rides a small toy chariot pulled by one white cat and one charcoal cat, holding the reins beneath a starry canopy.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Chariot. Scene: A determined bunny rides a small toy chariot pulled by one white cat and one charcoal cat, holding the reins beneath a starry canopy. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-08-strength",
+      "name_en": "Strength",
+      "path": "images/plush-clay/major/08_strength.jpg",
+      "scene": "A tiny mouse calmly rests one paw on a friendly lion's mane; the lion smiles softly, and a delicate infinity-shaped ribbon floats above them.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Strength. Scene: A tiny mouse calmly rests one paw on a friendly lion's mane; the lion smiles softly, and a delicate infinity-shaped ribbon floats above them. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-09-the-hermit",
+      "name_en": "The Hermit",
+      "path": "images/plush-clay/major/09_the_hermit.jpg",
+      "scene": "A wise old turtle stands alone on a snowy hill at night, holding a glowing lantern with a tiny six-pointed star and leaning on a walking stick.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Hermit. Scene: A wise old turtle stands alone on a snowy hill at night, holding a glowing lantern with a tiny six-pointed star and leaning on a walking stick. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-10-wheel-of-fortune",
+      "name_en": "Wheel of Fortune",
+      "path": "images/plush-clay/major/10_wheel_of_fortune.jpg",
+      "scene": "A whimsical wooden wheel turns in a garden, carrying a fox, an owl, and a little rabbit around its rim while clouds and sunlight circle behind.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Wheel of Fortune. Scene: A whimsical wooden wheel turns in a garden, carrying a fox, an owl, and a little rabbit around its rim while clouds and sunlight circle behind. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-11-justice",
+      "name_en": "Justice",
+      "path": "images/plush-clay/major/11_justice.jpg",
+      "scene": "A composed fox judge sits upright between two pillars holding balanced scales in one paw and a small upright sword in the other, with clear morning light.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Justice. Scene: A composed fox judge sits upright between two pillars holding balanced scales in one paw and a small upright sword in the other, with clear morning light. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-12-the-hanged-man",
+      "name_en": "The Hanged Man",
+      "path": "images/plush-clay/major/12_the_hanged_man.jpg",
+      "scene": "A peaceful possum hangs upside down by one foot from a leafy tree branch, smiling with a halo-like glow and viewing the world from a new angle.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Hanged Man. Scene: A peaceful possum hangs upside down by one foot from a leafy tree branch, smiling with a halo-like glow and viewing the world from a new angle. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-13-death",
+      "name_en": "Death",
+      "path": "images/plush-clay/major/13_death.jpg",
+      "scene": "A gentle plush skeleton in a flower-trimmed cloak rides a small black hobby-horse through a field as white flowers bloom and a sunrise appears beyond.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Death. Scene: A gentle plush skeleton in a flower-trimmed cloak rides a small black hobby-horse through a field as white flowers bloom and a sunrise appears beyond. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-14-temperance",
+      "name_en": "Temperance",
+      "path": "images/plush-clay/major/14_temperance.jpg",
+      "scene": "A graceful heron angel pours water between two tiny cups beside a clear stream, one foot on land and one in the water, under a soft rainbow.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Temperance. Scene: A graceful heron angel pours water between two tiny cups beside a clear stream, one foot on land and one in the water, under a soft rainbow. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-15-the-devil",
+      "name_en": "The Devil",
+      "path": "images/plush-clay/major/15_the_devil.jpg",
+      "scene": "A goofy but harmless horned goat plush sits on a little throne while two tiny animal friends loosen oversized decorative chains, with a torch and grapes nearby.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Devil. Scene: A goofy but harmless horned goat plush sits on a little throne while two tiny animal friends loosen oversized decorative chains, with a torch and grapes nearby. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-16-the-tower",
+      "name_en": "The Tower",
+      "path": "images/plush-clay/major/16_the_tower.jpg",
+      "scene": "A crooked toy tower is gently struck by a bright lightning bolt; two plush figures float safely through the air as a little crown tumbles and stars sparkle.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Tower. Scene: A crooked toy tower is gently struck by a bright lightning bolt; two plush figures float safely through the air as a little crown tumbles and stars sparkle. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-17-the-star",
+      "name_en": "The Star",
+      "path": "images/plush-clay/major/17_the_star.jpg",
+      "scene": "A hopeful duck plush kneels beside a pond pouring water from two jars, beneath one large star and seven smaller stars in a calm night sky.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Star. Scene: A hopeful duck plush kneels beside a pond pouring water from two jars, beneath one large star and seven smaller stars in a calm night sky. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-18-the-moon",
+      "name_en": "The Moon",
+      "path": "images/plush-clay/major/18_the_moon.jpg",
+      "scene": "A small wolf and a friendly dog pause between two toy towers, watching a luminous full moon over a winding path where a tiny crayfish emerges from a pool.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Moon. Scene: A small wolf and a friendly dog pause between two toy towers, watching a luminous full moon over a winding path where a tiny crayfish emerges from a pool. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-19-the-sun",
+      "name_en": "The Sun",
+      "path": "images/plush-clay/major/19_the_sun.jpg",
+      "scene": "A joyful childlike plush rider on a white pony trots through sunflowers beneath a smiling radiant sun, with a little red banner and bright clear sky.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The Sun. Scene: A joyful childlike plush rider on a white pony trots through sunflowers beneath a smiling radiant sun, with a little red banner and bright clear sky. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-20-judgement",
+      "name_en": "Judgement",
+      "path": "images/plush-clay/major/20_judgement.jpg",
+      "scene": "A tiny angel plush blows a golden trumpet over three small animal friends waking from flower-shaped beds, surrounded by gentle clouds and warm light.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Judgement. Scene: A tiny angel plush blows a golden trumpet over three small animal friends waking from flower-shaped beds, surrounded by gentle clouds and warm light. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "major-21-the-world",
+      "name_en": "The World",
+      "path": "images/plush-clay/major/21_the_world.jpg",
+      "scene": "A graceful dancer plush spins inside a leafy oval wreath, with four friendly guardian animals in the corners and a starry world behind.",
+      "prompt": "Create a standalone vertical tarot card face illustration for The World. Scene: A graceful dancer plush spins inside a leafy oval wreath, with four friendly guardian animals in the corners and a starry world behind. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-ace",
+      "name_en": "Ace of Wands",
+      "path": "images/plush-clay/minor/01_wands.jpg",
+      "scene": "One single leafy wand sprouts from a soft cloud above a tiny garden, glowing with the promise of inspiration.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ace of Wands. Scene: One single leafy wand sprouts from a soft cloud above a tiny garden, glowing with the promise of inspiration. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-two",
+      "name_en": "Two of Wands",
+      "path": "images/plush-clay/minor/02_wands.jpg",
+      "scene": "Exactly two upright wands frame a small fox holding a globe and looking toward a distant sunrise from a cozy castle balcony.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Two of Wands. Scene: Exactly two upright wands frame a small fox holding a globe and looking toward a distant sunrise from a cozy castle balcony. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-three",
+      "name_en": "Three of Wands",
+      "path": "images/plush-clay/minor/03_wands.jpg",
+      "scene": "Exactly three wands stand on a cliff beside a bear scout watching tiny ships cross the sea toward the horizon.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Three of Wands. Scene: Exactly three wands stand on a cliff beside a bear scout watching tiny ships cross the sea toward the horizon. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-four",
+      "name_en": "Four of Wands",
+      "path": "images/plush-clay/minor/04_wands.jpg",
+      "scene": "Exactly four flowering wands form a welcoming arch above two plush friends celebrating in a garden with ribbons and flowers.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Four of Wands. Scene: Exactly four flowering wands form a welcoming arch above two plush friends celebrating in a garden with ribbons and flowers. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-five",
+      "name_en": "Five of Wands",
+      "path": "images/plush-clay/minor/05_wands.jpg",
+      "scene": "Exactly five short wands are held by five playful cubs in a friendly practice circle, lively but cooperative rather than fighting.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Five of Wands. Scene: Exactly five short wands are held by five playful cubs in a friendly practice circle, lively but cooperative rather than fighting. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-six",
+      "name_en": "Six of Wands",
+      "path": "images/plush-clay/minor/06_wands.jpg",
+      "scene": "Exactly six decorated wands appear in a joyful parade: one rider fox carries a laurel-topped wand while five friends raise theirs in greeting.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Six of Wands. Scene: Exactly six decorated wands appear in a joyful parade: one rider fox carries a laurel-topped wand while five friends raise theirs in greeting. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-seven",
+      "name_en": "Seven of Wands",
+      "path": "images/plush-clay/minor/07_wands.jpg",
+      "scene": "Exactly seven wands are visible as a determined rabbit holds the highest wand on a hill and protects its little garden from playful rivals below.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Seven of Wands. Scene: Exactly seven wands are visible as a determined rabbit holds the highest wand on a hill and protects its little garden from playful rivals below. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-eight",
+      "name_en": "Eight of Wands",
+      "path": "images/plush-clay/minor/08_wands.jpg",
+      "scene": "Exactly eight wands fly in parallel through a bright open sky toward a soft distant landscape, conveying quick movement and progress.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Eight of Wands. Scene: Exactly eight wands fly in parallel through a bright open sky toward a soft distant landscape, conveying quick movement and progress. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-nine",
+      "name_en": "Nine of Wands",
+      "path": "images/plush-clay/minor/09_wands.jpg",
+      "scene": "Exactly nine wands stand in a neat protective row behind a watchful, slightly tired badger holding one wand and taking a steady breath.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Nine of Wands. Scene: Exactly nine wands stand in a neat protective row behind a watchful, slightly tired badger holding one wand and taking a steady breath. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-ten",
+      "name_en": "Ten of Wands",
+      "path": "images/plush-clay/minor/10_wands.jpg",
+      "scene": "Exactly ten wands are bundled together as a small bear trudges toward a welcoming cottage, carrying a heavy but manageable load.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ten of Wands. Scene: Exactly ten wands are bundled together as a small bear trudges toward a welcoming cottage, carrying a heavy but manageable load. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-page",
+      "name_en": "Page of Wands",
+      "path": "images/plush-clay/minor/Page_of_wands.jpg",
+      "scene": "A curious young fox page holds a fresh wand and studies a little sprout beneath a bright sky.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Page of Wands. Scene: A curious young fox page holds a fresh wand and studies a little sprout beneath a bright sky. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-knight",
+      "name_en": "Knight of Wands",
+      "path": "images/plush-clay/minor/Knight_of_wands.jpg",
+      "scene": "A brave fox knight rides a fluffy hobby-horse with a flowering wand, racing across a warm desert under a lively sun.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Knight of Wands. Scene: A brave fox knight rides a fluffy hobby-horse with a flowering wand, racing across a warm desert under a lively sun. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-queen",
+      "name_en": "Queen of Wands",
+      "path": "images/plush-clay/minor/Queen_of_wands.jpg",
+      "scene": "A radiant lioness queen sits on a flower-carved throne with a sunflower and a wand, surrounded by warm confidence and friendly black cats.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Queen of Wands. Scene: A radiant lioness queen sits on a flower-carved throne with a sunflower and a wand, surrounded by warm confidence and friendly black cats. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-wands-king",
+      "name_en": "King of Wands",
+      "path": "images/plush-clay/minor/King_of_wands.jpg",
+      "scene": "A steady stag king sits on a leafy wooden throne holding a flowering wand, with a salamander motif and glowing orange sunset behind.",
+      "prompt": "Create a standalone vertical tarot card face illustration for King of Wands. Scene: A steady stag king sits on a leafy wooden throne holding a flowering wand, with a salamander motif and glowing orange sunset behind. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-ace",
+      "name_en": "Ace of Cups",
+      "path": "images/plush-clay/minor/01_cups.jpg",
+      "scene": "One single ornate cup overflows with clear water and a tiny white flower while a dove glides above a lily pond.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ace of Cups. Scene: One single ornate cup overflows with clear water and a tiny white flower while a dove glides above a lily pond. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-two",
+      "name_en": "Two of Cups",
+      "path": "images/plush-clay/minor/02_cups.jpg",
+      "scene": "Exactly two cups are held by an otter and a beaver facing each other beneath a small winged heart, with a peaceful stream between them.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Two of Cups. Scene: Exactly two cups are held by an otter and a beaver facing each other beneath a small winged heart, with a peaceful stream between them. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-three",
+      "name_en": "Three of Cups",
+      "path": "images/plush-clay/minor/03_cups.jpg",
+      "scene": "Exactly three cups are raised in a happy toast by three plush friends dancing among ripe flowers and fruit.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Three of Cups. Scene: Exactly three cups are raised in a happy toast by three plush friends dancing among ripe flowers and fruit. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-four",
+      "name_en": "Four of Cups",
+      "path": "images/plush-clay/minor/04_cups.jpg",
+      "scene": "A thoughtful rabbit sits beneath a tree with exactly three cups on the grass while one offered cup appears nearby, inviting a fresh look.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Four of Cups. Scene: A thoughtful rabbit sits beneath a tree with exactly three cups on the grass while one offered cup appears nearby, inviting a fresh look. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-five",
+      "name_en": "Five of Cups",
+      "path": "images/plush-clay/minor/05_cups.jpg",
+      "scene": "Exactly five cups sit beside a quiet stream: three tipped over and two still upright as a small fox turns toward the two remaining cups.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Five of Cups. Scene: Exactly five cups sit beside a quiet stream: three tipped over and two still upright as a small fox turns toward the two remaining cups. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-six",
+      "name_en": "Six of Cups",
+      "path": "images/plush-clay/minor/06_cups.jpg",
+      "scene": "Exactly six flower-filled cups are exchanged between a childlike lamb and a gentle older lamb in a sunny childhood garden.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Six of Cups. Scene: Exactly six flower-filled cups are exchanged between a childlike lamb and a gentle older lamb in a sunny childhood garden. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-seven",
+      "name_en": "Seven of Cups",
+      "path": "images/plush-clay/minor/07_cups.jpg",
+      "scene": "Exactly seven cups float in a dreamlike cloud, each holding a different tiny vision—jewels, flowers, a castle, a dragon toy, a laurel, a mask, and a pearl.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Seven of Cups. Scene: Exactly seven cups float in a dreamlike cloud, each holding a different tiny vision—jewels, flowers, a castle, a dragon toy, a laurel, a mask, and a pearl. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-eight",
+      "name_en": "Eight of Cups",
+      "path": "images/plush-clay/minor/08_cups.jpg",
+      "scene": "Exactly eight cups are left in two tidy rows as a little bear walks toward moonlit hills, seeking a deeper path.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Eight of Cups. Scene: Exactly eight cups are left in two tidy rows as a little bear walks toward moonlit hills, seeking a deeper path. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-nine",
+      "name_en": "Nine of Cups",
+      "path": "images/plush-clay/minor/09_cups.jpg",
+      "scene": "Exactly nine cups are arranged on a curved shelf behind a contented cat plush sitting with paws folded and a pleased smile.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Nine of Cups. Scene: Exactly nine cups are arranged on a curved shelf behind a contented cat plush sitting with paws folded and a pleased smile. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-ten",
+      "name_en": "Ten of Cups",
+      "path": "images/plush-clay/minor/10_cups.jpg",
+      "scene": "Exactly ten cups arc across a rainbow above a joyful family of plush animals in a peaceful garden with a cozy cottage.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ten of Cups. Scene: Exactly ten cups arc across a rainbow above a joyful family of plush animals in a peaceful garden with a cozy cottage. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-page",
+      "name_en": "Page of Cups",
+      "path": "images/plush-clay/minor/Page_of_cups.jpg",
+      "scene": "A gentle otter page peers into a cup where a tiny fish plush pops up, beside a calm blue shoreline.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Page of Cups. Scene: A gentle otter page peers into a cup where a tiny fish plush pops up, beside a calm blue shoreline. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-knight",
+      "name_en": "Knight of Cups",
+      "path": "images/plush-clay/minor/Knight_of_cups.jpg",
+      "scene": "A romantic seahorse knight rides a pale sea-horse carrying a cup through gentle waves, with a little fish companion.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Knight of Cups. Scene: A romantic seahorse knight rides a pale sea-horse carrying a cup through gentle waves, with a little fish companion. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-queen",
+      "name_en": "Queen of Cups",
+      "path": "images/plush-clay/minor/Queen_of_cups.jpg",
+      "scene": "A serene swan queen holds a silver cup beside a quiet pool with water lilies and a kindly moon.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Queen of Cups. Scene: A serene swan queen holds a silver cup beside a quiet pool with water lilies and a kindly moon. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-cups-king",
+      "name_en": "King of Cups",
+      "path": "images/plush-clay/minor/King_of_cups.jpg",
+      "scene": "A compassionate whale king sits on a shell-carved throne holding a cup, with a calm sea, ship, and tiny fish around him.",
+      "prompt": "Create a standalone vertical tarot card face illustration for King of Cups. Scene: A compassionate whale king sits on a shell-carved throne holding a cup, with a calm sea, ship, and tiny fish around him. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-ace",
+      "name_en": "Ace of Swords",
+      "path": "images/plush-clay/minor/01_swords.jpg",
+      "scene": "One single upright silver toy sword rises from a cloud, crowned by a tiny wreath and a few falling leaves against a clear sky.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ace of Swords. Scene: One single upright silver toy sword rises from a cloud, crowned by a tiny wreath and a few falling leaves against a clear sky. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-two",
+      "name_en": "Two of Swords",
+      "path": "images/plush-clay/minor/02_swords.jpg",
+      "scene": "Exactly two rounded toy swords are crossed in front of a calm blindfolded owl sitting by the moonlit sea between two small rocks.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Two of Swords. Scene: Exactly two rounded toy swords are crossed in front of a calm blindfolded owl sitting by the moonlit sea between two small rocks. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-three",
+      "name_en": "Three of Swords",
+      "path": "images/plush-clay/minor/03_swords.jpg",
+      "scene": "Exactly three delicate toy swords point toward a floating heart-shaped cushion beneath soft rain clouds; no creature is harmed.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Three of Swords. Scene: Exactly three delicate toy swords point toward a floating heart-shaped cushion beneath soft rain clouds; no creature is harmed. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-four",
+      "name_en": "Four of Swords",
+      "path": "images/plush-clay/minor/04_swords.jpg",
+      "scene": "Exactly four toy swords rest neatly on a wall above a sleeping cat plush in a quiet chapel-like garden, with one sword visibly apart from the others.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Four of Swords. Scene: Exactly four toy swords rest neatly on a wall above a sleeping cat plush in a quiet chapel-like garden, with one sword visibly apart from the others. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-five",
+      "name_en": "Five of Swords",
+      "path": "images/plush-clay/minor/05_swords.jpg",
+      "scene": "Exactly five toy swords are visible: a fox carries three away while two remain on the ground, and the other friends walk off unharmed.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Five of Swords. Scene: Exactly five toy swords are visible: a fox carries three away while two remain on the ground, and the other friends walk off unharmed. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-six",
+      "name_en": "Six of Swords",
+      "path": "images/plush-clay/minor/06_swords.jpg",
+      "scene": "Exactly six toy swords lie safely in a small boat as a quiet ferryman otter carries a family across calm water toward a distant shore.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Six of Swords. Scene: Exactly six toy swords lie safely in a small boat as a quiet ferryman otter carries a family across calm water toward a distant shore. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-seven",
+      "name_en": "Seven of Swords",
+      "path": "images/plush-clay/minor/07_swords.jpg",
+      "scene": "Exactly seven toy swords are visible as a sly but harmless fox tiptoes away carrying five while two remain standing behind in a tent camp.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Seven of Swords. Scene: Exactly seven toy swords are visible as a sly but harmless fox tiptoes away carrying five while two remain standing behind in a tent camp. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-eight",
+      "name_en": "Eight of Swords",
+      "path": "images/plush-clay/minor/08_swords.jpg",
+      "scene": "Exactly eight toy swords form a loose fence around a seated lamb whose soft ribbons are untied, leaving a clear open path out.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Eight of Swords. Scene: Exactly eight toy swords form a loose fence around a seated lamb whose soft ribbons are untied, leaving a clear open path out. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-nine",
+      "name_en": "Nine of Swords",
+      "path": "images/plush-clay/minor/09_swords.jpg",
+      "scene": "Exactly nine tiny toy swords appear in a dream above a worried bear waking in bed, with the first morning light beginning to soften the room.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Nine of Swords. Scene: Exactly nine tiny toy swords appear in a dream above a worried bear waking in bed, with the first morning light beginning to soften the room. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-ten",
+      "name_en": "Ten of Swords",
+      "path": "images/plush-clay/minor/10_swords.jpg",
+      "scene": "Exactly ten rounded toy swords lie in a tidy row behind a resting plush figure while a brilliant sunrise appears over the horizon.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ten of Swords. Scene: Exactly ten rounded toy swords lie in a tidy row behind a resting plush figure while a brilliant sunrise appears over the horizon. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-page",
+      "name_en": "Page of Swords",
+      "path": "images/plush-clay/minor/Page_of_swords.jpg",
+      "scene": "An alert owl page holds one small upright toy sword on a breezy hill, curious clouds gathering overhead.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Page of Swords. Scene: An alert owl page holds one small upright toy sword on a breezy hill, curious clouds gathering overhead. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-knight",
+      "name_en": "Knight of Swords",
+      "path": "images/plush-clay/minor/Knight_of_swords.jpg",
+      "scene": "A swift fox knight charges forward on a light gray hobby-horse with a clean toy sword raised, wind lifting its scarf.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Knight of Swords. Scene: A swift fox knight charges forward on a light gray hobby-horse with a clean toy sword raised, wind lifting its scarf. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-queen",
+      "name_en": "Queen of Swords",
+      "path": "images/plush-clay/minor/Queen_of_swords.jpg",
+      "scene": "A clear-eyed heron queen sits on a cloud-carved throne holding an upright toy sword, with windblown trees and an open sky.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Queen of Swords. Scene: A clear-eyed heron queen sits on a cloud-carved throne holding an upright toy sword, with windblown trees and an open sky. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-swords-king",
+      "name_en": "King of Swords",
+      "path": "images/plush-clay/minor/King_of_swords.jpg",
+      "scene": "A thoughtful eagle king sits beneath drifting clouds holding a toy sword upright, with a crisp mountain breeze and measured gaze.",
+      "prompt": "Create a standalone vertical tarot card face illustration for King of Swords. Scene: A thoughtful eagle king sits beneath drifting clouds holding a toy sword upright, with a crisp mountain breeze and measured gaze. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-ace",
+      "name_en": "Ace of Pentacles",
+      "path": "images/plush-clay/minor/01_pentacles.jpg",
+      "scene": "One single golden pentacle coin with a clear five-point star rests in an open cloud above fresh leaves and a garden path.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ace of Pentacles. Scene: One single golden pentacle coin with a clear five-point star rests in an open cloud above fresh leaves and a garden path. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-two",
+      "name_en": "Two of Pentacles",
+      "path": "images/plush-clay/minor/02_pentacles.jpg",
+      "scene": "Exactly two golden pentacle coins are balanced by a cheerful juggler rabbit, linked with a looping ribbon beside two little ships on rolling waves.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Two of Pentacles. Scene: Exactly two golden pentacle coins are balanced by a cheerful juggler rabbit, linked with a looping ribbon beside two little ships on rolling waves. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-three",
+      "name_en": "Three of Pentacles",
+      "path": "images/plush-clay/minor/03_pentacles.jpg",
+      "scene": "Exactly three golden pentacle coins decorate an arch as a mouse craftsperson, an owl architect, and a bear helper collaborate on a tiny stone hall.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Three of Pentacles. Scene: Exactly three golden pentacle coins decorate an arch as a mouse craftsperson, an owl architect, and a bear helper collaborate on a tiny stone hall. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-four",
+      "name_en": "Four of Pentacles",
+      "path": "images/plush-clay/minor/04_pentacles.jpg",
+      "scene": "Exactly four golden pentacle coins are held close by a careful hedgehog sitting on a low wall, with one coin on its head and one at each paw and foot.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Four of Pentacles. Scene: Exactly four golden pentacle coins are held close by a careful hedgehog sitting on a low wall, with one coin on its head and one at each paw and foot. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-five",
+      "name_en": "Five of Pentacles",
+      "path": "images/plush-clay/minor/05_pentacles.jpg",
+      "scene": "Exactly five golden pentacle coins glimmer outside a warmly lit window as two bundled plush friends walk together through gentle snow.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Five of Pentacles. Scene: Exactly five golden pentacle coins glimmer outside a warmly lit window as two bundled plush friends walk together through gentle snow. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-six",
+      "name_en": "Six of Pentacles",
+      "path": "images/plush-clay/minor/06_pentacles.jpg",
+      "scene": "Exactly six golden pentacle coins are shared fairly by a generous bear with two grateful small animal neighbors in a garden.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Six of Pentacles. Scene: Exactly six golden pentacle coins are shared fairly by a generous bear with two grateful small animal neighbors in a garden. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-seven",
+      "name_en": "Seven of Pentacles",
+      "path": "images/plush-clay/minor/07_pentacles.jpg",
+      "scene": "Exactly seven golden pentacle coins grow among the leaves of a potted plant while a patient rabbit gardener pauses to admire the progress.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Seven of Pentacles. Scene: Exactly seven golden pentacle coins grow among the leaves of a potted plant while a patient rabbit gardener pauses to admire the progress. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-eight",
+      "name_en": "Eight of Pentacles",
+      "path": "images/plush-clay/minor/08_pentacles.jpg",
+      "scene": "Exactly eight golden pentacle coins are carefully engraved by a focused beaver craftsperson at a tiny workbench in a sunny workshop.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Eight of Pentacles. Scene: Exactly eight golden pentacle coins are carefully engraved by a focused beaver craftsperson at a tiny workbench in a sunny workshop. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-nine",
+      "name_en": "Nine of Pentacles",
+      "path": "images/plush-clay/minor/09_pentacles.jpg",
+      "scene": "Exactly nine golden pentacle coins surround an elegant rabbit relaxing in a lush vineyard with a small falcon perched nearby.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Nine of Pentacles. Scene: Exactly nine golden pentacle coins surround an elegant rabbit relaxing in a lush vineyard with a small falcon perched nearby. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-ten",
+      "name_en": "Ten of Pentacles",
+      "path": "images/plush-clay/minor/10_pentacles.jpg",
+      "scene": "Exactly ten golden pentacle coins form a family-tree pattern above three generations of plush animals gathered outside a welcoming home.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Ten of Pentacles. Scene: Exactly ten golden pentacle coins form a family-tree pattern above three generations of plush animals gathered outside a welcoming home. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-page",
+      "name_en": "Page of Pentacles",
+      "path": "images/plush-clay/minor/Page_of_pentacles.jpg",
+      "scene": "A careful mole page studies a golden pentacle coin in a little garden, surrounded by seedlings and tools.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Page of Pentacles. Scene: A careful mole page studies a golden pentacle coin in a little garden, surrounded by seedlings and tools. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-knight",
+      "name_en": "Knight of Pentacles",
+      "path": "images/plush-clay/minor/Knight_of_pentacles.jpg",
+      "scene": "A dependable tortoise knight carries a single golden pentacle while riding a patient hobby-horse through green fields.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Knight of Pentacles. Scene: A dependable tortoise knight carries a single golden pentacle while riding a patient hobby-horse through green fields. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-queen",
+      "name_en": "Queen of Pentacles",
+      "path": "images/plush-clay/minor/Queen_of_pentacles.jpg",
+      "scene": "A nurturing rabbit queen sits in a flowering garden holding a golden pentacle, with a little rabbit and lush vines nearby.",
+      "prompt": "Create a standalone vertical tarot card face illustration for Queen of Pentacles. Scene: A nurturing rabbit queen sits in a flowering garden holding a golden pentacle, with a little rabbit and lush vines nearby. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    },
+    {
+      "card_id": "minor-pentacles-king",
+      "name_en": "King of Pentacles",
+      "path": "images/plush-clay/minor/King_of_pentacles.jpg",
+      "scene": "A generous bear king sits on a sturdy carved throne holding a golden pentacle, surrounded by grain, vines, and a cozy estate.",
+      "prompt": "Create a standalone vertical tarot card face illustration for King of Pentacles. Scene: A generous bear king sits on a sturdy carved throne holding a golden pentacle, surrounded by grain, vines, and a cozy estate. Use the supplied reference image only as a style and border guide; do not repeat its subject or composition. Create an original, cohesive deck image in tactile hand-sculpted polymer clay and soft felt plush miniature style, with visible delicate fibers and matte clay fingerprints, rounded toy proportions, cute friendly faces, warm ivory card stock, muted teal, peach, sage and lavender with small jewel-tone accents, delicate gold-foil-like ornamental border, a gently magical cozy stop-motion diorama, recognizable traditional Tarot symbolism, centered full-card composition and balanced ornate frame. No words, letters, numerals, logos, watermark, or extra panels."
+    }
+  ]
+}

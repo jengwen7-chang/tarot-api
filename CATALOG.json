@@ -71,7 +71,23 @@
   "assets": {
     "manifest": "assets/manifest.json",
     "prompt_list": "images/prompts.txt",
-    "card_image_count": 78
+    "card_image_count": 78,
+    "visual_decks": [
+      {
+        "id": "plush-clay-cute-78",
+        "title": {
+          "zh-Hant": "毛絨黏土塔羅牌",
+          "en": "Plush Clay Tarot"
+        },
+        "card_count": 78,
+        "style": "Cute plush and hand-sculpted polymer clay",
+        "default": false,
+        "manifest_filter": {
+          "style_set_id": "plush-clay-cute-78"
+        },
+        "prompt_list": "images/plush-clay/prompts.json"
+      }
+    ]
   },
   "sources": {
     "registry": "data/sources/registry.json",

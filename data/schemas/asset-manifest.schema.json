@@ -25,6 +25,7 @@
           "id": {"type": "string"},
           "type": {"type": "string", "enum": ["card_image", "generation_prompt_list"]},
           "card_id": {"type": "string"},
+          "style_set_id": {"type": "string"},
           "path": {"type": "string"},
           "media_type": {"type": "string"},
           "alt_text": {

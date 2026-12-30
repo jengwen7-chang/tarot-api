@@ -76,7 +76,7 @@ class TarotCatalogTests(unittest.TestCase):
         image_assets = [
             asset for asset in self.manifest["assets"] if asset["type"] == "card_image"
         ]
-        self.assertEqual(len(image_assets), 78)
+        self.assertEqual(len(image_assets), 156)
         self.assertEqual(len(manifest_assets), len(self.manifest["assets"]))
 
         linked_card_ids = set()
@@ -90,15 +90,38 @@ class TarotCatalogTests(unittest.TestCase):
                 linked_card_ids.add(card["id"])
 
         self.assertEqual(linked_card_ids, {asset["card_id"] for asset in image_assets})
+        alternate = self.catalog["assets"]["visual_decks"][0]
+        alternate_assets = [
+            asset for asset in image_assets
+            if asset.get("style_set_id") == alternate["id"]
+        ]
+        self.assertEqual(len(alternate_assets), alternate["card_count"])
+        self.assertEqual({asset["card_id"] for asset in alternate_assets}, linked_card_ids)
+        self.assertTrue(all((ROOT / asset["path"]).is_file() for asset in alternate_assets))
         prompt_assets = [
             asset for asset in self.manifest["assets"]
             if asset["type"] == "generation_prompt_list"
         ]
-        self.assertEqual(len(prompt_assets), 1)
-        self.assertEqual(prompt_assets[0]["record_count"], 22)
-        self.assertEqual(prompt_assets[0]["linked_image_status"], "not_verified")
-        prompt_lines = (ROOT / prompt_assets[0]["path"]).read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(prompt_assets), 2)
+        legacy_prompt = next(asset for asset in prompt_assets if asset["path"] == "images/prompts.txt")
+        self.assertEqual(legacy_prompt["record_count"], 22)
+        self.assertEqual(legacy_prompt["linked_image_status"], "not_verified")
+        prompt_lines = (ROOT / legacy_prompt["path"]).read_text(encoding="utf-8").splitlines()
         self.assertEqual(len([line for line in prompt_lines if line.strip()]), 22)
+
+        alternate_prompt = next(
+            asset for asset in prompt_assets if asset["path"] == alternate["prompt_list"]
+        )
+        prompt_data = read_json(alternate_prompt["path"])
+        self.assertEqual(prompt_data["deck_id"], alternate["id"])
+        self.assertEqual(prompt_data["record_count"], alternate["card_count"])
+        prompt_card_ids = {item["card_id"] for item in prompt_data["cards"]}
+        self.assertEqual(len(prompt_data["cards"]), alternate["card_count"])
+        self.assertEqual(prompt_card_ids, {asset["card_id"] for asset in alternate_assets})
+        self.assertEqual(
+            {item["path"] for item in prompt_data["cards"]},
+            {asset["path"] for asset in alternate_assets},
+        )
 
     def test_spread_position_counts_and_order_are_consistent(self):
         for entry in self.catalog["spreads"]:

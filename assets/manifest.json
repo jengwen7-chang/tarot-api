@@ -1661,6 +1661,1821 @@
         "name": null,
         "url": null
       }
+    },
+    {
+      "id": "image-plush-clay-major-00-the-fool",
+      "type": "card_image",
+      "card_id": "major-00-the-fool",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/00_the_fool.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格愚人塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Fool"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-01-the-magician",
+      "type": "card_image",
+      "card_id": "major-01-the-magician",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/01_the_magician.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格魔術師塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Magician"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-02-the-high-priestess",
+      "type": "card_image",
+      "card_id": "major-02-the-high-priestess",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/02_high_priestess.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格女祭司塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The High Priestess"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-03-the-empress",
+      "type": "card_image",
+      "card_id": "major-03-the-empress",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/03_the_empress.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格皇后塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Empress"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-04-the-emperor",
+      "type": "card_image",
+      "card_id": "major-04-the-emperor",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/04_the_emperor.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格皇帝塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Emperor"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-05-the-hierophant",
+      "type": "card_image",
+      "card_id": "major-05-the-hierophant",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/05_the_hierophant.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格教皇塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Hierophant"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-06-the-lovers",
+      "type": "card_image",
+      "card_id": "major-06-the-lovers",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/06_the_lovers.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格戀人塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Lovers"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-07-the-chariot",
+      "type": "card_image",
+      "card_id": "major-07-the-chariot",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/07_the_chariot.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格戰車塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Chariot"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-08-strength",
+      "type": "card_image",
+      "card_id": "major-08-strength",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/08_strength.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格力量塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Strength"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-09-the-hermit",
+      "type": "card_image",
+      "card_id": "major-09-the-hermit",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/09_the_hermit.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格隱士塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Hermit"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-10-wheel-of-fortune",
+      "type": "card_image",
+      "card_id": "major-10-wheel-of-fortune",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/10_wheel_of_fortune.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格命運之輪塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Wheel of Fortune"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-11-justice",
+      "type": "card_image",
+      "card_id": "major-11-justice",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/11_justice.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格正義塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Justice"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-12-the-hanged-man",
+      "type": "card_image",
+      "card_id": "major-12-the-hanged-man",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/12_the_hanged_man.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格倒吊人塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Hanged Man"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-13-death",
+      "type": "card_image",
+      "card_id": "major-13-death",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/13_death.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格死神塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Death"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-14-temperance",
+      "type": "card_image",
+      "card_id": "major-14-temperance",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/14_temperance.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格節制塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Temperance"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-15-the-devil",
+      "type": "card_image",
+      "card_id": "major-15-the-devil",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/15_the_devil.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格惡魔塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Devil"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-16-the-tower",
+      "type": "card_image",
+      "card_id": "major-16-the-tower",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/16_the_tower.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格塔塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Tower"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-17-the-star",
+      "type": "card_image",
+      "card_id": "major-17-the-star",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/17_the_star.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格星星塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Star"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-18-the-moon",
+      "type": "card_image",
+      "card_id": "major-18-the-moon",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/18_the_moon.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格月亮塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Moon"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-19-the-sun",
+      "type": "card_image",
+      "card_id": "major-19-the-sun",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/19_the_sun.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格太陽塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The Sun"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-20-judgement",
+      "type": "card_image",
+      "card_id": "major-20-judgement",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/20_judgement.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格審判塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Judgement"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-major-21-the-world",
+      "type": "card_image",
+      "card_id": "major-21-the-world",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/major/21_the_world.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格世界塔羅牌圖",
+        "en": "Plush clay tarot card illustration for The World"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-ace",
+      "type": "card_image",
+      "card_id": "minor-wands-ace",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/01_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖一塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ace of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-two",
+      "type": "card_image",
+      "card_id": "minor-wands-two",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/02_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖二塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Two of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-three",
+      "type": "card_image",
+      "card_id": "minor-wands-three",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/03_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖三塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Three of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-four",
+      "type": "card_image",
+      "card_id": "minor-wands-four",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/04_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖四塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Four of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-five",
+      "type": "card_image",
+      "card_id": "minor-wands-five",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/05_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖五塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Five of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-six",
+      "type": "card_image",
+      "card_id": "minor-wands-six",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/06_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖六塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Six of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-seven",
+      "type": "card_image",
+      "card_id": "minor-wands-seven",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/07_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖七塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Seven of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-eight",
+      "type": "card_image",
+      "card_id": "minor-wands-eight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/08_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖八塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Eight of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-nine",
+      "type": "card_image",
+      "card_id": "minor-wands-nine",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/09_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖九塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Nine of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-ten",
+      "type": "card_image",
+      "card_id": "minor-wands-ten",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/10_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖十塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ten of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-page",
+      "type": "card_image",
+      "card_id": "minor-wands-page",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Page_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖侍者塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Page of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-knight",
+      "type": "card_image",
+      "card_id": "minor-wands-knight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Knight_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖騎士塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Knight of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-queen",
+      "type": "card_image",
+      "card_id": "minor-wands-queen",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Queen_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖皇后塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Queen of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-wands-king",
+      "type": "card_image",
+      "card_id": "minor-wands-king",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/King_of_wands.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格權杖國王塔羅牌圖",
+        "en": "Plush clay tarot card illustration for King of Wands"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-ace",
+      "type": "card_image",
+      "card_id": "minor-cups-ace",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/01_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯一塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ace of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-two",
+      "type": "card_image",
+      "card_id": "minor-cups-two",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/02_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯二塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Two of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-three",
+      "type": "card_image",
+      "card_id": "minor-cups-three",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/03_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯三塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Three of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-four",
+      "type": "card_image",
+      "card_id": "minor-cups-four",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/04_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯四塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Four of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-five",
+      "type": "card_image",
+      "card_id": "minor-cups-five",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/05_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯五塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Five of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-six",
+      "type": "card_image",
+      "card_id": "minor-cups-six",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/06_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯六塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Six of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-seven",
+      "type": "card_image",
+      "card_id": "minor-cups-seven",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/07_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯七塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Seven of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-eight",
+      "type": "card_image",
+      "card_id": "minor-cups-eight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/08_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯八塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Eight of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-nine",
+      "type": "card_image",
+      "card_id": "minor-cups-nine",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/09_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯九塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Nine of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-ten",
+      "type": "card_image",
+      "card_id": "minor-cups-ten",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/10_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯十塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ten of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-page",
+      "type": "card_image",
+      "card_id": "minor-cups-page",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Page_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯侍者塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Page of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-knight",
+      "type": "card_image",
+      "card_id": "minor-cups-knight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Knight_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯騎士塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Knight of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-queen",
+      "type": "card_image",
+      "card_id": "minor-cups-queen",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Queen_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯皇后塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Queen of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-cups-king",
+      "type": "card_image",
+      "card_id": "minor-cups-king",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/King_of_cups.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格聖杯國王塔羅牌圖",
+        "en": "Plush clay tarot card illustration for King of Cups"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-ace",
+      "type": "card_image",
+      "card_id": "minor-swords-ace",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/01_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍一塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ace of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-two",
+      "type": "card_image",
+      "card_id": "minor-swords-two",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/02_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍二塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Two of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-three",
+      "type": "card_image",
+      "card_id": "minor-swords-three",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/03_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍三塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Three of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-four",
+      "type": "card_image",
+      "card_id": "minor-swords-four",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/04_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍四塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Four of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-five",
+      "type": "card_image",
+      "card_id": "minor-swords-five",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/05_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍五塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Five of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-six",
+      "type": "card_image",
+      "card_id": "minor-swords-six",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/06_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍六塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Six of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-seven",
+      "type": "card_image",
+      "card_id": "minor-swords-seven",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/07_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍七塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Seven of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-eight",
+      "type": "card_image",
+      "card_id": "minor-swords-eight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/08_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍八塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Eight of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-nine",
+      "type": "card_image",
+      "card_id": "minor-swords-nine",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/09_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍九塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Nine of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-ten",
+      "type": "card_image",
+      "card_id": "minor-swords-ten",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/10_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍十塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ten of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-page",
+      "type": "card_image",
+      "card_id": "minor-swords-page",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Page_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍侍者塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Page of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-knight",
+      "type": "card_image",
+      "card_id": "minor-swords-knight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Knight_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍騎士塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Knight of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-queen",
+      "type": "card_image",
+      "card_id": "minor-swords-queen",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Queen_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍皇后塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Queen of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-swords-king",
+      "type": "card_image",
+      "card_id": "minor-swords-king",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/King_of_swords.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格寶劍國王塔羅牌圖",
+        "en": "Plush clay tarot card illustration for King of Swords"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-ace",
+      "type": "card_image",
+      "card_id": "minor-pentacles-ace",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/01_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣一塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ace of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-two",
+      "type": "card_image",
+      "card_id": "minor-pentacles-two",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/02_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣二塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Two of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-three",
+      "type": "card_image",
+      "card_id": "minor-pentacles-three",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/03_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣三塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Three of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-four",
+      "type": "card_image",
+      "card_id": "minor-pentacles-four",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/04_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣四塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Four of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-five",
+      "type": "card_image",
+      "card_id": "minor-pentacles-five",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/05_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣五塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Five of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-six",
+      "type": "card_image",
+      "card_id": "minor-pentacles-six",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/06_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣六塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Six of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-seven",
+      "type": "card_image",
+      "card_id": "minor-pentacles-seven",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/07_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣七塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Seven of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-eight",
+      "type": "card_image",
+      "card_id": "minor-pentacles-eight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/08_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣八塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Eight of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-nine",
+      "type": "card_image",
+      "card_id": "minor-pentacles-nine",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/09_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣九塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Nine of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-ten",
+      "type": "card_image",
+      "card_id": "minor-pentacles-ten",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/10_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣十塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Ten of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-page",
+      "type": "card_image",
+      "card_id": "minor-pentacles-page",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Page_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣侍者塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Page of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-knight",
+      "type": "card_image",
+      "card_id": "minor-pentacles-knight",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Knight_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣騎士塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Knight of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-queen",
+      "type": "card_image",
+      "card_id": "minor-pentacles-queen",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/Queen_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣皇后塔羅牌圖",
+        "en": "Plush clay tarot card illustration for Queen of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "image-plush-clay-minor-pentacles-king",
+      "type": "card_image",
+      "card_id": "minor-pentacles-king",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/minor/King_of_pentacles.jpg",
+      "media_type": "image/jpeg",
+      "alt_text": {
+        "zh-Hant": "毛絨黏土風格金幣國王塔羅牌圖",
+        "en": "Plush clay tarot card illustration for King of Pentacles"
+      },
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Generated for this repository using Seedream 5.5",
+        "creator": "AI-generated; individual creator not recorded"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
+    },
+    {
+      "id": "prompts-plush-clay-cute-78",
+      "type": "generation_prompt_list",
+      "style_set_id": "plush-clay-cute-78",
+      "path": "images/plush-clay/prompts.json",
+      "media_type": "application/json",
+      "record_count": 78,
+      "scope": "plush-clay-cute-78",
+      "linked_image_status": "recorded",
+      "generation_model": "seedream-5.5",
+      "provenance": {
+        "status": "recorded",
+        "source": "Prompt records created for this repository",
+        "creator": "project-maintained prompt metadata"
+      },
+      "license": {
+        "status": "not_recorded",
+        "name": null,
+        "url": null
+      }
     }
   ]
 }
